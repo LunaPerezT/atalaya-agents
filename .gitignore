@@ -1,0 +1,44 @@
+# --- Secretos ---
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+**/secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# --- Salidas locales del agente y evaluaciones ---
+services/agent/out/
+evals/resultados/
+evals/results/
+evals/.cassettes-local/
+
+# --- Índices MCP: artefactos construidos ---
+*.sqlite
+*.sqlite-journal
+services/mcp-*/datos/
+
+# --- Puente de Claude Desktop ---
+_salidas/
+_protegidos/
+.claude/settings.local.json
+
+# --- Sistema / editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*

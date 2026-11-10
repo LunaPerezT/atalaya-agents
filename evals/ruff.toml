@@ -1,0 +1,6 @@
+# Evaluation commands print to the terminal; otherwise the agent rules apply.
+extend = "../services/agent/pyproject.toml"
+src = [".."]
+
+[lint.per-file-ignores]
+"*.py" = ["T20"]

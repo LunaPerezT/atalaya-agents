@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Fictional entries with the real EU FSF 1.1 structure. -->
+<export xmlns="http://eu.europa.ec/fpi/fsd/export" generationDate="2026-10-23T17:05:43.888+02:00" globalFileId="1">
+  <sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9001.01" logicalId="9001" designationDate="2022-03-15">
+    <regulation regulationType="regulation" organisationType="council" publicationDate="2022-03-15" entryIntoForceDate="2022-03-15" numberTitle="2022/999 (OJ L 99)" programme="RUS" logicalId="1">
+      <publicationUrl>https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0999</publicationUrl>
+    </regulation>
+    <subjectType code="enterprise" classificationCode="E"/>
+    <nameAlias wholeName="Quejigo Trading Limited Liability Company" nameLanguage="EN" strong="true" logicalId="11"/>
+    <nameAlias wholeName="OOO Kvehigo Treiding" nameLanguage="RU" strong="true" logicalId="12"/>
+    <address city="Ficticiogrado" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" logicalId="13"/>
+    <identification identificationTypeCode="regnumber" number="1027700000001" countryIso2Code="RU" logicalId="14"/>
+  </sanctionEntity>
+  <sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9002.02" logicalId="9002">
+    <regulation regulationType="regulation" organisationType="council" publicationDate="2020-01-10" numberTitle="2020/1" programme="SYR" logicalId="2"/>
+    <subjectType code="person" classificationCode="P"/>
+    <nameAlias firstName="Persona" lastName="Ficticia" wholeName="Persona Ficticia Sancionada" strong="true" logicalId="21"/>
+  </sanctionEntity>
+</export>

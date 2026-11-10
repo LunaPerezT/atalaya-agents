@@ -1,0 +1,423 @@
+[
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 1,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.started",
+    "visibility": "employee",
+    "payload": {
+      "skill": "inteligencia-comercial",
+      "target": {
+        "name": "Empresa Ficticia S.A.",
+        "url": "https://empresa-ficticia.example",
+        "country": "ES"
+      },
+      "mode": "owner",
+      "models": {
+        "coordinator": "anthropic:claude-sonnet",
+        "workers": "anthropic:claude-haiku"
+      }
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 2,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.preparing",
+    "visibility": "employee",
+    "payload": {
+      "stage": "container",
+      "message": "Preparando el entorno de análisis"
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 3,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "plan.updated",
+    "visibility": "employee",
+    "payload": {
+      "todos": [
+        {
+          "id": "t1",
+          "content": "Revisar noticias de los últimos 12 meses",
+          "status": "in_progress"
+        },
+        {
+          "id": "t2",
+          "content": "Analizar cuentas anuales",
+          "status": "pending"
+        }
+      ]
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 4,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "agent.spawned",
+    "visibility": "employee",
+    "payload": {
+      "agent_id": "a_3",
+      "name": "analista-noticias",
+      "task_summary": "Noticias relevantes de los últimos 12 meses",
+      "parent_id": "coordinator"
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 5,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "agent.status",
+    "visibility": "employee",
+    "payload": {
+      "agent_id": "a_3",
+      "status": "completed",
+      "summary": "5 noticias relevantes"
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 6,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "progress.note",
+    "visibility": "employee",
+    "payload": {
+      "text": "Revisando noticias de los últimos 12 meses"
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 7,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "llm.reasoning.delta",
+    "visibility": "xray",
+    "payload": {
+      "message_id": "m_1",
+      "text": "Primero busco noticias recientes..."
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 8,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "llm.text.delta",
+    "visibility": "xray",
+    "payload": {
+      "message_id": "m_1",
+      "text": "He encontrado cinco noticias."
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 9,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "llm.message.completed",
+    "visibility": "xray",
+    "payload": {
+      "message_id": "m_1",
+      "usage": {
+        "input_tokens": 1200,
+        "output_tokens": 340,
+        "reasoning_tokens": 120
+      },
+      "model": "anthropic:claude-haiku",
+      "latency_ms": 2100
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 10,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "tool.called",
+    "visibility": "xray",
+    "payload": {
+      "call_id": "c_1",
+      "tool": "web_search",
+      "kind": "custom",
+      "args": {
+        "query": "Empresa Ficticia noticias 2026"
+      }
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 11,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "tool.result",
+    "visibility": "xray",
+    "payload": {
+      "call_id": "c_1",
+      "status": "ok",
+      "summary": "8 resultados",
+      "preview": "1. Empresa Ficticia amplía...",
+      "size_bytes": 5120,
+      "duration_ms": 850,
+      "source_ids": ["s_1"]
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 12,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "file.written",
+    "visibility": "xray",
+    "payload": {
+      "path": "/notas/noticias.md",
+      "size_bytes": 2048,
+      "preview": "# Noticias"
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 13,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "source.registered",
+    "visibility": "employee",
+    "payload": {
+      "source_id": "s_1",
+      "url": "https://noticias.example/empresa-ficticia",
+      "title": "Empresa Ficticia amplía su planta",
+      "domain": "noticias.example",
+      "retrieved_at": "2026-10-29T12:00:00.123Z"
+    },
+    "agent": {
+      "id": "a_3",
+      "name": "analista-noticias",
+      "path": ["coordinator", "a_3"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 14,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "hitl.requested",
+    "visibility": "employee",
+    "payload": {
+      "interrupt_id": "i_1",
+      "outline": [
+        {
+          "title": "Resumen ejecutivo",
+          "summary": "Situación general"
+        },
+        {
+          "title": "Riesgos"
+        }
+      ],
+      "key_findings": ["Crecimiento del 12 %"],
+      "open_questions": ["¿Incluir filiales?"],
+      "expires_at": "2026-10-29T12:30:00Z"
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 15,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "hitl.resolved",
+    "visibility": "employee",
+    "payload": {
+      "interrupt_id": "i_1",
+      "decision": "approve",
+      "by": "user"
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 16,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "usage.updated",
+    "visibility": "xray",
+    "payload": {
+      "tokens_in": 5000,
+      "tokens_out": 1500,
+      "cost_usd_estimate": 0.042,
+      "by_agent": {
+        "a_3": {
+          "tokens_in": 1200,
+          "tokens_out": 340,
+          "cost_usd_estimate": 0.004
+        }
+      }
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 17,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "report.ready",
+    "visibility": "employee",
+    "payload": {
+      "report_id": "r_1",
+      "title": "Informe: Empresa Ficticia S.A.",
+      "sections": [
+        {
+          "id": "sec_1",
+          "title": "Resumen ejecutivo",
+          "markdown": "La empresa crece [1]."
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "s_1",
+          "url": "https://noticias.example/empresa-ficticia",
+          "title": "Empresa Ficticia amplía su planta"
+        }
+      ]
+    },
+    "agent": {
+      "id": "coordinator",
+      "name": "coordinador",
+      "path": ["coordinator"]
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 18,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.completed",
+    "visibility": "employee",
+    "payload": {
+      "duration_ms": 182000,
+      "totals": {
+        "tokens_in": 5000,
+        "tokens_out": 1500,
+        "cost_usd_estimate": 0.042
+      },
+      "langsmith_url": "https://eu.smith.langchain.com/o/x/projects/p/r/1"
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 19,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.failed",
+    "visibility": "employee",
+    "payload": {
+      "code": "limit_exceeded",
+      "message": "El análisis ha superado el tiempo máximo."
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 19,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.resumed",
+    "visibility": "employee",
+    "payload": {
+      "attempt": 1,
+      "from_checkpoint": true
+    }
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 20,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.cancelled",
+    "visibility": "employee",
+    "payload": {}
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 21,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "run.expired",
+    "visibility": "employee",
+    "payload": {}
+  },
+  {
+    "v": 1,
+    "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+    "seq": 22,
+    "ts": "2026-10-29T12:00:00.123Z",
+    "type": "heartbeat",
+    "visibility": "employee",
+    "payload": {}
+  }
+]

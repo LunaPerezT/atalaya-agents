@@ -1,0 +1,1501 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atalaya.dev/schemas/atalaya-event.v1.json",
+  "title": "AtalayaEvent",
+  "description": "Atalaya event protocol v1 (docs/02-backend-agente.md §5). Single source of truth: TS types and Pydantic models are generated from this file with `pnpm events:gen`.",
+  "type": "object",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/RunStartedEvent"
+    },
+    {
+      "$ref": "#/$defs/RunPreparingEvent"
+    },
+    {
+      "$ref": "#/$defs/PlanUpdatedEvent"
+    },
+    {
+      "$ref": "#/$defs/AgentSpawnedEvent"
+    },
+    {
+      "$ref": "#/$defs/AgentStatusEvent"
+    },
+    {
+      "$ref": "#/$defs/ProgressNoteEvent"
+    },
+    {
+      "$ref": "#/$defs/LlmReasoningDeltaEvent"
+    },
+    {
+      "$ref": "#/$defs/LlmTextDeltaEvent"
+    },
+    {
+      "$ref": "#/$defs/LlmMessageCompletedEvent"
+    },
+    {
+      "$ref": "#/$defs/ToolCalledEvent"
+    },
+    {
+      "$ref": "#/$defs/ToolResultEvent"
+    },
+    {
+      "$ref": "#/$defs/FileWrittenEvent"
+    },
+    {
+      "$ref": "#/$defs/SourceRegisteredEvent"
+    },
+    {
+      "$ref": "#/$defs/HitlRequestedEvent"
+    },
+    {
+      "$ref": "#/$defs/HitlResolvedEvent"
+    },
+    {
+      "$ref": "#/$defs/UsageUpdatedEvent"
+    },
+    {
+      "$ref": "#/$defs/ReportReadyEvent"
+    },
+    {
+      "$ref": "#/$defs/RunCompletedEvent"
+    },
+    {
+      "$ref": "#/$defs/RunFailedEvent"
+    },
+    {
+      "$ref": "#/$defs/RunResumedEvent"
+    },
+    {
+      "$ref": "#/$defs/RunCancelledEvent"
+    },
+    {
+      "$ref": "#/$defs/RunExpiredEvent"
+    },
+    {
+      "$ref": "#/$defs/HeartbeatEvent"
+    }
+  ],
+  "discriminator": {
+    "propertyName": "type"
+  },
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "pattern": "^[A-Za-z0-9_.:-]+$",
+      "description": "Opaque identifier (agent, message, call, source, interrupt...)."
+    },
+    "Agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "path"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "path": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "minItems": 1,
+          "maxItems": 16
+        }
+      },
+      "description": "Node of the orchestration tree that produced the event."
+    },
+    "Visibility": {
+      "enum": ["employee", "xray"]
+    },
+    "HttpUrl": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https?://[^\\s]+$",
+      "description": "Absolute http(s) URL. Other schemes (javascript:, data:...) are rejected."
+    },
+    "Usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tokens_in", "tokens_out", "cost_usd_estimate"],
+      "properties": {
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost_usd_estimate": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "description": "Aggregated token and cost counters."
+    },
+    "Target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "url": {
+          "$ref": "#/$defs/HttpUrl"
+        },
+        "country": {
+          "type": "string",
+          "maxLength": 2,
+          "pattern": "^[A-Z]{2}$"
+        }
+      },
+      "description": "Company being analysed. The internal API guarantees name or url is present."
+    },
+    "Todo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "content", "status"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "content": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "status": {
+          "enum": ["pending", "in_progress", "completed"]
+        }
+      }
+    },
+    "OutlineSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    },
+    "ReportSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "markdown"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "markdown": {
+          "type": "string",
+          "maxLength": 50000
+        }
+      }
+    },
+    "SourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "url", "title"],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "url": {
+          "$ref": "#/$defs/HttpUrl"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    },
+    "RunStartedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["skill", "target", "mode", "models"],
+      "properties": {
+        "skill": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "target": {
+          "$ref": "#/$defs/Target"
+        },
+        "mode": {
+          "enum": ["owner", "guest"],
+          "description": "owner: admin-created user with the owner's keys; guest: BYOK."
+        },
+        "models": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["coordinator", "workers"],
+          "properties": {
+            "coordinator": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "workers": {
+              "type": "string",
+              "maxLength": 200
+            }
+          },
+          "description": "Model identifiers per role (named `models` because `model_config` is reserved in Pydantic)."
+        }
+      }
+    },
+    "RunStartedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.started"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunStartedPayload"
+        }
+      },
+      "title": "RunStartedEvent"
+    },
+    "RunPreparingPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stage", "message"],
+      "properties": {
+        "stage": {
+          "enum": ["container", "agent"]
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    },
+    "RunPreparingEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.preparing"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunPreparingPayload"
+        }
+      },
+      "title": "RunPreparingEvent"
+    },
+    "PlanUpdatedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["todos"],
+      "properties": {
+        "todos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Todo"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "PlanUpdatedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "plan.updated"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/PlanUpdatedPayload"
+        }
+      },
+      "title": "PlanUpdatedEvent"
+    },
+    "AgentSpawnedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent_id", "name", "task_summary", "parent_id"],
+      "properties": {
+        "agent_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "task_summary": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "AgentSpawnedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "agent.spawned"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/AgentSpawnedPayload"
+        }
+      },
+      "title": "AgentSpawnedEvent"
+    },
+    "AgentStatusPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent_id", "status"],
+      "properties": {
+        "agent_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "status": {
+          "enum": ["running", "completed", "failed"]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    },
+    "AgentStatusEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "agent.status"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/AgentStatusPayload"
+        }
+      },
+      "title": "AgentStatusEvent"
+    },
+    "ProgressNotePayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "ProgressNoteEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "progress.note"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/ProgressNotePayload"
+        }
+      },
+      "title": "ProgressNoteEvent"
+    },
+    "LlmReasoningDeltaPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["message_id", "text"],
+      "properties": {
+        "message_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 8000
+        }
+      }
+    },
+    "LlmReasoningDeltaEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "llm.reasoning.delta"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/LlmReasoningDeltaPayload"
+        }
+      },
+      "title": "LlmReasoningDeltaEvent"
+    },
+    "LlmTextDeltaPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["message_id", "text"],
+      "properties": {
+        "message_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 8000
+        }
+      }
+    },
+    "LlmTextDeltaEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "llm.text.delta"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/LlmTextDeltaPayload"
+        }
+      },
+      "title": "LlmTextDeltaEvent"
+    },
+    "LlmMessageCompletedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["message_id", "usage", "model", "latency_ms"],
+      "properties": {
+        "message_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "usage": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["input_tokens", "output_tokens"],
+          "properties": {
+            "input_tokens": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "output_tokens": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "reasoning_tokens": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "latency_ms": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "LlmMessageCompletedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "llm.message.completed"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/LlmMessageCompletedPayload"
+        }
+      },
+      "title": "LlmMessageCompletedEvent"
+    },
+    "ToolCalledPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["call_id", "tool", "kind", "args"],
+      "properties": {
+        "call_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "tool": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "kind": {
+          "enum": ["builtin", "custom", "mcp"]
+        },
+        "server": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "args": {
+          "type": "object",
+          "description": "Redacted and truncated tool arguments."
+        }
+      }
+    },
+    "ToolCalledEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "tool.called"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/ToolCalledPayload"
+        }
+      },
+      "title": "ToolCalledEvent"
+    },
+    "ToolResultPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["call_id", "status", "summary", "preview", "size_bytes", "duration_ms"],
+      "properties": {
+        "call_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "status": {
+          "enum": ["ok", "error"]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "preview": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "ToolResultEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "tool.result"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/ToolResultPayload"
+        }
+      },
+      "title": "ToolResultEvent"
+    },
+    "FileWrittenPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "size_bytes", "preview"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "preview": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    },
+    "FileWrittenEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "file.written"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/FileWrittenPayload"
+        }
+      },
+      "title": "FileWrittenEvent"
+    },
+    "SourceRegisteredPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "url", "title", "domain", "retrieved_at"],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "url": {
+          "$ref": "#/$defs/HttpUrl"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "domain": {
+          "type": "string",
+          "maxLength": 253
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "SourceRegisteredEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "source.registered"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/SourceRegisteredPayload"
+        }
+      },
+      "title": "SourceRegisteredEvent"
+    },
+    "HitlRequestedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["interrupt_id", "outline", "key_findings", "open_questions", "expires_at"],
+      "properties": {
+        "interrupt_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "outline": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OutlineSection"
+          },
+          "minItems": 1,
+          "maxItems": 30
+        },
+        "key_findings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "maxItems": 30
+        },
+        "open_questions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "maxItems": 20
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "HitlRequestedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "hitl.requested"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/HitlRequestedPayload"
+        }
+      },
+      "title": "HitlRequestedEvent"
+    },
+    "HitlResolvedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["interrupt_id", "decision", "by"],
+      "properties": {
+        "interrupt_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "decision": {
+          "enum": ["approve", "edit", "reject", "expired"]
+        },
+        "by": {
+          "enum": ["user", "system"],
+          "description": "user: decided in the UI; system: timeout or cancellation."
+        }
+      }
+    },
+    "HitlResolvedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "hitl.resolved"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/HitlResolvedPayload"
+        }
+      },
+      "title": "HitlResolvedEvent"
+    },
+    "UsageUpdatedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tokens_in", "tokens_out", "cost_usd_estimate", "by_agent"],
+      "properties": {
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost_usd_estimate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "by_agent": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/Id"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/Usage"
+          }
+        }
+      }
+    },
+    "UsageUpdatedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "usage.updated"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "xray"
+        },
+        "payload": {
+          "$ref": "#/$defs/UsageUpdatedPayload"
+        }
+      },
+      "title": "UsageUpdatedEvent"
+    },
+    "ReportReadyPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["report_id", "title", "sections", "sources"],
+      "properties": {
+        "report_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReportSection"
+          },
+          "maxItems": 50
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "maxItems": 500
+        }
+      }
+    },
+    "ReportReadyEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "report.ready"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/ReportReadyPayload"
+        }
+      },
+      "title": "ReportReadyEvent"
+    },
+    "RunCompletedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["duration_ms", "totals"],
+      "properties": {
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totals": {
+          "$ref": "#/$defs/Usage"
+        },
+        "langsmith_url": {
+          "$ref": "#/$defs/HttpUrl"
+        }
+      }
+    },
+    "RunCompletedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.completed"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunCompletedPayload"
+        }
+      },
+      "title": "RunCompletedEvent"
+    },
+    "RunFailedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "message"],
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "User-facing message; never internal details."
+        }
+      }
+    },
+    "RunFailedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.failed"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunFailedPayload"
+        }
+      },
+      "title": "RunFailedEvent"
+    },
+    "RunResumedPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["attempt", "from_checkpoint"],
+      "properties": {
+        "attempt": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "from_checkpoint": {
+          "type": "boolean",
+          "description": "False when the failed attempt left nothing to continue from."
+        }
+      }
+    },
+    "RunResumedEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.resumed"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunResumedPayload"
+        }
+      },
+      "title": "RunResumedEvent"
+    },
+    "RunCancelledPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "RunCancelledEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.cancelled"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunCancelledPayload"
+        }
+      },
+      "title": "RunCancelledEvent"
+    },
+    "RunExpiredPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "RunExpiredEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "run.expired"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "const": "employee"
+        },
+        "payload": {
+          "$ref": "#/$defs/RunExpiredPayload"
+        }
+      },
+      "title": "RunExpiredEvent"
+    },
+    "HeartbeatPayload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "HeartbeatEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["v", "run_id", "seq", "ts", "type", "visibility", "payload"],
+      "properties": {
+        "v": {
+          "const": 1
+        },
+        "run_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ts": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "const": "heartbeat"
+        },
+        "agent": {
+          "$ref": "#/$defs/Agent"
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility"
+        },
+        "payload": {
+          "$ref": "#/$defs/HeartbeatPayload"
+        }
+      },
+      "title": "HeartbeatEvent"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Fictional data with the real CODICE/PLACSP structure. No real companies or contracts. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:cbc="urn:dgpe:names:draft:codice:schema:xsd:CommonBasicComponents-2" xmlns:cac="urn:dgpe:names:draft:codice:schema:xsd:CommonAggregateComponents-2" xmlns:cac-place-ext="urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonAggregateComponents-2" xmlns:cbc-place-ext="urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonBasicComponents-2" xmlns:at="http://purl.org/atompub/tombstones/1.0">
+    <id>https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom</id>
+    <link href="https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom" rel="self"/>
+    <link href="https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261030_120000.atom" rel="next"/>
+    <title>Licitaciones (ficticio)</title>
+    <updated>2026-11-01T20:04:23.903+01:00</updated>
+    <at:deleted-entry ref="https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1009" when="2026-11-01T19:00:00.000+01:00"/>
+    <entry>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1001</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FICTICIO1001"/>
+        <summary type="text">Id licitación: VF-01/2026</summary>
+        <title>Plataforma de analítica de datos para servicios municipales</title>
+        <updated>2026-11-01T18:00:00.000+01:00</updated>
+        <cac-place-ext:ContractFolderStatus>
+            <cbc:ContractFolderID>VF-01/2026</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+            <cac-place-ext:LocatedContractingParty>
+                <cac:Party>
+                    <cac:PartyIdentification><cbc:ID schemeName="NIF">P9900001J</cbc:ID></cac:PartyIdentification>
+                    <cac:PartyName><cbc:Name>Ayuntamiento de Villaficticia</cbc:Name></cac:PartyName>
+                </cac:Party>
+            </cac-place-ext:LocatedContractingParty>
+            <cac:ProcurementProject>
+                <cbc:Name>Plataforma de analítica de datos para servicios municipales</cbc:Name>
+                <cbc:TypeCode>2</cbc:TypeCode>
+                <cac:BudgetAmount>
+                    <cbc:EstimatedOverallContractAmount currencyID="EUR">300000</cbc:EstimatedOverallContractAmount>
+                    <cbc:TotalAmount currencyID="EUR">181500</cbc:TotalAmount>
+                    <cbc:TaxExclusiveAmount currencyID="EUR">150000</cbc:TaxExclusiveAmount>
+                </cac:BudgetAmount>
+                <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>72000000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+                <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>72316000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+                <cac:RealizedLocation><cbc:CountrySubentity>Madrid</cbc:CountrySubentity><cbc:CountrySubentityCode>ES300</cbc:CountrySubentityCode></cac:RealizedLocation>
+                <cac:PlannedPeriod><cbc:DurationMeasure unitCode="MON">24</cbc:DurationMeasure></cac:PlannedPeriod>
+            </cac:ProcurementProject>
+            <cac:ProcurementProjectLot>
+                <cbc:ID schemeName="ID_LOTE">1</cbc:ID>
+                <cac:ProcurementProject>
+                    <cbc:Name>Lote 1: cuadros de mando</cbc:Name>
+                    <cac:BudgetAmount><cbc:TaxExclusiveAmount currencyID="EUR">90000</cbc:TaxExclusiveAmount></cac:BudgetAmount>
+                    <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>72212000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+                </cac:ProcurementProject>
+            </cac:ProcurementProjectLot>
+            <cac:TenderingTerms>
+                <cac:AwardingTerms>
+                    <cac:AwardingCriteria><cbc:Description>Precio</cbc:Description><cbc:AwardingCriteriaTypeCode>OBJ</cbc:AwardingCriteriaTypeCode><cbc:WeightNumeric>60</cbc:WeightNumeric></cac:AwardingCriteria>
+                    <cac:AwardingCriteria><cbc:Description>Memoria técnica: metodología &lt;b&gt;y equipo&lt;/b&gt;</cbc:Description><cbc:AwardingCriteriaTypeCode>SUBJ</cbc:AwardingCriteriaTypeCode><cbc:WeightNumeric>40</cbc:WeightNumeric></cac:AwardingCriteria>
+                </cac:AwardingTerms>
+            </cac:TenderingTerms>
+            <cac:TenderingProcess>
+                <cbc:ProcedureCode>1</cbc:ProcedureCode>
+                <cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2026-12-15</cbc:EndDate><cbc:EndTime>14:00:00</cbc:EndTime></cac:TenderSubmissionDeadlinePeriod>
+            </cac:TenderingProcess>
+            <cac:LegalDocumentReference>
+                <cbc:ID>Pliego administrativo.pdf</cbc:ID>
+                <cac:Attachment><cac:ExternalReference><cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=FICTICIO-PCAP</cbc:URI></cac:ExternalReference></cac:Attachment>
+            </cac:LegalDocumentReference>
+            <cac:TechnicalDocumentReference>
+                <cbc:ID>Pliego técnico.pdf</cbc:ID>
+                <cac:Attachment><cac:ExternalReference><cbc:URI>https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=FICTICIO-PPT</cbc:URI></cac:ExternalReference></cac:Attachment>
+            </cac:TechnicalDocumentReference>
+        </cac-place-ext:ContractFolderStatus>
+    </entry>
+    <entry>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1002</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FICTICIO1002"/>
+        <title>Obras de urbanización del polígono Ficticio</title>
+        <updated>2026-11-01T17:00:00.000+01:00</updated>
+        <cac-place-ext:ContractFolderStatus>
+            <cbc:ContractFolderID>VF-02/2026</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode>PUB</cbc-place-ext:ContractFolderStatusCode>
+            <cac-place-ext:LocatedContractingParty>
+                <cac:Party>
+                    <cac:PartyIdentification><cbc:ID schemeName="NIF">P9900002H</cbc:ID></cac:PartyIdentification>
+                    <cac:PartyName><cbc:Name>Consejo Comarcal Inventado</cbc:Name></cac:PartyName>
+                </cac:Party>
+            </cac-place-ext:LocatedContractingParty>
+            <cac:ProcurementProject>
+                <cbc:Name>Obras de urbanización del polígono Ficticio</cbc:Name>
+                <cbc:TypeCode>3</cbc:TypeCode>
+                <cac:BudgetAmount><cbc:TaxExclusiveAmount currencyID="EUR">2000000</cbc:TaxExclusiveAmount></cac:BudgetAmount>
+                <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>45000000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+                <cac:RealizedLocation><cbc:CountrySubentityCode>ES511</cbc:CountrySubentityCode></cac:RealizedLocation>
+            </cac:ProcurementProject>
+            <cac:TenderingProcess>
+                <cbc:ProcedureCode>1</cbc:ProcedureCode>
+                <cac:TenderSubmissionDeadlinePeriod><cbc:EndDate>2026-10-01</cbc:EndDate><cbc:EndTime>14:00:00</cbc:EndTime></cac:TenderSubmissionDeadlinePeriod>
+            </cac:TenderingProcess>
+        </cac-place-ext:ContractFolderStatus>
+    </entry>
+    <entry>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1003</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FICTICIO1003"/>
+        <title>Servicio de mantenimiento de sistemas de información</title>
+        <updated>2026-10-31T10:00:00.000+01:00</updated>
+        <cac-place-ext:ContractFolderStatus>
+            <cbc:ContractFolderID>VF-03/2025</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode>RES</cbc-place-ext:ContractFolderStatusCode>
+            <cac-place-ext:LocatedContractingParty>
+                <cac:Party>
+                    <cac:PartyIdentification><cbc:ID schemeName="NIF">P9900001J</cbc:ID></cac:PartyIdentification>
+                    <cac:PartyName><cbc:Name>Ayuntamiento de Villaficticia</cbc:Name></cac:PartyName>
+                </cac:Party>
+            </cac-place-ext:LocatedContractingParty>
+            <cac:ProcurementProject>
+                <cbc:Name>Servicio de mantenimiento de sistemas de información</cbc:Name>
+                <cbc:TypeCode>2</cbc:TypeCode>
+                <cac:BudgetAmount><cbc:TaxExclusiveAmount currencyID="EUR">80000</cbc:TaxExclusiveAmount></cac:BudgetAmount>
+                <cac:RequiredCommodityClassification><cbc:ItemClassificationCode>72250000</cbc:ItemClassificationCode></cac:RequiredCommodityClassification>
+                <cac:RealizedLocation><cbc:CountrySubentityCode>ES300</cbc:CountrySubentityCode></cac:RealizedLocation>
+            </cac:ProcurementProject>
+            <cac:TenderResult>
+                <cbc:ResultCode>8</cbc:ResultCode>
+                <cbc:AwardDate>2025-06-20</cbc:AwardDate>
+                <cbc:ReceivedTenderQuantity>1</cbc:ReceivedTenderQuantity>
+                <cbc:SMEAwardedIndicator>true</cbc:SMEAwardedIndicator>
+                <cac:WinningParty>
+                    <cac:PartyIdentification><cbc:ID schemeName="NIF">B99000010</cbc:ID></cac:PartyIdentification>
+                    <cac:PartyName><cbc:Name>Brezo Analítica, S.L.</cbc:Name></cac:PartyName>
+                </cac:WinningParty>
+                <cac:AwardedTenderedProject>
+                    <cbc:ProcurementProjectLotID>1</cbc:ProcurementProjectLotID>
+                    <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="EUR">61000</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="EUR">73810</cbc:PayableAmount></cac:LegalMonetaryTotal>
+                </cac:AwardedTenderedProject>
+            </cac:TenderResult>
+            <cac:TenderResult>
+                <cbc:ResultCode>8</cbc:ResultCode>
+                <cbc:AwardDate>2025-06-20</cbc:AwardDate>
+                <cbc:ReceivedTenderQuantity>3</cbc:ReceivedTenderQuantity>
+                <cac:WinningParty>
+                    <cac:PartyIdentification><cbc:ID schemeName="NIF">12345678Z</cbc:ID></cac:PartyIdentification>
+                    <cac:PartyName><cbc:Name>Persona Ficticia Pérez</cbc:Name></cac:PartyName>
+                </cac:WinningParty>
+                <cac:AwardedTenderedProject>
+                    <cbc:ProcurementProjectLotID>2</cbc:ProcurementProjectLotID>
+                    <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="EUR">9000</cbc:TaxExclusiveAmount></cac:LegalMonetaryTotal>
+                </cac:AwardedTenderedProject>
+            </cac:TenderResult>
+        </cac-place-ext:ContractFolderStatus>
+    </entry>
+    <entry>
+        <id>https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/1001</id>
+        <link href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FICTICIO1001"/>
+        <title>Versión anterior (debe ignorarse)</title>
+        <updated>2026-10-20T09:00:00.000+02:00</updated>
+        <cac-place-ext:ContractFolderStatus>
+            <cbc:ContractFolderID>VF-01/2026</cbc:ContractFolderID>
+            <cbc-place-ext:ContractFolderStatusCode>PRE</cbc-place-ext:ContractFolderStatusCode>
+            <cac:ProcurementProject><cbc:Name>Versión anterior (debe ignorarse)</cbc:Name></cac:ProcurementProject>
+        </cac-place-ext:ContractFolderStatus>
+    </entry>
+</feed>

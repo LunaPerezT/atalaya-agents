@@ -1,0 +1,13 @@
+# What `gcloud builds submit services` leaves out of the upload (ADR-011).
+.gcloudignore
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+**/tests/
+**/out/
+**/.env*
+**/*.env
+**/*.pem
+**/*.key

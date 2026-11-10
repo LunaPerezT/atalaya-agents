@@ -1,0 +1,269 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "empresas-demo",
+  "example": "ed-11",
+  "skill": "homologacion-proveedores",
+  "recorded_at": "2026-11-06T02:07:30.679978+00:00"
+ },
+ "entries": {
+  "10a279facb3499efa3202eb4": {
+   "op": "search",
+   "request": {
+    "query": "\"Viscofan, S.A.\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "14a8079f2cb378c515b6bddf": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Viscofan S.A.",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "205e1e56cb94b44b52c423b6": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Viscofan",
+     "years": 3,
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "28caa3f3476e85ee85c42afe": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan S.A. razón social NIF A31 domicilio social Tajonar Navarra",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "2a2a94949b78a37e3930e4fe": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Viscofan S.A.",
+     "years": 3,
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "3b065dbe2702b309a16b118f": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan adquisición alianza dirección consejero delegado",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "46b00bc6ac6a0bff590600f2": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan noticias",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "4c2f0fc6817119eedc5d247c": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan litigio sanción demanda controversia",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "4cf7ae55044813329aa216f9": {
+   "op": "search",
+   "request": {
+    "query": "\"Viscofan\" expediente sancionador resolución multa",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmc.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "4e0a4c6ab92485463098e516": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.viscofan.com/",
+    "query": "aviso legal razón social NIF domicilio social sede; quiénes somos; año de fundación; líneas de negocio"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "51e11375e1fbffba1f5f7e81": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan memoria de sostenibilidad",
+    "max_results": 3,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "5a9fcd1a3ad2803c6c4fa2c8": {
+   "op": "search",
+   "request": {
+    "query": "\"Viscofan, S.A.\" sanción expediente",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmv.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7f448c8d70743a78e5bcc903": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan sanciones OR expediente OR concurso OR contratos públicos",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "823c6810606394e426d0f9f3": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan informe de sostenibilidad informe no financiero código ético canal de denuncias",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "882962c6415616ae4dee0e25": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Viscofan",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "8e260b6c3dede70c5db0391a": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan resultados anuales cifra de negocios resultado de explotación EBITDA beneficio neto ejercicio",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "b96dab06a0e92161570a29a9": {
+   "op": "search",
+   "request": {
+    "query": "\"Viscofan, S.A.\" sanción OR concurso OR inhabilitación OR prohibición de contratar",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "d944c92ae2c6696dc37c1562": {
+   "op": "search",
+   "request": {
+    "query": "Viscofan Pamplona tripas celulosa noticias 2026",
+    "max_results": 5,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  }
+ }
+}

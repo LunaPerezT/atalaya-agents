@@ -1,0 +1,40 @@
+# Agent service against local Supabase (development only; docs/07). Start Supabase first
+# (`supabase start`), then from services/agent:
+#
+#   ATALAYA_INTERNAL_TOKEN_SECRET=<32+ random bytes> ATALAYA_DEMO_MODE=true \
+#     docker compose -f docker-compose.dev.yml up --build
+#
+# - Same hardening as production: non-root user, read-only filesystem (tmpfs /tmp), no
+#   capabilities, no privilege escalation, port bound to localhost only.
+# - The database URL is local Supabase's public default superuser; the service switches to
+#   agent_runtime on every connection (ATALAYA_DATABASE_ASSUME_ROLE, development only).
+# - Real model/search keys: never in this file. For a non-demo run, add
+#   `-f docker-compose.keys.yml`, which mounts the file in ATALAYA_ENV_FILE as a secret.
+name: atalaya-agent-dev
+
+services:
+  agent:
+    build:
+      context: ..
+      dockerfile: agent/Dockerfile
+    image: atalaya-agent:dev
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - "no-new-privileges:true"
+    environment:
+      ATALAYA_ENVIRONMENT: development
+      ATALAYA_INTERNAL_TOKEN_SECRET: ${ATALAYA_INTERNAL_TOKEN_SECRET:?define ATALAYA_INTERNAL_TOKEN_SECRET}
+      ATALAYA_DATABASE_URL: ${ATALAYA_DEV_DATABASE_URL:-postgresql://postgres:postgres@supabase_db_atalaya-deep-agents:5432/postgres}
+      ATALAYA_DATABASE_ASSUME_ROLE: "true"
+      ATALAYA_DEMO_MODE: ${ATALAYA_DEMO_MODE:-false}
+    networks: [supabase]
+
+networks:
+  supabase:
+    external: true
+    name: supabase_network_atalaya-deep-agents

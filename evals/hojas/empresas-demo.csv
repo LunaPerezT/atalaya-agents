@@ -1,0 +1,25 @@
+﻿id;empresa;skill;sector_propuesta;sector_verificado;sector_claves;sede_propuesta;sede_verificada;ingresos_M_EUR;ingresos_anio;ingresos_fuente;empleados;empleados_anio;empleados_fuente;hecho_1;hecho_1_fecha;hecho_1_fuente;hecho_2;hecho_2_fecha;hecho_2_fuente;hecho_3;hecho_3_fecha;hecho_3_fuente;verificado_por;verificado_el
+ed-01;Industria de Diseño Textil (Inditex);inteligencia-comercial;moda / distribución textil;;;Arteixo;;;;;;;;;;;;;;;;;;
+ed-02;Iberdrola;inteligencia-comercial;energía eléctrica;;;Bilbao;;;;;;;;;;;;;;;;;;
+ed-03;Telefónica;inteligencia-comercial;telecomunicaciones;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-04;Repsol;pre-suscripcion-riesgos;energía / petróleo y gas;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-05;Indra Sistemas;radar-licitaciones;tecnología / defensa;;;Alcobendas;;;;;;;;;;;;;;;;;;
+ed-06;Sacyr;radar-licitaciones;construcción e infraestructuras;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-07;Grifols;inteligencia-comercial;salud / hemoderivados;;;Sant Cugat del Vallès;;;;;;;;;;;;;;;;;;
+ed-08;Acciona;homologacion-proveedores;infraestructuras y energía renovable;;;Alcobendas;;;;;;;;;;;;;;;;;;
+ed-09;Mapfre;pre-suscripcion-riesgos;seguros;;;Majadahonda;;;;;;;;;;;;;;;;;;
+ed-10;Ferrovial;inteligencia-comercial;infraestructuras;;;Ámsterdam;;;;;;;;;;;;;;;;;;
+ed-11;Viscofan;homologacion-proveedores;alimentación / envolturas cárnicas;;;Tajonar;;;;;;;;;;;;;;;;;;
+ed-12;Construcciones y Auxiliar de Ferrocarriles (CAF);radar-licitaciones;material ferroviario;;;Beasain;;;;;;;;;;;;;;;;;;
+ed-13;Talgo;radar-licitaciones;material ferroviario;;;Las Rozas de Madrid;;;;;;;;;;;;;;;;;;
+ed-14;Cosentino;inteligencia-comercial;materiales de construcción / superficies;;;Cantoria;;;;;;;;;;;;;;;;;;
+ed-15;Técnicas Reunidas;pre-suscripcion-riesgos;ingeniería industrial;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-16;Calidad Pascual;inteligencia-comercial;alimentación y bebidas;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-17;Gestamp;homologacion-proveedores;componentes de automoción;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-18;Factorial;inteligencia-comercial;software de recursos humanos;;;Barcelona;;;;;;;;;;;;;;;;;;
+ed-19;Wallapop;inteligencia-comercial;plataforma de compraventa entre particulares;;;Barcelona;;;;;;;;;;;;;;;;;;
+ed-20;Cabify;homologacion-proveedores;movilidad / VTC;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-21;Travelperk;inteligencia-comercial;software de viajes de empresa;;;Barcelona;;;;;;;;;;;;;;;;;;
+ed-22;Renfe Operadora;radar-licitaciones;transporte ferroviario;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-23;Sociedad Estatal Correos y Telégrafos;inteligencia-comercial;servicios postales y paquetería;;;Madrid;;;;;;;;;;;;;;;;;;
+ed-24;Paradores de Turismo de España;homologacion-proveedores;hostelería;;;Madrid;;;;;;;;;;;;;;;;;;

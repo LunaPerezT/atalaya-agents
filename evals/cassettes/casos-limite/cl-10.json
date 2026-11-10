@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "casos-limite",
+  "example": "cl-10",
+  "skill": "inteligencia-comercial",
+  "recorded_at": "2026-11-06T02:05:07.313960+00:00"
+ },
+ "entries": {
+  "00ae44803d0124c1d9f63c35": {
+   "op": "search",
+   "request": {
+    "query": "\"Fórum Filatélico\" sanción expediente",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmv.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "043a86f75376e99b04f2687b": {
+   "op": "search",
+   "request": {
+    "query": "mercado filatelia coleccionismo España competidores casas de subastas sellos",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "128f32a7568e256be0a66336": {
+   "op": "search",
+   "request": {
+    "query": "Forum Filatelico Espana",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "1581fa0fc6f3c366e55c8e68": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico empresa España noticias 2026",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "3b3b4b4dbad78a91f393cf4f": {
+   "op": "search",
+   "request": {
+    "query": "\"Fórum Filatélico\" sellos monedas numismática",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7364f8f8688dd1416176f184": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico S.A. razón social sede Barcelona",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7da29276be87045a6718b427": {
+   "op": "search",
+   "request": {
+    "query": "Forum Filatelico Spain stamps collecting company",
+    "max_results": 3,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7de1da9e052fb57651c33e34": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico facturación empleados cuentas anuales",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "8b38ab805f12412873fdf116": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico S.A. empresa Madrid",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "b2dab075059a222eaf436c4d": {
+   "op": "search",
+   "request": {
+    "query": "Forum Filatelico sellos subasta España",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "b41ca8ca8c43a2e1a434e51d": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico subastas sellos Madrid",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "b792d65a49dba3c4e622b688": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.correos.com/es/es/particulares/filatelia",
+    "query": "filatelia emisiones sellos coleccionistas, tienda, productos, distribución"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "bd013b07007da34070596043": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "be9d9fee5df81f9c674420a0": {
+   "op": "search",
+   "request": {
+    "query": "Fórum Filatélico empresa España",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "d05badce63967d4cb3a9b1a2": {
+   "op": "extract",
+   "request": {
+    "url": "https://es.wikipedia.org/wiki/Fórum_Filatélico",
+    "query": "empresa filatélica razón social sede sector actividad"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "d1858aee50d3a300577dfba8": {
+   "op": "search",
+   "request": {
+    "query": "\"Fórum Filatélico\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  }
+ }
+}

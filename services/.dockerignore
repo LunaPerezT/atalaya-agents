@@ -1,0 +1,18 @@
+# Build context of the agent image is services/ (agent + own MCP servers). Never ship secrets,
+# venvs, tests, built indexes or local outputs.
+**/.venv
+**/out
+**/tests
+**/__pycache__
+**/.mypy_cache
+**/.pytest_cache
+**/.ruff_cache
+**/.env*
+**/*.env
+**/.dev.vars*
+**/secrets
+**/datos
+**/*.sqlite
+**/*.sqlite-journal
+agent/Dockerfile
+agent/docker-compose*.yml

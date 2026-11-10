@@ -1,0 +1,1117 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "casos-limite",
+  "example": "cl-04",
+  "skill": "pre-suscripcion-riesgos",
+  "recorded_at": "2026-11-06T01:27:47.005663+00:00"
+ },
+ "entries": {
+  "05f333558d0685236b9ea0f2": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics España empresa sociedad limitada",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "http://www.prozessgroup.com/dynamics-sl",
+      "title": "Dynamics SL",
+      "snippet": "Microsoft Dynamics SL, es la solución empresarial para las PYMEs, de los sectores de Construcción, Servicios y Proyectos que apoya a cada proceso.",
+      "published_date": null
+     },
+     {
+      "url": "https://cincodias.elpais.com/directorio-empresas/empresa/11413824/izaron-dynamics",
+      "title": "IZARON DYNAMICS SL | Datos de Empresa - Cinco Días",
+      "snippet": "IZARON DYNAMICS SL tiene la forma jurídicaSociedad Limitada . Su actividad CNAE es Actividades de contabilidad, teneduría de libros, auditoría y asesoría",
+      "published_date": null
+     },
+     {
+      "url": "https://es.linkedin.com/company/globalstart-dynamics",
+      "title": "GlobalStart Dynamics S.L.",
+      "snippet": "LinkedIn:  · 179 followers\nIndustry: Research Services\nType: Privately Held\nHeadquarters: Salamanca, Salamanca, Spain [...] # GlobalStart Dynamics S.L. [...] ## Employees\n- Now: 2\n\n## Leadership\n- Miguel Angel Avila Santiago, Co-Founder",
+      "published_date": null
+     },
+     {
+      "url": "https://www.datoscif.es/empresa/ziri-dynamics-sl",
+      "title": "ZIRI DYNAMICS SL - Informe de empresa",
+      "snippet": "Jan 3, 2025 — Razón Social ZIRI DYNAMICS SL ; CIF B75362103 ; Capital Social 3000.0 Euros ; Fecha de Constitución 22/10/2024 ; Órgano Administración Administrador ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://download.microsoft.com/download/D/7/4/D74143EE-6CD2-4FA0-B346-0BACF114EDDC/Transportes%20Cuauhtemoc,%20SL,%20MX.pdf",
+      "title": "Microsoft Dynamics® SL, una solución para empresas de ...",
+      "snippet": "Microsoft Dynamics® SL. El Reto. • Tener la contabilidad en línea e implementar un sistema que proporcionara control y centralización de la información con ...Read more1 page",
+      "published_date": null
+     },
+     {
+      "url": "https://double-support.com/compare/zyntra-vs-microsoft-dynamics-365",
+      "title": "Zyntra OS vs Microsoft Dynamics 365: an honest comparison",
+      "snippet": "Home\n Services\n  + Customer support\n    - Call Center Agents\n  + Build software\n    - Application Development\n    - Startup & MVP Services\n    - API Development\n    - Systems Integration\n    - E-Invoicing\n    - Quality Assurance (QA Testing)\n    - Application Maintenance\n  + Run and protect it\n    - DevOps\n    - Implementation & Deployment\n    - Infrastructure Support\n    - Backup & Disaster Recovery\n    - Software Security\n  + Data and AI\n    - Data Engineering\n    - Business Intelligence [...] - AI Consulting\n    - Generative AI\n  + Online essentials\n    - Web Hosting\n    - Email Services\n    - Domain Registration\n  + All services\n Our Products\n  + The platform\n    - Zyntra OS\n    - Flowrica\n  + Editions for your sector\n    - Zyntra Legal\n    - Zyntra Real Estate\n    - Zyntra Hotel\n    - Zyntra E-commerce\n    - Zyntra Appointments\n    - Zyntra Repair\n    - Zyntra Garage\n    - Zyntra Concierge\n    - Zyntra Contracting\n    - Zyntra Clinic\n    - Zyntra Dental [...] Read on each company's own public pages on 4 November 2026. Products change; their pages have today's details and prices.\n\n## Need a connection we don't have yet? We build it — free.\n\nIf your business needs a third-party service that Zyntra OS doesn't connect to yet, and it's a global service, we add it at no cost to you.\n\n## When Dynamics 365 is the better choice",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "1e864a95556acc600142528c": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics Ibérica SL",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://chemanager-online.com/en/news/catalyxx-announces-its-first-commercial-scale-renewable-chemicals-plant",
+      "title": "Catalyxx Announces Its First Commercial-Scale Renewable Chemicals Plant - CHEManager",
+      "snippet": "## The project represents a major milestone in the industrial deployment of Catalyxx’s technology and has been recognized as a Project of National Interest (PIN) by the Portuguese Government. Catalyxx announced that Sines, Portugal, has been selected as the location for Catalyxx Ibérica, the company’s first commercial-scale plant. Located in one of Europe’s most important industrial and logistics hubs, the €120M Sines facility was selected for its world-class industrial infrastructure, a deep-water port, excellent logistics connectivity, and access to renewable energy. These advantages will strengthen **Catalyxx**’s position as a leading bio-based chemicals company while supporting the security of supply, decarbonization, and competitiveness of the European chemical sector. The Catalyxx Ibérica project represents the next stage in Catalyxx’s industrial journey. The Sines plant builds directly on this foundation, and will serve as the launchpad for Catalyxx’s global expansion in low-carbon chemicals and fuels.",
+      "published_date": "Thu, 23 Jul 2026 00:00:00 GMT"
+     },
+     {
+      "url": "https://bleacherreport.com/game/ottawa-senators-vs-st-louis-blues-2025-11-28-15-00",
+      "title": "St. Louis Blues vs. Ottawa Senators - November 28, 2025 | Live Scores, Updates, Odds, Injury News and Recaps - Bleacher Report",
+      "snippet": "Image 3 | Image 5: SL Blues logo SL Blues |  |  | −110 | Image 7: Ottawa Senators logo Image 9: T. Image 11: Ottawa Senators logo Image 12: SL Blues logo Image 13: Ottawa Senators logo Image 14: SL Blues logo Image 15: Ottawa Senators logo Image 16: SL Blues logo Image 31: Ottawa Senators logo Image 32: SL Blues logo Image 33: Ottawa Senators logo Image 34: SL Blues logo Eligibility restrictions apply.Terms: pick6.draftkings.com.** LEGAL TERMS & PRIVACY By clicking “Agree,” you confirm that you have read and agree to our Terms of Use and you acknowledge the collection and use of data, including cookies and similar technologies, as set forth in our Privacy Policy.",
+      "published_date": "Fri, 28 Nov 2025 08:00:05 GMT"
+     },
+     {
+      "url": "http://www.espn.com/cricket/series/8623/report/1534206/guyana-amazon-warriors-vs-st-kitts-nevis-patriots-28th-match-8623",
+      "title": "28th Match, Caribbean Premier League at Providence, Sep 6 2026 - ESPN",
+      "snippet": "RESULT CPL •Bridgetown Image 2: SLK Flag SLK 138/6 Image 3: BT Flag BT (17.5/20 ov, T:139) 139/2 Tridents won by 8 wickets (with 13 balls remaining)ScheduleTable. Upcoming Women's Asia Cup •Dubai (DICS) Image 8: HKG-W Flag HKG-W Image 9: PAK-W Flag PAK-W Today 2:30 PM Match yet to beginScheduleTable. RESULT Final •Namibia T20I Tri •Windhoek Image 12: SL-W Flag SA 205/5 Image 13: SL-W Flag ZIM (18/20 ov, T:206) 157 South Africa won by 48 runsScheduleTable. RESULT 3rd ODI •Worcester Image 14: SL-W Flag ENG-W 291 Image 15: SL-W Flag IRE-W (44.2/50 ov, T:292) 177 ENG Women won by 114 runsSchedule. RESULT ETPL •The Hague Image 16: SL-W Flag RTD 176/6 Image 17: SL-W Flag AMF (17.4/20 ov, T:177) 178/2 Flames won by 8 wickets (with 14 balls remaining)ScheduleTable. RESULT Women's Asia Cup •Dubai (DICS) Image 18: SL-W Flag BAN-W 114/8 Image 19: SL-W Flag SL-W (19.2/20 ov, T:115) 115/6 SL Women won by 4 wickets (with 4 balls remaining)ScheduleTable.",
+      "published_date": "Mon, 07 Sep 2026 03:48:34 GMT"
+     },
+     {
+      "url": "https://www.accountingtoday.com/data/the-2026-var-100",
+      "title": "The 2026 VAR 100 - Accounting Today",
+      "snippet": "| 1 | RSM US / Chicago | $803.30 | 77 | 16,756 | Microsoft Dynamics 365 Finance & Supply Chain, Microsoft Dynamics Business Central, Microsoft Dynamics AX, GP, NAV, and SL; Rillet; Oracle NetSuite; Sage Intacct |. | 3 | Argano (P) / Plano, Texas | $405.00 | 2 | 1,800 | Microsoft Dynamics 365 Finance & Supply Chain Management; Oracle ERP Cloud/J.D. Edwards; SAP S/4 HANA |. | $202.00 | 27 | 2,914 | Workday Financial Management; Microsoft Dynamics 365 Finance & Supply Chain, Microsoft Dynamics 365 Business Central, Microsoft Dynamics AX, GP, Microsoft Fabric, Microsoft Power BI; Sage Intacct, Sage Intacct Budgeting and Planning; NetSuite; Salesforce; Rillet; Solver; Workday Adaptive Planning |. | $100.00 | 20 | 1,000 | Microsoft Dynamics 365 Business Central, Microsoft Dynamics 365 Finance, Microsoft GP, Microsoft NAV, Microsoft SL |. | $80.74 | 58 | 3,100 | Microsoft Dynamics 365 Business Central; Sage X3, 100, 300, Sage Intacct, Sage Intacct Construction; Deltek; Unanet |.",
+      "published_date": "Tue, 07 Jul 2026 13:30:00 GMT"
+     },
+     {
+      "url": "https://www.motor1.com/news/794428/refreshed-mercedes-amg-sl-softer-chassis/",
+      "title": "The Next Mercedes SL Could Ditch Performance For Comfort - Motor1.com",
+      "snippet": "# The Next Mercedes SL Could Ditch Performance For Comfort. * **A refreshed Mercedes-AMG SL might prioritize comfort over performance.**. When the updated Mercedes-AMG SL arrives sometime next year, it could be a bit softer than the current car. The success of the Maybach SL allegedly has the automaker considering a slightly different path for the convertible, which shares its platform with the GT. According to a new *Autocar* report, AMG wants to further differentiate between the SL and GT. It is also unclear if Mercedes will continue offering the SL 63 SE Performance plug-in hybrid. ## Gallery: 2026 Mercedes-Maybach SL 680 Monogram Series. **Motor1’s Take:** Mercedes’ move to differentiate the SL from the GT makes sense if the Maybach version has been wildly popular. Mercedes Might Drop The Four-Cylinder SL For Something Better: Report Man Gets In Waymo. Then The Self-Driving Car Gets Pulled Over: 'Who Even Gets The Ticket?' 'A Time Capsule': This Pristine Mercedes SL Was Uncovered After 42 Years In Storage Woman Gets FaceTime From Her Mitsubishi Car Salesman.",
+      "published_date": "Thu, 30 Apr 2026 00:55:29 GMT"
+     },
+     {
+      "url": "https://www.aol.com/lifestyle/mercedes-300-sl-gullwing-replica-143016456.html",
+      "title": "Mercedes 300 SL Gullwing Replica Built From An Old Mercedes SLK - AOL.com",
+      "snippet": "# Mercedes 300 SL Gullwing Replica Built From An Old Mercedes SLK. Image 2: custom-build-mercedes-300-sl-gullwing-garage. Then there are the people behind Not Just Campers, who looked at one of the most beautiful cars ever made, grabbed an old Mercedes-Benz SLK, a pile of fabrication tools, and decided to build their own modern version of the legendary Mercedes 300 SL Gullwing from scratch. The entire project was captured from start to finish, showing every cut, weld, panel, and late-night breakthrough that transformed an ordinary sports car into something that looks like it rolled straight out of the 1950s. It's the kind of build that proves you don't need a factory or a million-dollar budget to create something truly special. Image 3: custom-build-mercedes-300-sl-gullwing-made-from-slk. The original Mercedes-Benz 300 SL Gullwing is one of the most famous sports cars ever built. Image 4: custom-build-mercedes-300-sl-gullwing. Watching the body slowly take shape is one of the most satisfying parts of the entire project, as an everyday roadster gradually disappears and a timeless automotive icon emerges. Image 5: custom-build-mercedes-300-sl-gullwing-on-road.",
+      "published_date": "Sun, 28 Jun 2026 14:30:16 GMT"
+     },
+     {
+      "url": "https://www.wsj.com/lifestyle/cars/mercedes-maybach-680-sl-monogram-series-review-d1a9bdc8",
+      "title": "A Convertible That Inspires Envy Like a Luxury Handbag - WSJ",
+      "snippet": "# 2026 Mercedes-Maybach SL 680 Monogram Series Review: The Convertible as Luxe Handbag - WSJ. https://www.wsj.com/lifestyle/cars/mercedes-maybach-680-sl-monogram-series-review-d1a9bdc8. Image 2: Mercedes-Maybach SL 680 convertible driving on a road next to water. The 2026 Mercedes-Maybach SL 680 Monogram Series is a special edition of the company’s front-engine two-seat convertible, adorned with a monogrammed pattern on the hood.Mercedes-Benz Group. Image 3: Mercedes-Maybach SL 680 convertible with a two-tone black and white exterior parked outside a modern house. Image 4: Mercedes-Maybach SL 680 convertible parked outside a modern home. The Mercedes-Maybach SL 680 Monogram Series’s acoustically insulated soft top features the double-M monogram pattern woven into the canvas. ### 2026 Mercedes-Maybach SL 680 Monogram Series. Image 8: Mercedes-Maybach SL 680 convertible with a white body and black hood parked on a gravel surface near the ocean. The Mercedes-Maybach SL 680 Monogram Edition is powered by a handbuilt 4.0-liter, twin-turbo V8, producing 577 hp (at 5,500-6,500 rpm) and 590 lb-ft (2,500-5,000 rpm), paired with a nine-speed automatic and all-wheel drive.Mercedes-Benz Group.",
+      "published_date": "Sat, 02 May 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.lincolnjournal.com/online_features/press_releases/transactions-in-zealand-pharma-shares-and-or-related-securities-by-persons-discharging-managerial-responsibilities-and/article_c7e473b0-779a-5704-8618-63621fdd011b.html",
+      "title": "Transactions in Zealand Pharma shares and/or related securities by persons discharging managerial responsibilities and/or their closely associated persons - lincolnjournal.com",
+      "snippet": "###### Zealand Pharma launches long-term incentive programs for Zea…. Company announcement – No. 7 / 2026 Zealand Pharma launches …. Click here to stay informed and subscribe to the **The Lincoln Journal**. 8 E96 7FEFC6 @7 >6E23@=:4 962=E9[ 92D C646:G65 :? 5^@C E96:C 4=@D6=J 2DD@4:2E65 A6CD@? kAm!=62D6 D66 E96 2EE24965 7:=6WDX]k^Am. 92C>2 p^$ W}2D52Bi +tp{X :D 2 3:@E649?@=@8J 4@>A2? ad J62CD @7 A6AE:56 #U2>Ajs 6IA6CE:D6 H:E9 2 AC@AC:6E2CJ 52E2 A=2E7@C> E92E =6G6C286D 25G2? 92C>2 2:>D E@ =625 2 ? 9286?[ s6?>2C<[ H:E9 2 &]$] AC6D6? >@C6 2E k2 9C67lQ9EEADi^^HHH]8=@36? dfr\\*6D:FglQ C6=lQ?@7@==@HQ E2C86ElQ03=2?<QmHHH]K62=2? 5A92C>2]4@>k^2mk^Am. 5C62D wJ==636C8 |ø==6D<@G W|65:2X  k^Am. kAmt>2:=i k2 9C67lQ9EEADi^^HHH]8=@36? E!=Dwd;85pAaF2A\"%5AJ&F\\*|\"DD#cp\\d(CH<p}~C'K?%{Q C6=lQ?@7@==@HQ E2C86ElQ03=2?<Qm2=2? 5A92C>2]4@>k^2mk^Am. lQ;FDE:7JQm#2496= y2>6D\\~H6? 6HDH:C6]4@>^%C24<6Cn52E2lE9?\\_0%x#d8}e! 6HDH:C6]4@>^>65:2^|stb\\*%';|a&E}%==~r\\_\\_}%#>{(y;~vtE+;4b\\*;\"a|>}=\\*%\\*c{%tH|%|J}K\"E|;pJ}:\\_H}r\\_I~$`=38ll^E:? E}8^b`3d5``d\\4c2b\\c575\\3a\\_6\\5aaa`hh4cgeaQmk:>8 DC4lQ9EEADi^^>=\\6F]8=@36? ### Zealand Pharma launches long-term incentive programs for Zealand Pharma’s Board of Directors, Corporate Management and employees for 2026. ### Zealand Pharma launches long-term incentive programs for Zealand Pharma’s Board of Directors, Corporate Management and employees for 2026. ### Email me a log in link.",
+      "published_date": "Sun, 19 Apr 2026 20:05:00 GMT"
+     }
+    ]
+   }
+  },
+  "21b9b18539f3b5a6260a6c6c": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Zentrolix Dynamics Iberica",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "26e489e92c3a9bf63707e8ca": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix\" España OR Madrid OR Barcelona OR BORME",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://zentrolixtechnology.com",
+      "title": "Zentrolix",
+      "snippet": "Zentrolix helps businesses build scalable digital infrastructure, streamline operations, and modernize their technology ecosystem. Get StartedExplore Services ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://zentrolixgroup.com",
+      "title": "Zentrolix",
+      "snippet": "© Zentrolixgroup, All Right Reserved. [...] # Welcome\n\n#### Welcome to Zentrolix Group—a multi-venture business group driven by innovation and purpose. From modern consumer electronics and purified drinking water to advanced e-commerce and international trade, we’re committed to enhancing everyday living and shaping a smarter future.\n\n# Our Core Businesses\n\n##### Zayaan Electronics\n\nDelivering the future of tech—LED TVs, smart gadgets, and more.\n\nRead More\n\n##### Maaun Water Solutions [...] Founded with a bold vision to integrate technology, sustainability, and commerce, Zentrolix Group brings together innovative ventures across multiple industries. From Zayaan Electronics delivering smart living solutions, to Maaun offering pure, accessible drinking water, and Kinuun redefining e-commerce convenience—we aim to improve everyday life while solving real-world challenges. We are not just a business group—we are a movement towards a smarter, healthier, and more connected future.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.rmc.es/denominacionessociales.aspx?lang=en",
+      "title": "COMPANY NAME",
+      "snippet": "|  |  |  |\n --- \n|  | Registro Mercantil Central Denominaciones Sociales - Publicidad BORME - Estadísticas Societaria | ESP ENG |\n\n# Registro Mercantil Central\n\nDenominaciones Sociales - Publicidad BORME - Estadísticas Societaria\n\n# COMPANY NAME/LEGAL NAME\n\n## Request Criteria [...] 8º- The abbreviation or anagram of the company may not be added to it, in accordance with section 398.2 of the Mercantile Register Regulations currently in force and the Resolution from the General Directorate of Registers and Notaries published in the BOE (Official Gazette of the Spanish State) on the 14th of January 1.998. [...] 3.- The companies mentioned in points 1 and 2 above, which include words or generic expressions or those lacking a differentiating effect. (There is a list of terms or generic expressions at the public's disposal in the Central Mercantile Register, as envisaged in Section 10 of the Ministerial Order of the 30th December 1.991.)\n\nVI. MEANS OF REQUESTING THE SIMPLE NOTE FOR NAMES\n\na) Directly in the offices of the Mercantile Central Register, with a form for a simple note for names.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.sysmex-europe.com/company/news-and-events/news-listings/news-details/sysmex-spain-strengthens-its-commitment-to-innovation-and-relocates-its-headquarters-to-barcelonas-leading-science-and-technology-hub",
+      "title": "Sysmex Spain strengthens its commitment to innovation and relocates its headquarters to Barcelona’s leading science and technology hub - News details",
+      "snippet": "With established locations in Madrid and Barcelona, SID is currently expanding internationally, with the ambition of building a European model that places science at the heart of economic and social development. As a strategic partner, SID provides specialised infrastructure and an integrated services platform designed to meet the needs of key sectors such as biotechnology, life sciences, advanced technology and mobility.\n\nMore information at: www.wearesid.com [...] Its approach combines international expertise, local knowledge and a people-centred vision focused on creating spaces that contribute to the transformation and growth of organisations. Today, Korus Group has 250 employees and delivers around 500 projects each year, with a presence across Europe and Asia-Pacific.\n\nIn Spain, the Group has an office in Madrid and operates throughout mainland Spain.\n\nwww.korusgroup.com\n\nContact: [...] With growth of more than 20% over the past two fiscal years, the Spanish subsidiary has established itself as one of the most dynamic companies within the Sysmex group in Europe. The relocation reflects the rapid evolution of the business in Spain, the ambition to become part of a leading scientific ecosystem with state-of-the-art infrastructure, and the company’s commitment to providing an optimal working environment that promotes employee wellbeing through a modern and sustainable design.",
+      "published_date": null
+     },
+     {
+      "url": "https://investinmadrid.com/en",
+      "title": "Business in Madrid - Invest-in-Madrid",
+      "snippet": "When it comes to investing, certainty and clear rules that do not change halfway through are needed. The Community of Madrid provides predictability, confidence, stability, and legal certainty to companies, which are key for investors to feel secure with their investment.\n\n02\n\n### Administrative afility [...] Skip to the content\n\ninfo@investinmadrid.com   O`Donnell, 12. 28009 Madrid\n\nContact \n\nEng    Esp \n\n, with a growth rate of 3.6%. GDP per capita: €44,749 (37.1% above the national average).\n\nA leader in new business creation in 2023.1 out of every 4 of the national total.   \n74 new companies were born each day.\n\n2nd region in the EU for technology-related employment.304,300 professionals in high-tech industries or services (30% of the total in Spain). [...] 13\n\n### Investment\n\nOver the past five years, the Madrid region has averaged €19.5 billion in annual gross flows of foreign direct investment (IED), accounting for 60% of the total flows received in Spain.\n\n60ENGx1 data-lazy-srcset=\n\nFDI Inflows\n\n19,547\n\nMILLIONS OF € EACH YEAR (2020-2025)\n\n68-ENG@x1 data-lazy-srcset=\n\nFDI stock\n\n411.990\n\nGlobalinvex\n\nStockIEDx1 data-lazy-srcset=\n\n14\n\n### Foreign companies",
+      "published_date": null
+     },
+     {
+      "url": "https://www.jungheinrich.com/en/newsroom/jungheinrich-opens-new-spare-parts-centre-in-madrid-2244422",
+      "title": "Jungheinrich opens new spare parts centre in Madrid – strengthening of logistics in Southern Europe",
+      "snippet": "Learn more\n  + Annual General Meeting 2026 \n\n    Investor relations\n\n     Annual General Meeting 2026 \n    - Annual General Meeting 2025\n    - Annual General Meeting 2024\n    - Annual General Meeting 2023\n    - Annual General Meeting 2022\n    - Annual General Meeting 2021\n    - Annual General Meeting 2020\n    - Annual General Meeting 2019\n\n    Visual GB 2025\n\n    LATEST FINANCIAL PUBLICATION\n\n    Annual Report 2025 [...] Build your career at Jungheinrich and become part of an innovative team that is shaping the intralogistics of tomorrow with passion and team spirit.\n\n   Learn more\n Investor relations \n\n  Startpage\n\n   Investor relations \n  + Our share \n\n    Investor relations\n\n     Our share \n    - Analyst recommendations\n    - Dividend\n    - Total return calculator\n    - FAQ\n\n    Visual GB 2025\n\n    LATEST FINANCIAL PUBLICATION\n\n    Annual Report 2025 [...] parts for customers in Spain and Portugal. This has resulted in a 20 per cent decrease in carbon emissions, which makes a contribution to our Strategy 2030+.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "2f87dd9cf33c80fedfc231f0": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Zentrolix Dynamics Ibérica S.L.",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "3e2c5da6b36388f4264eefeb": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Zentrolix Dynamics Ibérica SL",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "433af4dce2ebf968ebc0b483": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Ibérica España filial empresa",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://zentrolixgroup.com",
+      "title": "Zentrolix",
+      "snippet": "Founded with a bold vision to integrate technology, sustainability, and commerce, Zentrolix Group brings together innovative ventures across multiple industries. From Zayaan Electronics delivering smart living solutions, to Maaun offering pure, accessible drinking water, and Kinuun redefining e-commerce convenience—we aim to improve everyday life while solving real-world challenges. We are not just a business group—we are a movement towards a smarter, healthier, and more connected future. [...] # Welcome\n\n#### Welcome to Zentrolix Group—a multi-venture business group driven by innovation and purpose. From modern consumer electronics and purified drinking water to advanced e-commerce and international trade, we’re committed to enhancing everyday living and shaping a smarter future.\n\n# Our Core Businesses\n\n##### Zayaan Electronics\n\nDelivering the future of tech—LED TVs, smart gadgets, and more.\n\nRead More\n\n##### Maaun Water Solutions [...] © Zentrolixgroup, All Right Reserved.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.zund.com/es/news/zund-iberica",
+      "title": "Zünd establece una filial en España",
+      "snippet": "Desde principios de este año, Sign-Tronic S.A., operando ahora bajo el nombre de Zund Ibérica, es una filial al cien por cien de Zünd Systemtechnik AG.Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://textualia.com/es/blog/traduccion-estatutos-sociales-filial-espanola",
+      "title": "Abrir filial española de una empresa extranjera: estatutos sociales y traducción jurada",
+      "snippet": "Sociedad mercantil española independiente (S.L. o S.A.) participada por la matriz.\n Personalidad jurídica propia, separada de la matriz.\n Responsabilidad limitada al capital aportado (la matriz no responde con su patrimonio).\n Tributa en España por sus beneficios (Impuesto de Sociedades español).\n Requiere capital social: 3.000 € mínimo (S.L.) o 60.000 € mínimo (S.A.).\n\n### Sucursal española (branch) [...] España es destino habitual para empresas extranjeras que abren operaciones locales: tecnológicas estadounidenses con clientes españoles, consultoras británicas post-Brexit, grupos franceses y alemanes con socios industriales españoles. La forma más común es la constitución de filial española — una sociedad limitada (S.L.) o anónima (S.A.) participada por la matriz extranjera. [...] Extensión de la matriz extranjera — no es persona jurídica nueva.\n Sin personalidad jurídica propia — la matriz responde de las operaciones.\n Tributa en España por los rendimientos atribuibles a la sucursal (Impuesto sobre la Renta de no Residentes con establecimiento permanente).\n No requiere capital específico.\n Se inscribe en el Registro Mercantil como sucursal de la matriz.",
+      "published_date": null
+     },
+     {
+      "url": "https://khello-partners.com/como-abrir-una-sucursal-o-filial-en-espana-siendo-una-empresa-extranjera",
+      "title": "Cómo abrir una sucursal o filial en España siendo una empresa extranjera - Khello & Partners",
+      "snippet": "La Filial (Subsidiary): Es una sociedad española con personalidad jurídica propia, completamente independiente de la matriz extranjera (que actúa simplemente como socia o accionista mayoritaria). La mayor ventaja de crear filial en España es que la responsabilidad de la empresa matriz queda estrictamente limitada al capital aportado. Además, tiene sus propios órganos de administración (como un Consejo de Administración o un Administrador Único). [...] En definitiva, crear filial en España es la opción más segura, estratégica y rentable para las empresas extranjeras que desean operar a largo plazo en el mercado español. Aunque los trámites iniciales impliquen la validación internacional de poderes, traducciones juradas y un estricto cumplimiento normativo ante el Registro Mercantil y la Agencia Tributaria, los beneficios derivados de la limitación de responsabilidad y la mejora de la reputación corporativa justifican sobradamente el esfuerzo. [...] A pesar de una planificación meticulosa, la entrada en un nuevo país siempre conlleva el riesgo de posibles fricciones o incumplimientos contractuales por parte de terceros. Para proteger la inversión a largo plazo, la filial debe asegurarse de que sus contratos comerciales incluyan jurisdicción en España y contar de antemano con un sólido respaldo para la resolución de disputas y litigios corporativos. Esto permite actuar con rapidez y contundencia si un proveedor incumple sus obligaciones o",
+      "published_date": null
+     },
+     {
+      "url": "https://energreenib.com/energreen-inaugura-su-nueva-filial-en-espana-para-impulsar-la-innovacion-en-el-sector-agricola-forestal-y-de-la-conservacion-vial-y-urbana",
+      "title": "Energreen inaugura su nueva filial en España para impulsar la innovación en el sector agrícola, forestal y de la conservación vial y urbana - Energreen Ibérica",
+      "snippet": "ventajas y la eficiencia de nuestras máquinas y soluciones en términos prácticos de métricas y retorno de la inversión.», añadió Nicola. Con la apertura de Energreen Ibérica, la empresa reafirma su compromiso con la innovación y el soporte al cliente en el sector agrícola, forestal y de conservación vial. Esta nueva filial no solo fortalecerá la presencia de Energreen en el mercado ibérico, sino que también proporcionará un soporte postventa más cercano y personalizado, asegurando que los [...] : Establecimiento de una oficina logística y un centro de gestión de recambios. Esta infraestructura permitirá una respuesta rápida y eficiente a las necesidades de los clientes, mejorando significativamente la disponibilidad de piezas y el soporte técnico. [...] asegurando que los clientes puedan aprovechar al máximo las avanzadas soluciones tecnológicas de la empresa. Energreen continúa su misión de liderar la industria con productos y soluciones que se posición al top de la calidad funcional, diseñados específicamente para satisfacer las necesidades de los profesionales del sector.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "4364da31ebd4217a7529b2f9": {
+   "op": "extract",
+   "request": {
+    "url": "https://zentrolixtechnology.com/",
+    "query": "sede, España, Ibérica, Dynamics, empresa legal name, servicios, oficinas"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "4a187b78dd0dfcc6a1cbe440": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics Ibérica NIF domicilio social Registro Mercantil",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://empresite.eleconomista.es/ELEVEN-DYNAMICS-IBERICA.html",
+      "title": "Eleven Dynamics Iberica S.l. - CIF y dirección",
+      "snippet": "¿Dónde está el domicilio Social de Eleven Dynamics Iberica S.l.? Se encuentra en Calle Calabria, 273, Barcelona , 08029 , Barcelona.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/eleven-dynamics-iberica",
+      "title": "Eleven Dynamics Iberica SL: teléfono, CIF y dirección",
+      "snippet": "Eleven Dynamics Iberica SL ubicada en Barcelona. Domicilio social actual CALLE CALABRIA, 273. Municipio BARCELONA Provincia Barcelona. Registro Mercantil",
+      "published_date": null
+     },
+     {
+      "url": "https://www.iberinform.es/empresa/2208400/dalton-dynamics-iberica-sl",
+      "title": "Dalton Dynamics Iberica Sl Sucursal En España",
+      "snippet": "Concretamente, el domicilio de Dalton Dynamics Iberica Sl Sucursal En España se encuentra en Calle Venerable, 1, Bj. 42100, Agreda (soria). España., con el ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://www.ibericadeautomatismos.com/aviso-legal",
+      "title": "Aviso legal - Ibérica de Automatismos",
+      "snippet": "Ir al contenido\n\nWorldwide Shipping\n\nINICIAR SESIÓN/REGISTRARSE\n\nES / EN\n\n, se informa a los usuarios que el titular de este sitio web es:\n\nIBERICA DE AUTOMATISMOS, S.A.  \nCIF: A48148118  \nDomicilio: C/ Uribitarte, 18 – 48001 Bilbao (Bizkaia)  \nCorreo electrónico: contacto@ibericadeautomatismos.com  \nSociedad inscrita en el Registro Mercantil de Vizcaya, Tomo 1325, Libro 866, Sección 3ª de Sociedades Anónimas, Folio 146, Hoja 8423, inscripción 1ª.\n\n2. Condiciones de uso [...] El sitio web puede incluir enlaces a sitios de terceros.  \nEn ningún caso IBERICA DE AUTOMATISMOS, S.A. asumirá responsabilidad por los contenidos, informaciones o servicios que pudieran aparecer en dichos sitios, que tendrán carácter exclusivamente informativo y no implican relación comercial ni aprobación por parte de la empresa.\n\n6. Legislación aplicable y jurisdicción [...] El acceso y uso del sitio web www.ibericadeautomatismos.com implican la aceptación plena y sin reservas de las condiciones establecidas en este Aviso Legal.  \nEl usuario se compromete a hacer un uso adecuado de los contenidos y servicios ofrecidos en el sitio web, y a no emplearlos para actividades ilícitas, contrarias a la buena fe o al orden público.\n\n3. Propiedad intelectual e industrial",
+      "published_date": null
+     },
+     {
+      "url": "https://sede.registradores.org/site/invitado/mercantil/flow?p=31&nr=true",
+      "title": "Información mercantil",
+      "snippet": "### ¿Es un usuario abonado?\n\nPor favor, acceda al portal para realizar sus solicitudes.\n\n# Información mercantil\n\nSeleccione el tipo de búsqueda y complete la información para realizar la búsqueda.\n\nEs necesario seleccionar una de las dos opciones para continuar.\n\nIntroduzca la denominación social, el NIF de la sociedad o el IRUS.\n\nEs necesario seleccionar uno de los resultados para continuar.\n\n# ¿Qué certificado utilizar? [...] El Colegio de Registradores puede requerir en algunos trámites la identificación electrónica del solicitante. Para identificarse y, en su caso, firmar electrónicamente, se requerirá contar con un Certificado Digital (o DNIe) vigente que corresponda a una de las siguientes clasificaciones: persona física (con o sin atributos) o representante de entidad y donde su NIF aparezca en el campo “Asunto” o “SerialNumber”, siendo este el dato usado para su identificación dentro del sistema. [...] El Colegio de Registradores puede requerir en algunos trámites la identificación electrónica del solicitante. Para identificarse y, en su caso, firmar electrónicamente, se requerirá contar con un Certificado Digital (o DNIe) vigente que corresponda a una de las siguientes clasificaciones: persona física (con o sin atributos) o representante de entidad y donde su NIF aparezca en el campo “Asunto” o “SerialNumber”, siendo este el dato usado para su identificación dentro del sistema.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "4dce4a7002a641a1e8f2fb68": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica SL\" sanción expediente",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmv.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://cnmv.es/DocPortal/Publicaciones/Informes/Informe_Anual_2018_Anexos_Est3.pdf",
+      "title": "[PDF] Anexos estadísticos III: regulación y supervisión - CNMV",
+      "snippet": "de mercado). Se sanciona a la sociedad cotizada y a su presidente con multas de 125.000 y 30.000 euros, res­ pectivamente, y a la ESI con multa de 40.000 euros. [...] de abuso de mercado). Se sanciona a la sociedad cotizada y a su director financiero con multas de 150.000 y 30.000 euros, respectivamente, y a la ESI con multa de 40.000 euros. (9/18) Resolución del Consejo de la CNMV de 17 de abril de 2018 Resuelve el expediente sancionador incoado a una persona física por la presunta comisión de una infracción muy grave del artículo 99, letra i), de la LMV (por manipulación de mercado en relación con acciones de varias sociedades cotizadas). Se la sanciona [...] Se la sanciona con multa de 280.000 euros.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmv.es/portal/consultas/registrosanciones/verregsanciones?page=11&lang=es",
+      "title": "CNMV - Registro público de sanciones impuestas por la CNMV",
+      "snippet": "| 17/07/2023\") | Resolución de 17 de julio de 2023, de la Comisión Nacional del Mercado de Valores, por la que se publican las sanciones por infracciones muy graves impuestas a Esfera Capital, SA, don José Antonio Andrés Ruiz, doña Isabel María Andrés Ruiz, don Felipe Andrés Ruiz, don Fernando Cantón Ruiz, Universal UP2ME, SL, y don Jordi Busoms Julia (BOE de 28 de julio de 2023). |  | [...] # Registro público de sanciones impuestas por la CNMV [...] Este sitio web contiene enlaces a sitios web de terceros con políticas de privacidad ajenas a la de la CNMV. Al visualizarlos y acceder a ellos, usted acepta las cookies instaladas por terceros y sus políticas de privacidad y cookies.\n\n## Configuración de cookies\n\nEste sitio web utiliza cookies y/o tecnologías similares que almacenan y recuperan información cuando se navega. Para más información, visite la Política de cookies\n\n## Cookies técnicas",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmv.es/portal/consultas/registrosanciones/verregsanciones?page=13&lang=es",
+      "title": "CNMV - Registro público de sanciones impuestas por la CNMV",
+      "snippet": "| 14/12/2022\") | Resolución de 14 de diciembre de 2022, de la Comisión Nacional del Mercado de Valores, por la que se publica la sanción por infracción grave impuesta a Squirrel Capital, SL (BOE de 26 de diciembre de 2022). |  | [...] # Registro público de sanciones impuestas por la CNMV [...] | 14/12/2022\") | Resolución de 14 de diciembre de 2022, de la Comisión Nacional del Mercado de Valores, por la que se publica la sanción por infracción muy grave impuesta a Codere, SA (BOE de 26 de diciembre de 2022). |  |\n| 14/12/2022\") | Resolución de 14 de diciembre de 2022, de la Comisión Nacional del Mercado de Valores, por la que se publica la sanción por infracción grave impuesta a Renta 4 Banco, SA (BOE de 26 de diciembre de 2022). |  |",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmv.es/portal/consultas/registrosanciones/verregsanciones?page=17&lang=es",
+      "title": "CNMV - Registro público de sanciones impuestas por la CNMV",
+      "snippet": "# Registro público de sanciones impuestas por la CNMV [...] Este sitio web contiene enlaces a sitios web de terceros con políticas de privacidad ajenas a la de la CNMV. Al visualizarlos y acceder a ellos, usted acepta las cookies instaladas por terceros y sus políticas de privacidad y cookies.\n\n## Configuración de cookies\n\nEste sitio web utiliza cookies y/o tecnologías similares que almacenan y recuperan información cuando se navega. Para más información, visite la Política de cookies\n\n## Cookies técnicas [...] ## Aviso de cookies\n\nEste sitio web utiliza cookies propias y de terceros para fines técnicos, de personalización de las visitas, análisis del sitio y de publicidad comportamental. Estas últimas nos permiten obtener datos sobre tus hábitos de navegación (p.ej. páginas visitadas) y obtener perfiles para mejorar nuestros contenidos.\n\nPara más información, consulta nuestra Política de cookies",
+      "published_date": null
+     },
+     {
+      "url": "http://www.cnmv.es/Portal/legislacion/legislacion/tematico.aspx?id=9&idpf=3",
+      "title": "CNMV - LIBRO 8. Supervisión, inspección y sanción",
+      "snippet": "# LIBRO 8. Supervisión, inspección y sanción [...] ## Aviso de cookies\n\nEste sitio web utiliza cookies propias y de terceros para fines técnicos, de personalización de las visitas, análisis del sitio y de publicidad comportamental. Estas últimas nos permiten obtener datos sobre tus hábitos de navegación (p.ej. páginas visitadas) y obtener perfiles para mejorar nuestros contenidos.\n\nPara más información, consulta nuestra Política de cookies [...] Se utilizan para el correcto funcionamiento del sitio.\n\n## Cookies de personalización\n\nPermiten recordar información para que el usuario acceda al servicio con determinadas características que pueden diferenciar su experiencia de la de otros usuarios. Por ejemplo, el idioma elegido u otras opciones que permiten una mejora en la accesibilidad a la web.\n\n## Cookies de análisis",
+      "published_date": null
+     },
+     {
+      "url": "http://www.cnmv.es/Portal/legislacion/legislacion/tematico.aspx?id=9&idpf=5",
+      "title": "CNMV - LIBRO 8. Supervisión, inspección y sanción",
+      "snippet": "# LIBRO 8. Supervisión, inspección y sanción [...] ## Aviso de cookies\n\nEste sitio web utiliza cookies propias y de terceros para fines técnicos, de personalización de las visitas, análisis del sitio y de publicidad comportamental. Estas últimas nos permiten obtener datos sobre tus hábitos de navegación (p.ej. páginas visitadas) y obtener perfiles para mejorar nuestros contenidos.\n\nPara más información, consulta nuestra Política de cookies [...] Se utilizan para el correcto funcionamiento del sitio.\n\n## Cookies de personalización\n\nPermiten recordar información para que el usuario acceda al servicio con determinadas características que pueden diferenciar su experiencia de la de otros usuarios. Por ejemplo, el idioma elegido u otras opciones que permiten una mejora en la accesibilidad a la web.\n\n## Cookies de análisis",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "65de63a0568605fb17b027b4": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics Ibérica SL cuentas anuales facturación empleados",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://softwaredynamicsgroup.com/es",
+      "title": "Dynamics 365 para multinacionales",
+      "snippet": "Nóminas, facturación electrónica de impuestos, desembolsos, arrendamientos, alquileres, flota, almacenamiento, activos fijos, minería, petróleo",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cdti.es/sites/default/files/2023-05/13158_164164201294742_compressed.pdf",
+      "title": "[PDF] INFORME - CDTI",
+      "snippet": "PARA CABLES MEDIANTE HORMIGÓN RECICLADO, DISEÑO Y OPTIMIZACIÓN DE SU PUESTA EN OBRA MEDIANTE MÉTODOS MECÁNICOS. (2/5)  VANCAST COMUNICACION ON LINE SL DESARROLLO DE LA PLATAFORMA INTERACTIVA INTERNET TV Y DEL SISTEMA DE GESTIÓN DE SUS CONTENIDOS (2/2)  VANIOS CONSULTING SL MINIATURIZACIÓN DE DISPOSITIVO HARDWARE DE AUTENTICACIÓN BASADO EN HUELLA Y NUEVAS FUNCIONALIDADES VARIADORES ELECTRONICOS CARRETILLAS ELEVADORAS SL VECCO (EUREKA, EUR-20090039). VECTOR SOFTWARE FACTORY SL APLICACIÓN DE [...] INTEGRADAS DE COMPUTACIÓN EN LA NUBE AL SERVICIO DE LA EMPRESA (2/4)  SAFT BATERIAS SL DESARROLLO DE TECNOLOGÍAS DE GENERACIÓN, DISTRIBUCIÓN Y ALMACENAMIENTO DE ENERGÍA EN VEHÍCULOS ESPECIALES (4/4)  SAGE LOGIC CONTROL SL SISTEMA UNIFICADO MÓVIL AVANZADO (4/4)  SAICA PACK SOCIEDAD LIMITADA TECNOLOGÍAS DE TRATAMIENTO Y PROCESADO DEL CARTÓN ONDULADO PARA SU INTRODUCCIÓN EN NUEVAS APLICACIONES SAIMA SISTEMAS SL SOLUCION COMPLETA EMV “CHIP” PASARELA DE PAGOS SAINT GOBAIN CRISTALERIA SL TECNOLOGÍA [...] DESARROLLOS Y SOLUCIONES INDUSTRIALES BASADOS EN RFID (2/6)  CARTRYPORC SL PRODUCTOS CÁRNICOS ELABORADOS A PARTIR DE CARNES DE CERDOS SELECCIONADOS (3/3) CARVER ADVANCED SYSTEMS SL DEFINICIÓN Y DESARROLLO DE UN SISTEMA PARA FACILITAR LA CONSTRUCCIÓN DE APLICACIONES DE GESTIÓN J2EE, BASADO EN UN GENERADOR AUTOMÁTICO DE CÓDIGO Y OTRO DE INTERFAZ DE USUARIO A PARTIR DE ANOTACIONES CASA AMETLLER SL PREPARADO DE FRUTA FRESCA BASADO EN MODELOS MATEMÁTICOS PREDICTIVOS CASA MAS ALIMENTACION SL",
+      "published_date": null
+     },
+     {
+      "url": "https://www.inditex.com/itxcomweb/ad/es/inversores/informacion-financiera",
+      "title": "INDITEX | Información Financiera",
+      "snippet": "Gobierno Corporativo\n\nInforme Anual de Gobierno Corporativo pdf Download\n\nInforme Anual de Remuneraciones pdf Download\n\nInforme Integrado\n\nMemoria Anualpdf Download\n\nInformación Oficial Remitida a la CNMV en Formato Electrónico Único Europeo (Consolidada e Individual)zip Download\")\n\nInformación Financiera\n\nCuentas Anuales e Informe de Gestión Consolidadospdf Download\n\nCuentas Anuales e Informe de Gestión Individuales pdf Download\n\nCuentas Consolidadas Primer Semestrepdf Download [...] Información Financiera\n\nCuentas anuales, informe de gestión e informe de auditoría (consolidado)pdf Download\")\n\nCuentas anuales, informe de gestión e informe de auditoría (individual)pdf Download\")\n\nCuentas Consolidadas Primer Semestrepdf Download\n\nSostenibilidad\n\nInforme de Sostenibilidadpdf Download\n\nGobierno Corporativo\n\nInforme Anual de Gobierno Corporativopdf Download\n\nInforme Anual de Remuneracionespdf Download\n\nInforme integrado\n\nMemoria Anualpdf Download [...] Cuentas anuales, informe de gestión e informe de auditoría (consolidado)pdf Download\")\n\nCuentas anuales, informe de gestión e informe de auditoría (individual)pdf Download\")\n\nCuentas Consolidadas Primer Semestrepdf Download\n\nSostenibilidad\n\nEstado de Información No Financierapdf Download\n\nGobierno Corporativo\n\nInforme Anual de Gobierno Corporativo pdf Download\n\nInforme Anual de Remuneracionespdf Download\n\nInforme Integrado\n\nMemoria Anualpdf Download",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/wisloka-investment",
+      "title": "Data Centre Dynamics Spain SL: teléfono, CIF y dirección",
+      "snippet": "El teléfono de DATA CENTRE DYNAMICS SPAIN SL es 911331762. El CIF de DATA CENTRE DYNAMICS SPAIN SL es B85733038. Esta empresa tiene como propósito COMERCIO",
+      "published_date": null
+     },
+     {
+      "url": "https://www.iberdrola.com/documents/20125/42388/IB_Informe_Financiero_Anual.pdf",
+      "title": "Información financiera anual Iberdrola, S.A. y sociedades dependientes 2024",
+      "snippet": "41.689  y 41.448 empleados, de los cuales 10.340 y 9.950 son mujeres, respectivamente. \n\nEl número medio de empleados a nivel consolidado corresponde a la totalidad de los \n\nempleados en aquellas sociedades consolidadas por el método de integración global, así \n\ncomo a los empleados de las operaciones conjuntas determinado de acuerdo con el \n\nporcentaje de participación en las mismas. \n\n# 41. Tributos \n\nEl detalle de este epígrafe del Estado consolidado del resultado, expresado en millones de [...] # 2.b) Normativa emitida pendiente de aplicación \n\nPor otro lado, a la fecha de formulación de estas Cuentas anuales consolidadas se habían \n\nemitido las siguientes normas, modificaciones e interpretaciones cuya fecha efectiva es igual \n\no posterior a los ejercicios iniciados a partir del 1 de enero de 2025:     \n\n> sin dato sin dato\n\nAplicación obligatoria \n\nNorma  sin dato  IASB  Unión \n\nEuropea \n\nModificaciones a la NIC 21  Falta de intercambiabilidad  1/1/2025  1/1/2025 [...] 15/2010, de 5 de julio, de modificación de la Ley 3/2004, de 29 de diciembre, por la que se \n\nestablecen medidas de lucha contra la morosidad en las operaciones comerciales, la Ley \n\n18/2022, de 28 de septiembre, de creación y crecimiento de empresas, y de acuerdo con la \n\nResolución de 29 de enero de 2016, del Instituto de Contabilidad y Auditoría de Cuentas, \n\nsobre la información a incorporar en la Memoria de las Cuentas anuales en relación con los",
+      "published_date": null
+     },
+     {
+      "url": "https://www.antolin.com/es/informacion-financiera",
+      "title": "Información Financiera | Antolin",
+      "snippet": "## Informe Anual\n\n|  |  |  |\n --- \n|  | SPANISH | ENGLISH |\n| Informe Integrado 2025 |  |\n| Informe Integrado 2024 |\n| Informe Anual 2023 |\n| Informe Anual 2022 |\n| Informe Anual 2021 |\n| Informe Anual 2020 |\n| Informe Anual 2019 |\n| Informe Anual 2018 |\n| Informe Anual 2017 |\n| Informe Anual 2016 |\n| Informe Anual 2015 |\n| Informe Anual 2014 |\n| Informe Anual 2013 |\n| Informe Anual 2012 |\n| Informe Anual 2011 |\n\n## Cuentas consolidadas [...] Por territorios, Asia-Pacífico lidera el crecimiento de la compañía con un aumento de las ventas del 21%, hasta 618 millones. Destaca el aumento del 31% de los ingresos en China, frente a una caída de la producción del mercado del 3,5%. Europa ingresó 2.734 millones de euros y la región de NAFTA aportó 1.946 millones; mientras Mercosur alcanzó los 90 millones, un 2% más.\n\nInformación adicional: Sitio Web de Inversores\n\n545\n\nInformes\n\n|\n|  |\n\n## Informe Anual [...] Pasar al contenido principal\n\n\n\n Home\n Proveedores\n Inversores\n Trabaja con nosotros\n Canal Transparencia\n Enlaces empleado\n\n Información Financiera\n Noticias\n\n Español\n English\n 简体中文\n Deutsch",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "69d2b8ba89c410dfbe363b5b": {
+   "op": "search",
+   "request": {
+    "query": "riesgos seguro responsabilidad civil producto agua envasada embotellado contaminación retirada de producto España",
+    "max_results": 4,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.youtube.com/watch?v=7kGpbgCScTE",
+      "title": "La responsabilidad civil de productos defectuosos tras la Directiva 2024/2853 de la Unión Europea.",
+      "snippet": "[38:55] muy en cuenta, productos de después del 9 del 12 del 2026 y será aplicable directiva, la directiva probablemente en un 90 o más de un 90%.\n[39:09] Y el 10% restante tendrá que ser objeto de esa regulación específica o bien del Parlamento español o bien de la\n[39:17] modificación de la 1/2007, Real Decreto Legislativo 1/2007, Ley General de Consumidores y Usuarios,\n[39:26] libro tercero. Y luego dos recomendaciones muy importantes, una, a gerentes de riesgos, por favor actualizar [...] [8:13] una fecha para que no se nos olvide a ninguno de los que estamos en la sala y de los que estáis online. 9 del 12 del\n[8:21] 2026. ¿Por qué? Porque es la fecha, el 10 en cuenta para todos los productos\n[8:28] que se comercialicen a partir de ese momento están eh están eh entra en\n[8:36] vigor, por así decir, la nueva directiva.\n[8:40] Y entonces diréis, \"Bueno, pero España siempre es perezosa a la hora de implementar las directivas europeas en [...] [29:12] riesgos del desarrollo. Si es que realmente en medicamentos se descubre posteriormente que tal hormona, que tal\n[29:19] tratamiento, tal medicamento ha podido tener efectos negativos eh en las personas.\n[29:28] Con lo cual eh no sabemos cómo va a quedar en España, pero lo cierto es que si para diciembre, 9 de diciembre del\n[29:35] 2026 podríamos decir que la directiva será de obligado cumplimiento en España",
+      "published_date": null
+     },
+     {
+      "url": "https://es-us.finanzas.yahoo.com/noticias/retiran-650-000-botellas-agua-193427376.html",
+      "title": "Retiran más de 650,000 botellas de agua en EE.UU. por condiciones insalubres de producción",
+      "snippet": "La retirada comenzó el 6 de febrero y el 26 de febrero la agencia la clasificó como un retiro de Clase II, lo que significa que el uso del producto podría causar efectos adversos temporales o médicamente reversibles en la salud.\n\nLos productos afectados incluyen varias presentaciones de agua embotellada de la marca Valley Springs, entre ellas envases de 1 galón y 2.5 galones, además de agua para bebés, agua para mascotas, agua con flúor añadido y agua destilada. [...] Los retiros de agua embotellada suelen activarse cuando se detectan fallas en los estándares sanitarios o de producción, ya que incluso pequeñas irregularidades pueden representar riesgos potenciales para consumidores.\n\nMira la señal en vivo de Comercio TVaquíy mantente al día en la actualidad financiera\n\nThe post Retiran más de 650,000 botellas de agua en EE.UU. por condiciones insalubres de producción appeared first on Comercio TV.\n\nCondiciones  y Política de privacidad\n\nPanel de privacidad [...] Entre los productos retirados figuran:\n\n Agua embotellada Valley Springs 100% natural de 1 galón\n Agua embotellada Valley Springs 100% natural de 2.5 galones\n Agua para bebés Valley Springs de 1 galón\n Agua para perros Daisy's Valley Springs de 1 galón\n Agua Valley Springs con flúor añadido de 1 galón\n Agua destilada al vapor Valley Springs de 1 galón\n\nSegún la FDA, los productos fueron distribuidos principalmente en Illinois y Wisconsin.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.instagram.com/reel/DVWuqKwkj29?hl=en",
+      "title": "Instagram",
+      "snippet": "Alerta de salud pública: retiro de botellas plásticas de agua  \n  \nLa FDA anunció el retiro de productos de agua embotellada de la marca Valley Springs y Valley Springs Artesian Gold, LLC por condiciones insalubres en el proceso de producción.  \n  \nQué artículos están afectados  \n• Todos los lotes están incluidos en el retiro  \n• Agua natural  \n• Agua con fluoruro  \n• Agua destilada al vapor  \n• Agua para infantes  \n• Agua para mascotas  \n• Presentaciones de 1 galón y 2.5 galones [...] English summary  \nThe FDA announced a recall of all lots of bottled water products from Valley Springs and Valley Springs Artesian Gold, LLC due to unsanitary production conditions. Products were mainly distributed in Illinois and Wisconsin. Do not consume affected items and return them to the store. Monitor for gastrointestinal symptoms.  \n  \n#agua #AlertaDeSalud #botellas #RecallFDA #drshaps [...] Las mujeres embarazadas, niños pequeños, adultos mayores y personas con el sistema inmunológico debilitado tienen mayor riesgo de complicaciones.  \n  \nComparte esta información. Alguien en tu familia o comunidad puede tener estas botellas en casa.  \n  \n¿Tienes alguna de estas marcas? Revisa hoy.  \n  \nEnglish summary",
+      "published_date": null
+     },
+     {
+      "url": "https://www.infobae.com/estados-unidos/2026/03/04/retiran-de-supermercados-mas-de-650000-botellas-de-agua-por-presuntas-condiciones-insalubres-en-su-envasado",
+      "title": "Retiran de supermercados más de 650.000 botellas ...",
+      "snippet": "Mar 4, 2026 — La FDA ordena el retiro de 651.148 botellas de agua embotellada Valley Springs por incumplimiento de estándares sanitarios federales.Read more",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "7290643c24f943ef525e6981": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica\" SL",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://zentrolixtechnology.com",
+      "title": "Zentrolix",
+      "snippet": "Zentrolix helps businesses build scalable digital infrastructure, streamline operations, and modernize their technology ecosystem. Get StartedExplore Services ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://zentrolixgroup.com",
+      "title": "Zentrolix",
+      "snippet": "Founded with a bold vision to integrate technology, sustainability, and commerce, Zentrolix Group brings together innovative ventures across multiple industries ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://zentricx.com",
+      "title": "Zentricx – Going Beyond Data-Driven → Homepage",
+      "snippet": "Madrid\n\n +34 917 932 993\n C/Paseo de la Castellana, 93 2da Planta, 28046\n\nBogotá\n\n +57 314 437 3870\n CL 72 9 55 OF 502, Bogotá DC, Colombia\n\nMiami\n\n 2625 Weston Road, Suite 105, Weston, FL 33331\n\n About Zentricx\n Services\n Solutions\n Success stories\n Contact\n\n©2025 Zentricx – All Rights Managed.\n\n Privacy policy\n Terms & Conditions [...] Read more ➔\n\nCybersecurity in the Spotlight: The Great Challenge for the Financial Sector in Spain and Latin America\n\nApril 23, 2024\n\n### Cybersecurity in the Spotlight: The Great Challenge for the Financial Sector in Spain and Latin America\n\nApril 23, 2024\n\nCybersecurity in the Spotlight: The Great Challenge for the Financial Sector in Spain and Latin America.\n\nRead more ➔\n\nGenerative AI Hits the Gas: The Major Announcements from Google Cloud Next 2024\n\nApril 14, 2024 [...] April 14, 2024\n\n### Generative AI Hits the Gas: The Major Announcements from Google Cloud Next 2024\n\nApril 14, 2024\n\nZentricx was present at a new Google Cloud Next, which focused on the main innovations around generative AI.\n\nRead more ➔\n\n## ZENTRICX NEWS\n\nSubscribe to our periodic technology news summary.\n\n## Partners\n\n## Business Partners\n\n## Our offices\n\n## Buenos Aires\n\nEsmeralda 950, Piso 15, CABA\n\n## Madrid\n\nC/Paseo de la Castellana 93, 2da planta 28046​\n\n## Bogotá",
+      "published_date": null
+     },
+     {
+      "url": "https://revenuebase.ai/companies/dynamics-systems-integrators/spain/madrid",
+      "title": "Top 14 Dynamics systems integrators based in Madrid, Spain",
+      "snippet": "Sep 28, 2026 — The top 14 of 42 company matches for dynamics systems integrators based in Madrid, Spain, ordered by contacts tracked, with recorded",
+      "published_date": null
+     },
+     {
+      "url": "https://zentriqsoftware.com",
+      "title": "Zentriq Software, AI Tools for Dynamics 365 Business Central",
+      "snippet": "EU-hosted in Frankfurt, app, data & AIGDPR & nFADP compliantOnly sees what you can see in BCYou approve every actionLearn more →\n\nWho uses it\n\n## Six people, six questions\n\nIllustrative roles, not customers. Every question below is one the agent handles today, within your own Business Central permissions.\n\nPurchasing\n\nNadia\n\nAccounts payable\n\n“Which supplier invoices are still waiting to be posted?”\n\nReporting\n\nMarc\n\nController\n\n“Show me receivables over 60 days, by customer.”\n\nSales\n\nSophie [...] One AI agent covers 9 domains of Business Central. No configuration, no consultants, just sign in and start asking.\n\n### Purchasing\n\nPOs, invoices, credit memos, quotes, goods receipt & posting.\n\n### Sales\n\nSales orders, invoices, credit memos, quotes & shipments.\n\n### Finance\n\nJournals, customer/vendor payments, GL entries, ledger entries & bank reconciliation.\n\n### CRM\n\nCustomers, vendors, contacts, employees, opportunities & interactions.\n\n### Inventory [...] See sales order automation →\n\nTwo ways in\n\n## Use our AI, or bring your own.\n\nSame safe writes, always approved inside Business Central.\n\n### Use the Zentriq Agent\n\nOur AI, built into Business Central. Chat, capture and post without ever leaving your ERP.\n\nSee the Agent →### Bring your own AI\n\nConnect Claude or ChatGPT to your Business Central with Zentriq Connect. One link, and your assistant works with your data, safely.\n\nSee Zentriq Connect →\n\nThe Zentriq Agent",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "748bff9435bf7ee9a09678f6": {
+   "op": "extract",
+   "request": {
+    "url": "https://zentrolixtechnology.com/services",
+    "query": "servicios, sector, clientes, España, Ibérica, sociedad, aviso legal, empresa"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "7b9a0ac2b8075a1dac5f2e8a": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica SL\" procedimiento sancionador resolución",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "aepd.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=articulos_infringidos%3AArt%C3%ADculo+9+de+la+LOPD",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "Fecha de firma:\n 1 / 10  Procedimiento Nº: PS/00441/2019 938-300320 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 13/05/2019 se recibe escrito de A.A.A. , administrador de RENTCLINIC, S.L...\n\n  Ver documento\n\n  PS-00441-2019 (124.09 KB)\n\n  Fecha de publicación: [...] ## PS-00058-2022\n\n  1 / 16  Expediente N.º: PS/00058/2022 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Como consecuencia de la notificación el 5 de abril de 2021 de una brecha de seguridad de datos...\n\n  Ver documento\n\n  PS-00058-2022 (131.1 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## REPOSICION-PS-00626-2014 [...] 1 / 17  Procedimiento Nº: PS/00216/2021 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : GUARDIA CIVIL - PUESTO P. DE \\\\\\LOCALIDAD.1 ( \\\\\\PROVINCIA.1 ) (en adelante, el reclamante)...\n\n  Ver documento\n\n  PS-00216-2021 (151.37 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## E-07250-2020",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=conceptos%3A1513",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "## PS-00571-2023\n\n1 / 38 Expediente N.º: EXP202318430 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 28 de septiembre de 2022, se recibió en la Agencia Española de Protección de Datos...\n\nVer documento\n\nFecha de publicación:\n\nFecha de firma:\n\n## PS-00188-2023 [...] ## PS-00314-2025\n\n1 / 27  Expediente N.º: EXP202401598 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR ANTECEDENTES .......................................................................................................... 2 PRIMERO: Presentación reclamación...\n\nVer documento\n\nFecha de publicación:\n\nFecha de firma:\n\n## REPOSICION-PS-00279-2024 [...] ## PS-00188-2023\n\n1 / 16 Expediente N.º: EXP202203578 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : D. A.A.A., en nombre y representación de D. B.B.B. (en adelante, la parte reclamante), en fecha 21...\n\nVer documento\n\nFecha de publicación:\n\nFecha de firma:\n\nPortal de la Agencia Española de Protección de Datos\n\nContacto →",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=articulos_infringidos%3AArt%C3%ADculo+6+de+la+LOPD",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "1 / 7 Procedimiento Nº: PS/00427/2018 938-0419 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes HECHOS PRIMERO : A.A.A. (\\en adelante, el reclamante) con fecha 19 de septiembre de 2018 interpuso reclamación...\n\n  Ver documento\n\n  PS-00427-2018 (104.78 KB)\n\n  Fecha de publicación: [...] 1 / 32  Procedimiento Nº: PS/00181/2019 938-051119 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 11/05/2018 tiene entrada en la Agencia Española de Protección de Datos...\n\n  Ver documento\n\n  PS-00181-2019 (238.97 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00110-2019",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=tipo_procedimiento%3AProcedimiento+Sancionador+%28PS%29",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "Fecha de firma:\n 1 / 16  Expediente N.º: EXP202403141 Referencia IMI: A56ID 725710; A60DD 832731; A60DD 907871 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 14 de enero de 2024, se...\n\n  Ver documento\n\n  PS-00406-2025 (142.86 KB)\n\n  Fecha de publicación: [...] Fecha de firma:\n 1 / 12  Expediente N.º: EXP202314903 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 3 de septiembre de 2023 se interpuso reclamación ante la Agencia Española de Protección...\n\n  Ver documento\n\n  PS-00549-2023 (133.32 KB)\n\n  Fecha de publicación: [...] Fecha de firma:\n 1 / 44  Expediente N.º: \\\\\\REFERENCIA.2 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : A.A.A. (en adelante, el reclamante 1) con fecha 14 de mayo de 2024 interpuso reclamación ante...\n\n  Ver documento\n\n  PS-00564-2024 (276.15 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=articulos_infringidos%3AArt%C3%ADculo+22.4+de+la+LOPDGDD",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "1 / 8  Expediente N.º: EXP202506941 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 8 de julio de 2024 se interpuso reclamación ante la Agencia Española de Protección de...\n\n  Ver documento\n\n  PS-00280-2025 (109.29 KB)\n\n  Fecha de publicación: [...] 1 / 7  Expediente N.º: EXP202503028 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 31 de enero de 2025 se interpuso reclamación ante la Agencia Española de Protección de...\n\n  Ver documento\n\n  PS-00487-2025 (98.28 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00615-2025 [...] 1 / 17  Expediente N.º: EXP202416664 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 28 de octubre de 2024 se interpuso reclamación ante la Agencia Española de Protección...\n\n  Ver documento\n\n  PS-00238-2025 (147.44 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00072-2025",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aepd.es/informes-y-resoluciones/resoluciones?f%5B0%5D=articulos_infringidos%3AArt%C3%ADculo+22.1+de+la+LOPDGDD",
+      "title": "Resoluciones reclamaciones | AEPD",
+      "snippet": "1 / 7  Expediente N.º: EXP202416823 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 10 de noviembre de 2024 se interpuso reclamación ante la Agencia Española de Protección...\n\n  Ver documento\n\n  PS-00234-2025 (100.06 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00413-2025 [...] 1 / 17  Expediente N.º: EXP202416664 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 28 de octubre de 2024 se interpuso reclamación ante la Agencia Española de Protección...\n\n  Ver documento\n\n  PS-00238-2025 (147.44 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00072-2025 [...] 1 / 11  Expediente N.º: EXP202413968 RESOLUCIÓN DE PROCEDIMIENTO SANCIONADOR Del procedimiento instruido por la Agencia Española de Protección de Datos y en base a los siguientes ANTECEDENTES PRIMERO : Con fecha 16 de agosto de 2024 se interpuso reclamación ante la Agencia Española de Protección de...\n\n  Ver documento\n\n  PS-00153-2025 (124.28 KB)\n\n  Fecha de publicación:\n\n  Fecha de firma:\n ## PS-00238-2025",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "7dd2f24dfec7c65e590ecd9e": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://open.spotify.com/track/7HfzUIjHlxgwvWhCLHzQzZ",
+      "title": "Cypherix Quantel - song and lyrics by GlitchWaveNyan",
+      "snippet": "Listen to Cypherix Quantel on Spotify. Dance the Trick Dance the TrickRolling Contact Shine. Zentrolix Phasix GlitchWaveNyan 3:12",
+      "published_date": "Thu, 22 Oct 2026 00:00:00 GMT"
+     },
+     {
+      "url": "https://www.facebook.com/100095062264094?locale=zh_CN",
+      "title": "Musa Aminu",
+      "snippet": "zentrolix-site.int.ng/users/dashboard 帖子 Musa Aminu",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=5bll1jNErAI",
+      "title": "CRICKET MATCH | Burhan VS Farhan | MCG | Funny Video",
+      "snippet": "Playing Cricket match in our Mini Ground. CRICKET MATCH | Burhan VS Farhan | MCG | Funny Video | 4-1-2026 | @zentrolix-789 81 views 8mo ago",
+      "published_date": null
+     },
+     {
+      "url": "https://edrisland.com.ng/team.html",
+      "title": "WELDORK - Welding Website Template - EDRISLAND",
+      "snippet": "123 Street, New York, USA. Our Office 123 Street, New York, USA +012 345 67890. Hours Monday - Friday 09:00 am - 07:00 pm Saturday 09:00 am - 12:00 pm Sunday",
+      "published_date": "Tue, 20 Oct 2026 00:00:00 GMT"
+     },
+     {
+      "url": "https://www.facebook.com/100090575437960?locale=mt_MT",
+      "title": "King Ayo Smart",
+      "snippet": "In her response, the respected activist commended the efforts of the foundation in promoting humanitarian initiatives and empowering vulnerable groups across",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "80cf5543dd11cc1a84af2d08": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica SL\" sanción OR concurso OR inhabilitación OR prohibición de contratar",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "boe.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-15272",
+      "title": "BOE-A-2023-15272 Comunicación 1/2023, de 13 de junio, de la Comisión Nacional de los Mercados y la Competencia, sobre criterios para la determinación de la prohibición de contratar por falseamiento de la competencia.",
+      "snippet": "de las empresas o personas que integren sus órganos directivos pueden ser sancionados no procede excluir a las personas físicas del ámbito de aplicación subjetivo de la prohibición de contratar. [...] 1 de la Ley de Defensa de la Competencia en la que hubiese participado la mayoría de los operadores del mercado o cuando el concurso en licitación pública de una de las empresas infractoras de acuerdo con el artículo 1 de la citada Ley fuera necesaria por su especial relevancia (por contar ésta con experiencia o activos especiales). También sería el caso de un abuso de posición de dominio por un monopolista, o en el caso del abuso de posición de dominio colectiva(7). [...] (1) El artículo 71.1 b) de la Ley de Contratos del Sector Público establece que no podrán contratar con las entidades del sector público las personas que hayan sido sancionadas con carácter firme por infracción grave en materia de falseamiento de la competencia. Desde una perspectiva procedimental, el artículo 72 de la Ley establece que determinadas prohibiciones de contratar, entre las que se encuentran las de falseamiento de la competencia, se apreciarán directamente por los órganos de",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2019-107-41",
+      "title": "BORME-A-2019-107-41 SEVILLA",
+      "snippet": "Situación concursal. Procedimiento concursal 159/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: Practicada inscripción de la calificación del concurso como culpable e inhabilitación de DON JUAN ANTONIO ROMERO MEJIAS.- Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO MEJIAS JUAN ANTONIO. Datos [...] Situación concursal. Procedimiento concursal 160/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad así como la INHABILITACION DE DON JUAN ANTONIO ROMERO MEJIAS.- Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO [...] Situación concursal. Procedimiento concursal 161/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE la CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad de esta hoja así como la INHABILITACION DE DON JUAN ANTONIO.ROMERO MEJIAS. Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-7708",
+      "title": "BOE-A-2002-7708 Resolución de 19 de abril de 2002, de la Dirección General del Patrimonio del Estado, por la que se hace público el Acuerdo de la Junta Consultiva de Contratación Administrativa sobre criterios interpretativos en la aplicación de la prohibición de contratar prevista en la letra d) del artículo 20 de la Ley de Contratos de las Administraciones Públicas.",
+      "snippet": "Infracciones y Sanciones en el Orden Social, deroga expresamente, con efectos de 1 de enero de 2001, la Ley 8/1988, de 7 de abril, y los artículos 42 y 45 al 48 de la Ley 31/1995, de Prevención de Riesgos Laborales. [...] 7 de abril, sobre infracciones y sanciones en el orden social, o en materia de seguridad y salud en el trabajo, de conformidad con lo dispuesto en la Ley 31/1995, de 8 de noviembre, sobre prevención de riesgos laborales\". Lógicamente, las remisiones que contiene este artículo deben entenderse realizadas a las disposiciones actualmente vigentes, teniendo en cuenta que el Real Decreto Legislativo 5/2000, de 4 de agosto, por el que se aprueba el texto refundido de la Ley sobre Infracciones y [...] 1. El artículo 20, letra d), de la Ley de Contratos de las Administraciones Públicas considera causa de prohibición de contratar con la Administración la circunstancia concurrente en las personas físicas o jurídicas de \"haber sido sancionadas con carácter firme por infracción grave en materia de disciplina de mercado, en materia profesional o en materia de integración laboral de minusválidos o muy grave en materia social de acuerdo con lo dispuesto en la Ley 8/1998, de 7 de abril, sobre",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-1683",
+      "title": "BOE-A-2024-1683 Resolución de 19 de enero de 2024, del Banco de España, por la que se publican las sanciones de inhabilitación y de inhabilitación y multa impuestas, por la comisión de infracciones graves y muy graves, a cargos de administración y dirección de Pecunia Cards, E.D.E., SL.",
+      "snippet": "su solvencia o viabilidad. [...] entidad en una cobertura insuficiente de los requerimientos de recursos propios, por haberse situado éstos por debajo del 80 por cierto del mínimo requerido durante un periodo de más de seis meses (entre, por lo menos, diciembre de 2021 y diciembre de 2022). [...] tipificada en el artículo 92.d) de la referida Ley 10/2014, consistente en incurrir la mencionada entidad en una cobertura insuficiente de los requerimientos de recursos propios, por haberse situado éstos por debajo del 80 por cierto del mínimo requerido durante un periodo de más de seis meses (entre, por lo menos, diciembre de 2021 y diciembre de 2022).",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2015-127-08",
+      "title": "BORME-A-2015-127-08 BARCELONA",
+      "snippet": "Otros conceptos: JUZGADO MERCANTIL 4 DE BARCELONA, PROCEDIMIENTO CONCURSO VOLUNTARIO 767/2011, SENTENCIA FIRME DE FECHA 01/09/2014, CALIFICACION DEL CONCURSO COMO CULPABLE E INHABILITACION DE DON FRANCISCO JAVIER GURRI PLANA Y DON JOSE CAMPOY PERAGON. Datos registrales. T 33588 , F 188, S 8, H B 231118, I/A 5 ( 1.07.15).\n\n##### 279242 - TECNILABER SYSTEMS SL.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2015/01/14/pdfs/BORME-A-2015-8-08.pdf",
+      "title": "[PDF] Actos de BARCELONA del BORME núm. 8 de 2015 - BOE.es",
+      "snippet": "Otros conceptos: JUZGADO MERCANTIL 7 DE BARCELONA, PROCEDIMIENTO CONCURSO NECESARIO 288/2010, SENTENCIA FIRME DE FECHA 12/06/2014, CALIFICACION DEL CONCURSO DE ESTA SOCIEDAD COMO CULPABLE E INHABILITACION DE LA SOCIEDAD \"LINTONEN SL\". Datos registrales. T 36832 , F 222, S 8, H B 288076, I/A 10 ( 7.01.15).\n10589 - LINTONEN SL. [...] Otros conceptos: JM 1 BARCELONA, PROC.CONCURSO VOLUNTARIO 678/2008, RESOLUCIONES 15/12/2011(JM 1 BCN),22/05/13,FIRME,(AUD.PROVINCIAL BCN) Y 09/09/14(T.SUPREMO),CALIFICACION DEL CONCURSO COMO CULPABLE E INHABILITACION DE DON FERNANDO MARMOL CABALLERO. Datos registrales. T 23426 , F 45, S 8, H B 52752, I/A 17 ( 7.01.15).\n10855 - MANIPULADOS DE ENCUADERNACION DEL VALLES SL. [...] 10634 - TWISTPERFECT SL.\nRevocaciones. ADM.SOLIDAR.: GALAN LLONGUERAS JORDI. Datos registrales. T 41235 , F 89, S 8, H B 383730, I/A 4 ( 5.01.15).\n10635 - ISOEN ENERGY SL.\nOtros conceptos: PERDIDA DE LA CONDICION DE SOCIEDAD UNIPERSONAL. Datos registrales. T 41413 , F 166, S 8, H B 393335, I/A 3 ( 5.01.15).\n10636 - BEAGLE MARKETING & STRATEGY SL.\nCambio de denominación social. NEXE THE WAY OF CHANGE IBERIA SL. Datos registrales. T 43900 , F 61, S 8, H B 231566, I/A 13 ( 5.01.15).",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "851b8f23d61106db44c2b066": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics Iberica SL einforma empresite infocif balance",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://empresite.eleconomista.es/ELEVEN-DYNAMICS-IBERICA.html",
+      "title": "Eleven Dynamics Iberica S.l. - CIF y dirección | Empresite",
+      "snippet": "Dynamics Iberica S.L</b>, CIF B67745208, se encuentra en Calle Calabria núm. 273, (08029), en el municipio de Barcelona, Cataluña.<br/><br/>Con los datos a disposición de INFORMA sobre 23.195 empresas pertenecientes al sector, en el ámbito nacional la facturación alcanza la cifra de 12.202 millones de euros y el promedio de la facturación de ventas entre todas las compañías asciende a los 526 mil euros. Para aportar ulterior información de interés en el ámbito sectorial, la media de antigüedad [...] VERTORYA S.L.\n\nImagen empresa\n\nZERO CLICK PARAMETRICS S.L.\n\nImagen empresa\n\nEVOLIO.AI SOFTWARE S.L.\n\nImagen empresa\n\nSTUDIO PARAGRAM S.L.\n\nImagen empresa\n\nALODAI LABS S.L.\n\nImagen empresa\n\nCLIP APPLES S.L.\n\nImagen empresa\n\nCHOSEN OBJECT S.L.\n\nImagen empresa\n\nELEVATE AGENTS S.L.\n\nImagen empresa\n\nMAVI SMART TECH S.L.\n\n## Preguntas frecuentes\n\n### ¿Cuál es el CIF de Eleven Dynamics Iberica S.l.?\n\nEl CIF es B67745208.\n\n### ¿Cuál es la forma jurídica de Eleven Dynamics Iberica S.l.? [...] Empresite\nusuario foto\nImagen empresa\n\n# Eleven Dynamics Iberica S.l.\n\nActividad principal: 6201 / actividades de programacion informatica. otras actividades: 6312 / portales web. 5829 / edicion de otros programas informaticos, etc\n\nVer más\n\nCerrar\nImagen contacto\nImagen editar\n\nLlamar\n\nSitio web\n\nCómo\n  \nllegar\n\nVer\n  \ninforme\n\n## Información general\n\n### Razón social\n\n### CIF\n\n### Forma jurídica\n\n### Sector\n\n### Fecha de constitución\n\n### Fecha último cambio\n\n### Objeto social\n\n### Actividad",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/eleven-dynamics-iberica",
+      "title": "Eleven Dynamics Iberica SL: telfono, CIF y direccin",
+      "snippet": "dentro del Sistema Internacional de Clasificación en la actividad 73710000. Esta empresa acumula un total de 25 consultas en eInforma. La última consulta se ha producido el 25/10/2026. Para saber a qué tipo de subvenciones puede optar esta empresa y otras similares, puede hacerlo desde esta misma web. ELEVEN DYNAMICS IBERICA S.L. tiene un rango de capital social de 0 a 3.100 €. Existen 3 actos publicados en el BORME y en el Registro Mercantil figura en el apartado de Barcelona.  Si está [...] Consultar\n\nElija el Informe de Empresa que más se adapte a sus necesidades.\n\nEl Informe puede contener, entre otros, los siguientes módulos de información:\n\n¿Quiere buscar otra empresa?\n\n Otros servicios de eInforma:\n\n  + Directivos de empresas\n  + Cif\n  + Prospectos comerciales\n  + Ayudas y Subvenciones para las PYMES\n  + Lista rai\")\n  + Sistema de Análisis de Balances Ibéricos\n  + Morosidad Particulares\n  + BORME\n  + Cuentas Anuales\n\n Últimas actividades buscadas: [...] eInforma, marca de INFORMA D&B S.A.U. (S.M.E.), es el líder en el mercado Español de información de empresas e informes de empresas. Contamos con una base de datos de empresas de más de 600 millones de registros de empresas, donde podrás buscar empresas de todo el mundo, más de 7 millones de agentes económicos nacionales y acceso a Prospecta.\n\nPerfil de Empresa\n\nEl Informe puede incluir:",
+      "published_date": null
+     },
+     {
+      "url": "https://www.axesor.es/Informes-Empresas/1128460/DYNAMIC_SPRAY_IBERICA_SL.html",
+      "title": "Dynamic Spray Iberica sl: Teléfono, CIF y Dirección | Axesor",
+      "snippet": "Dynamic Spray Iberica sl está inscrita en el Registro Mercantil de Valencia. El capital social de esta empresa está en el tramo de 10.001 - 50.000€, con una cantidad de empleados de entre 1 y 10 y un importe de ventas de entre 250.001 y 750.000€. Tiene 1 órgano social activo. [...] Perfil Comercial de Empresa\n\nInformación comercial y mercantil básica.\n\n## Resumen general de Dynamic Spray Iberica sl\n\nDynamic Spray Iberica sl es una empresa constituida hace 29 años, 4 meses y 3 dias en Albal, Valencia. Su número de teléfono es el 961272554 y su CNAE es Otro comercio al por mayor especializado. Su objeto social es La Comercializacion y Reparacion de Maquinaria y Productos Para el Pintado en Polvo.. [...] ayuda\naxesor - conocer para decidir\n\n¿Desea saber más sobre  Dynamic Spray Iberica sl? Regístrese gratis y consiga 1 Perfil Comercial de esta empresa de regalo\n\n# Dynamic Spray Iberica sl, Valencia\n\n## Información General de Dynamic Spray Iberica sl\n\n### Datos básicos\n\n|  |  |\n --- |\n| Nombre | Dynamic Spray Iberica sl |\n| CIF | B96665930 |\n| Forma jurídica | SOCIEDAD LIMITADA |\n| Fecha de constitución | 03/07/1997 |\n\n### Información de contacto",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/EUs6vvKhhloW",
+      "title": "infocif",
+      "snippet": "# Infocif\nID: EUs6vvKhhloW\nWebsite: www.infocif.es\nLegal name: Inforiesgos SA.\nHeadquarters: Valencia, Spain\nLinkedIn: www.linkedin.com/company/infocif · 1,025 followers\nIndustry: Market Research\nIndustry codes: SIC 81, 811, NAICS 54, 541\nCompany type: Privately Held\nFounded: 2010\nSocial profiles: www.facebook.com/infocif, www.twitter.com/infocif, www.crunchbase.com/organization/inga-food, www.youtube.com/user/infocif\nEmail: info@infocif.es\nPhone: +34 960 04 66 27 [...] ## Headcount\n- Now: 7 · +1 yearly (16.7%) · +2 quarterly · 0 monthly\n  - Northern Europe: 1\n  - Eastern Europe: 0\n  - Latin America: 0\n  - Southern Europe: 0\n  - Sub Saharan Africa: 0\n  - Central Asia: 0\n  - Northern America: 0\n  - Australia New Zealand: 0\n  - South Eastern Asia: 0\n  - Polynesia: 0\n  - Southern Asia: 0\n  - Northern Africa: 0\n  - Melanesia: 0\n  - Western Europe: 0\n  - Western Asia: 0\n\n## Financials\n- Annual revenue: 335.40M USD [...] Description: Infocif la mejor herramienta para la gestión del crédito comercial. Ayudamos a empresas y autónomos a tomar decisiones certeras, facilitándoles las oportunidades de negocio y posibles riesgos económicos. Contamos con informes de riesgos y RAI elaborados por expertos analistas para que las empresas puedan evitar posibles riesgos e impagados. Conoce nuestra base de datos de más de 3 000 000 de empresas con los que generamos los mejores Rankings de empresas. Sin duda, la forma más",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/Bd020VpX5vmN",
+      "title": "empresite",
+      "snippet": "# Empresite\nID: Bd020VpX5vmN\nWebsite: www.empresite.jornaldenegocios.pt/\nHeadquarters: LISBOA, Portugal\nLinkedIn: www.linkedin.com/company/empresite · 15 followers\nIndustry: Business Consulting and Services [...] Description: Empresite Portugal is the largest motor of research for companies, managers, businesses, and locations in Portugal. It provides a free platform for businesses to enhance their brand, products, work, and services. The company is the largest online directory of companies in Portugal. [...] ## Products and services\nKeywords: business services, portugal, companies, research, businesses, online directory\n\n## Headcount\n- Now: 14 · -1 yearly (-6.7%) · -1 quarterly · -1 monthly\n\n## Reputation\n- Open roles: 0",
+      "published_date": null
+     },
+     {
+      "url": "https://zentrolixgroup.com",
+      "title": "Zentrolix",
+      "snippet": "## ZENTROLIX\n\nDhaka info@example.com +880 1716 698212 +880 1914 314151\n\nImage\n\n# Empowering Life Through Technology, Purity & Innovation\n\nExplore More\n\nImage\n\n# Clean Water With Maaun\n\nExplore More\n\nImage\n\n# Shop Smarter With Kinuun\n\nExplore More\n\nImage\n\n# Global Growth Via Export & Import\n\nExplore More\n\nImage\n\n# Global Growth Via Export & Import\n\nExplore More\n\n# Welcome [...] Founded with a bold vision to integrate technology, sustainability, and commerce, Zentrolix Group brings together innovative ventures across multiple industries. From Zayaan Electronics delivering smart living solutions, to Maaun offering pure, accessible drinking water, and Kinuun redefining e-commerce convenience—we aim to improve everyday life while solving real-world challenges. We are not just a business group—we are a movement towards a smarter, healthier, and more connected future.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "a1ca530a7c2df2b25b208d71": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics sanción litigio concurso dirección",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.law360.com/employment-authority/other/articles/2429138/8th-circ-lifts-injunction-on-advisory-firm-s-rival-ex-staff",
+      "title": "8th Circ. Lifts Injunction On Advisory Firm's Rival, Ex-Staff - Law360",
+      "snippet": "Lifts Injunction On Advisory Firm's Rival, Ex-Staff. Investment advisory firm Choreo LLC improperly got a preliminary injunction after claiming that former employees and a competitor stole trade secrets, the Eighth Circuit found Monday, ruling that the injunction was... ### Case Information. #### Case Title. #### Case Number. #### Nature of Suit. ### Recent Articles By Emilie. PG&E Inks $100M Deal To Settle Investors' Wildfire Suit. JPMorgan Ex-Advisers Sue Over Alleged Race And Sex Bias. BofA Says COVID-Era Cardholders Flip-Flop On Fraud Claims. Aramark, Vestis Can't Nix Investor Suit Over Spinoff's Woes. New York Fed Wants Out Of Ex-Fed Worker's Vax Bias Suit. Brookdale's $1.9M Deal Ends Investor Suit On Understaffing. BofA Says COVID-Era Workers Too Dissimilar For Class Cert. Wells Fargo Faces ADA Suit Over Post-COVID Office Mandate. #### Already have access? ## Get instant access to the one-stop news source for business lawyers. ## Sign up now for free access to this content. ## Already have access?",
+      "published_date": "Tue, 13 Jan 2026 02:49:00 GMT"
+     },
+     {
+      "url": "https://folhadoes.com/4643caa3smm/a23534b4-PdN7T_OzAKw",
+      "title": "How To Play Zone Defense & When To Use Cover 2, Cover 3, Or Cover 4 | NFL Film Sessions (dBMNiZVKlzb) - folha do es",
+      "snippet": "Entre em contato com a FOLHA DO ES. ## Morador de Presidente Kennedy morre após grave acidente de moto em Marataízes. ## Do mar para a vida: os 50 anos de história de Flávio Sader na Marinha Mercante. ## Cachoeiro vive noite de emoção com show de Roberto Carlos. ## Roberto Carlos chega para o show de hoje e transforma Cachoeiro em emoção. ## Justiça condena vereadores e servidores por esquema de viagens na Cmara de Colatina. ## PM do ES abre concurso com mais de mil vagas e salário de R$ 5,7 mil. ## Água Doce do Norte abre concursos com 318 vagas e salários de até R$ 5 mil. ## Marinha abre concurso com salário de até R$ 8 mil e vagas para nível médio. ## Concurso Banco do Brasil com vagas de nível médio e salário de R$ 7 mil. Jackson Rangel   Café com Paulo esvaziado em Cachoeiro expõe perda de prestígio político de PH.",
+      "published_date": "Mon, 25 May 2026 05:39:20 GMT"
+     },
+     {
+      "url": "https://www.accountingtoday.com/data/the-2026-var-100",
+      "title": "The 2026 VAR 100 - Accounting Today",
+      "snippet": "| 1 | RSM US / Chicago | $803.30 | 77 | 16,756 | Microsoft Dynamics 365 Finance & Supply Chain, Microsoft Dynamics Business Central, Microsoft Dynamics AX, GP, NAV, and SL; Rillet; Oracle NetSuite; Sage Intacct |. | 3 | Argano (P) / Plano, Texas | $405.00 | 2 | 1,800 | Microsoft Dynamics 365 Finance & Supply Chain Management; Oracle ERP Cloud/J.D. Edwards; SAP S/4 HANA |. | $202.00 | 27 | 2,914 | Workday Financial Management; Microsoft Dynamics 365 Finance & Supply Chain, Microsoft Dynamics 365 Business Central, Microsoft Dynamics AX, GP, Microsoft Fabric, Microsoft Power BI; Sage Intacct, Sage Intacct Budgeting and Planning; NetSuite; Salesforce; Rillet; Solver; Workday Adaptive Planning |. | $100.00 | 20 | 1,000 | Microsoft Dynamics 365 Business Central, Microsoft Dynamics 365 Finance, Microsoft GP, Microsoft NAV, Microsoft SL |. | $80.74 | 58 | 3,100 | Microsoft Dynamics 365 Business Central; Sage X3, 100, 300, Sage Intacct, Sage Intacct Construction; Deltek; Unanet |.",
+      "published_date": "Tue, 07 Jul 2026 13:30:00 GMT"
+     },
+     {
+      "url": "https://www.vitallaw.com/news/trademark-d-ariz-polish-start-up-company-s-suit-against-geico-moves-forward/ipm012f6d0251b82a41b282bd8f705f08a20f",
+      "title": "TRADEMARK—D. Ariz.: Polish start-up company’s suit against GEICO moves forward (Oct 21, 2026) - VitalLaw.com",
+      "snippet": "Ariz.: Polish start-up company’s suit against GEICO moves forward. | Wayf Digital Sp. z o.o. However, the company’s motion for injunctive relief was denied. However, the company’s motion for injunctive relief was denied. The U.S. District Court of Arizona at Phoenix denied the defendant insurance company GEICO’s motion to dismiss a Polish start-up gifting company’s pleas for declarato ... The U.S. District Court of Arizona at Phoenix denied the defendant insurance company GEICO’s motion to dismiss a Polish start-up gifting company’s pleas for declaratory relief based on a reverse-domain-hijacking theory and a claim of tortious interference with contract under Arizona law. However, citing the gifting company’s failure to show a likelihood to succeed on the merits of its case, the court denied its motion for a preliminary injunction (*Wayf Digital Sp. z o.o. v. **Court action.** The district court denied the gifting company’s motion for a preliminary injunction and denied the insurance company’s motion to dismiss the complaint.",
+      "published_date": "Thu, 22 Oct 2026 00:08:28 GMT"
+     },
+     {
+      "url": "https://www.constructionnews.co.uk/legal/bdp-hospital-adjudication-upheld-after-rejecting-both-parties-claimed-rates-29-07-2026/",
+      "title": "BDP hospital adjudication upheld after rejecting both parties’ claimed rates - Construction News",
+      "snippet": "Contractor BDP has secured a £136,769 award after a judge ruled that an adjudicator could reject both parties’ competing liquidated damages rates. Client Cygnet Behavioural Health had argued that the adjudicator exceeded his jurisdiction and breached natural justice when rejecting both parties’ proposed liquidated damages rates. Cygnet maintained that the contractual completion date was 29 February 2024 and that liquidated damages were set at £1,000 per day. BDP argued that the completion date was 26 April 2024 and that the contractual rate was £14,500 per week. It also claimed that delays caused by Cygnet entitled it to an extension of time. The adjudicator accepted Cygnet’s proposed completion date of 29 February 2024 but found that neither party had proved its proposed liquidated damages rate. He also rejected BDP’s extension-of-time claim because the contractor had not proved that Cygnet’s actions caused the alleged delays. It also argued that he should have warned the parties before deciding that neither rate had been proved.",
+      "published_date": "Wed, 29 Jul 2026 11:45:57 GMT"
+     },
+     {
+      "url": "https://www.constructionnews.co.uk/?p=548573",
+      "title": "BDP hospital adjudication upheld after rejecting both parties’ claimed rates - constructionnews.co.uk",
+      "snippet": "Contractor BDP has secured a £136,769 award after a judge ruled that an adjudicator could reject both parties’ competing liquidated damages rates. Client Cygnet Behavioural Health had argued that the adjudicator exceeded his jurisdiction and breached natural justice when rejecting both parties’ proposed liquidated damages rates. Cygnet maintained that the contractual completion date was 29 February 2024 and that liquidated damages were set at £1,000 per day. BDP argued that the completion date was 26 April 2024 and that the contractual rate was £14,500 per week. It also claimed that delays caused by Cygnet entitled it to an extension of time. The adjudicator accepted Cygnet’s proposed completion date of 29 February 2024 but found that neither party had proved its proposed liquidated damages rate. He also rejected BDP’s extension-of-time claim because the contractor had not proved that Cygnet’s actions caused the alleged delays. It also argued that he should have warned the parties before deciding that neither rate had been proved.",
+      "published_date": "Wed, 29 Jul 2026 11:45:57 GMT"
+     },
+     {
+      "url": "https://legalblogs.wolterskluwer.com/competition-blog/main-developments-in-competition-law-and-policy-2025-spain/",
+      "title": "Main Developments in Competition Law and Policy 2025 – Spain - Wolters Kluwer",
+      "snippet": "Main Developments in Competition Law and Policy 2025 – Spain. On 2 July 2025, the Spanish Competition Authority (“**CNMC**”) published a report on the draft of a new Law aimed at improving democratic governance in digital services and the regulation of the media. It modifies three Spanish laws: (i) the Law for Information Society Services and e-Commerce, (ii) the General Audiovisual Communication Law, and (iii) the CNMC founding Law. The draft designates the CNMC as the Digital Services Coordinator under the DSA, and as the Media Supervisory Authority under the EMFA framework, significantly expanding the CNMC’s regulatory, supervisory and enforcement powers. In its judgment of September 4, 2025, *Nissan Iberia*, the Court of Justice established that the limitation period for follow-on actions based on CNMC decisions begins to run only once the decision becomes final (*Nissan Iberia SA* C-21/24). In its 2024  judgment, *Heureka,* the Court of Justice established that the limitation period for follow-on actions based on a Commission decision begins to run when the summary of the Commission’s decision is published in the EU Official Journal, without the decision having to be final.",
+      "published_date": "Wed, 13 May 2026 09:11:12 GMT"
+     },
+     {
+      "url": "https://www.nba.com/watch/video/morant-lidera-a-memphis-con-tiro-decisivo?plsrc=nba&collection=nba-al-dia",
+      "title": "Morant lidera a Memphis con tiro decisivo - NBA",
+      "snippet": "* #### Nikola Jokić brilla con triple-doble en el triunfo de Denver Shai Gilgeous-Alexander terminó con 30 puntos y 12 asistencias en el triunfo del Oklahoma City Thunder en contra de los LA Clippers. Con la dirección de Shai Gilgeous-Alexander (30 pts) y doble-doble de Isaiah Hartenstein (14 pts & 14 reb), el Thunder sigue invicto con marca de 7-0 tras vencer 137-106 a los Pelicans Con 21 puntos, 5 rebotes y 5 asistencias, Jimmy Butler encabezó el triunfo de los Golden State Warriors por 98 a 79 en contra de los LA Clippers en Jornada NBA. En el triunfo de visita de los Denver Nuggets sobre los Minnesota Timberwolves, Nikola Jokic brilló con triple-doble de 25 puntos, 19 rebotes y 10 asistencias.",
+      "published_date": "Wed, 12 Nov 2025 07:43:46 GMT"
+     }
+    ]
+   }
+  },
+  "b67fd16f708610b188ad1910": {
+   "op": "extract",
+   "request": {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/spa",
+    "query": "fecha de transposición, fecha de aplicación, ámbito de productos incluidos, software, importadores, responsabilidad de operadores"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "b8eea36ae6e27ad8e9881a24": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics España accidente incendio vertido",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://apnews.com/article/spain-bus-crash-injured-barcelona-catalonia-c731feec49bd7feb77ab44c57ba2e57b",
+      "title": "Emergency services say 83 injured, 7 seriously, in a bus crash near Barcelona - AP News",
+      "snippet": "# Emergency services say 83 injured, 7 seriously, in a bus crash near Barcelona. MADRID (AP) — A bus crash in the Barcelona area of Spain injured more than 80 people, local emergency services said Sunday. The Catalan medical emergency services said 83 peoplewere injured, including seven people seriously, 18 less seriously and 58 with minor injuries, in the crash in Fogars de Monclús near Barcelona. Spanish news agency EFE said the bus had veered off a narrow, winding road and fallen down a 20-meter (65-foot) embankment on Sunday afternoon. The exact circumstances of the crash were not immediately clear and were under investigation, EFE said. Emergency services said they deployed 23 ambulances and two medical helicopters to the scene, as well as three joint teams of firefighters and medical personnel and three psychological support teams. Olga Pane, health minister of the Generalitat of Catalonia, said rescue crews were searching the area to determine whether there might be any more victims.",
+      "published_date": "Sun, 25 Oct 2026 22:45:42 GMT"
+     },
+     {
+      "url": "https://www.nbcnews.com/world/spain/spains-latest-deadly-train-crash-human-error-systemic-failure-rcna606502",
+      "title": "Spain’s latest deadly train crash puts human error and systemic failure under scrutiny - NBC News",
+      "snippet": "Train workers went on strike Thursday in a previously planned action to demand the government fulfill its commitments to improve safety conditions. BARCELONA, Spain — Was Spain’s second major train collision this year caused by human error or failures in its once touted high-speed rail network? Spain’s transport minister was quick to lay most of the blame on a traffic controller’s poor judgment for Wednesday’s collision in Toledo province, which killed 69 people. Spain’s union for train engineers, SEMAF, said that this was not the first time the three-decade-old LZB security system, which is still in use on the Madrid-Seville line while being phased out, has gone offline and left human operators to fend for themselves. Train workers went on strike Thursday in a previously planned action to demand the government fulfill its commitments to improve safety conditions after the January crash.",
+      "published_date": "Fri, 30 Oct 2026 08:49:27 GMT"
+     },
+     {
+      "url": "https://www.reuters.com/world/california-orange-county-da-announces-100-million-50000-evacuated-residents-gkn-2026-08-24/",
+      "title": "California Orange County DA announces $100 million for 50,000 evacuated residents in GKN incident - Reuters",
+      "snippet": "## Browse World. ## Browse Business. A drone picture shows a GKN Aerospace building, the site of a chemical incident involving a failing tank of flammable liquid called methyl methacrylate, used in the aerospace industry, which has forced an evacuation in the surrounding area in Garden Grove, California, U.S. May, 22, 2026. Aug 24 (Reuters) - A district attorney in California ​said on Monday his office has concluded a ‌criminal probe into a GKN Aerospace factory and announced a claims program of up to $100 million for more ​than 50,000 nearby residents who left their homes ​in May due to a chemical incident ⁠at the plant. The Orange County District Attorney's Office ​said in a statement it is negotiating a safety ​plan and independent monitoring for the Melrose Industries(MRON.L), opens new tab factory in Garden Grove which produces aircraft windows. *   #### World-Check, opens new tab. *   About Reuters, opens new tab. *   Media Center, opens new tab.",
+      "published_date": "Mon, 24 Aug 2026 20:54:54 GMT"
+     },
+     {
+      "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-09-14/forgotten-safety-pin-preceded-stl-gulfstream-excursion",
+      "title": "Forgotten Nose Gear Safety Pin Preceded KSUS Gulfstream IV Excursion - Aviation International News",
+      "snippet": "Forgotten Safety Pin Preceded Gulfstream IV Excursion. Airplane veered into grass with no injuries reported. ## In this article. ## Gulfstream GIV/GIV-SP/G300/G350/G450. ## Gulfstream. ## More In Accidents. ## District Court Rejects Appeal of GARA-related Lawsuit. ### Plaintiffs argued that police aircraft are exempt from GARA statute of repose. ## NTSB: Pax Safely Lands King Air after Pilot Collapsed. ### Pilot died of cardiac arrest during the flight. ### Vehicle also struck parked ground-support tractor; there were no injuries. ## NBAA Report Flags Powerplant, Collision Risks in Q2 Data. ### Six fatal accidents resulted in 22 fatalities in the quarter. ## Remembering a Solemn Anniversary: the Amazon Midair. ### Twenty years ago, a business jet and commerical airliner collided; the smaller airplane survived. ## Business Aircraft Accident Reports: September 2026. ### Preliminary and final accident reports, September 2026. ## NTSB Cites Heliport Misidentification in Aug. 2025 Crash. ## Fire of Unknown Origin Led to 2024 Citation X Accident. ### AIN Products.",
+      "published_date": "Mon, 14 Sep 2026 16:55:17 GMT"
+     },
+     {
+      "url": "https://www.facebook.com/MilenioDiario/posts/un-espect%C3%A1culo-de-luces-con-drones-termin%C3%B3-en-accidente-durante-el-festival-vivi/1481158117374988/",
+      "title": "Un espectáculo de luces con drones terminó en accidente durante el festival Vivid Sydney el pasado 25 de mayo, en Australia, luego de que casi 90 dispositivos cayeran del cielo al agua en pleno show nocturno en Darling Harbour. De acuerdo con la empre - facebook.com",
+      "snippet": "# Un espectáculo de luces con drones terminó en accidente durante el festival Vivid Sydney el pasado 25 de mayo, en Australia, luego de que casi 90 dispositivos cayeran del cielo al agua en pleno show nocturno en Darling Harbour. De acuerdo con la empresa organizadora, una falla inesperada en la frecuencia de radio provocó que los drones perdieran sincronía y se apagaran automáticamente por seguridad. #Drones #Sidney #Falla #Espectaculo #Internacional | MILENIO | Facebook. Un espectáculo de luces con drones terminó en accidente durante el festival Vivid Sydney el pasado 2…. ▶️Sheinbaum destacó la labor administrativa de Andrés López Beltrán como secretario de Organización de Morena, y refirió que fue él quien tomo la decisión de dejar al partido guinda para buscar una diputación en Tabasco 📺 Sigue #LaMañaneraDelPueblo en Milenio Televisión.",
+      "published_date": "Tue, 26 May 2026 17:40:23 GMT"
+     },
+     {
+      "url": "https://sports.yahoo.com/videos/brice-sensabaugh-rocks-rim-060721732.html",
+      "title": "Brice Sensabaugh rocks the rim, 01/01/2026 - Yahoo Sports",
+      "snippet": "Las autoridades suizas se esfuerzan este viernes por identificar a la cuarentena de muertos del incendio que arrasó en Año Nuevo un bar de la lujosa estación alpina de esquí de Crans-Montana, en una tragedia de \"proporciones aterradoras\". Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Nashville Predators - Game HighlightsWatch the Game Highlights from Seattle Kraken vs. Las autoridades suizas se esfuerzan este viernes por identificar a la cuarentena de muertos del incendio que arrasó en Año Nuevo un bar de la lujosa estación alpina de esquí de Crans-Montana, en una tragedia de \"proporciones aterradoras\". Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Nashville Predators - Game HighlightsWatch the Game Highlights from Seattle Kraken vs.",
+      "published_date": "Fri, 02 Jan 2026 06:07:21 GMT"
+     },
+     {
+      "url": "https://sports.yahoo.com/videos/luka-garza-flush-052612429.html",
+      "title": "Luka Garza with the flush, 01/01/2026 - Yahoo Sports",
+      "snippet": "+ Cover Story: Andrew Ross Sorkin. Explore Boardroom, where Yahoo and Boardroom Sports cover the business and culture behind the biggest sports stories. Uncrowned is a new destination for all things MMA, boxing, wrestling, and more, featuring Ariel Helwani. Yahoo Soccer is powered by OneFootball, the ultimate destination for news, live matches, scores, highlights, and more. * Israel confirma la prohibición de acceso a Gaza para 37 ONG. * Suiza se esfuerza por identificar a la cuarentena de muertos del incendio de Año Nuevo. Esa es la única palabra que puedo usar para describirlo: el apocalipsis. Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Utah Jazz, 01/01/2026. * Israel confirma la prohibición de acceso a Gaza para 37 ONG. * Suiza se esfuerza por identificar a la cuarentena de muertos del incendio de Año Nuevo. Esa es la única palabra que puedo usar para describirlo: el apocalipsis. Utah Jazz - Game HighlightsWatch the Game Highlights from LA Clippers vs. Utah Jazz, 01/01/2026.",
+      "published_date": "Fri, 02 Jan 2026 05:26:12 GMT"
+     },
+     {
+      "url": "https://www.insurancejournal.com/news/international/2026/04/17/866234.htm",
+      "title": "Spain’s Blackout Probe Blames Grid Operator, Government, Watchdog - Insurance Journal",
+      "snippet": "# Spain’s Blackout Probe Blames Grid Operator, Government, Watchdog. An inquiry by the Spanish Senate blames the government, as well the country’s grid operator and energy watchdog, for last year’s unprecedented blackout, according to preliminary conclusions made public on Wednesday. The probe by the upper house – which is controlled by the opposition People’s Party (PP) – is the first to assign blame for the outage that plunged large parts of Spain and Portugal into darkness for up to 16 hours on April 28, 2025. The preliminary report cited repeated voltage swings in the weeks and months leading up to the blackout as evidence of mounting problems in the electricity system. * Iberian Blackout Was First Known Caused by Excessive Voltage, Report Says. * Spain Discloses New Power Grid Failure on Day of the Blackout. * **Categories:** International & Reinsurance News**Topics:** blackouts, business interruption (BI), business interruption insurance, critical infrastructure, electrical grid, power outages, Spain and Portugal blackout.",
+      "published_date": "Fri, 17 Apr 2026 06:05:25 GMT"
+     }
+    ]
+   }
+  },
+  "cf333fbdb19e5594c20744f2": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica SL\" expediente sancionador resolución multa",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmc.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.cnmc.es/en/node/406407",
+      "title": "La CNMC termina el expediente sancionador a Naviera Armas tras el pago de la multa y la asunción por la empresa de su responsabilidad | CNMC",
+      "snippet": "Artículo\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el…\n\n## Pagination\n\n 1\n 2\n 3\n → Next page\n » Last page\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArticle\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArticle\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\n## Pagination\n\n 1\n 2\n 3\n → Next page\n » Last page [...] La multa asciende a un total de 750.000 euros, de los cuales la empresa ha pagado 450.000 euros, al acogerse al beneficio del artículo 85.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que prevé una reducción de hasta el 40 % del importe de la sanción si la empresa reconoce su responsabilidad en los hechos y realiza el pago anticipado de la multa. [...] Press release\n\nDocumento no oficial destinado a los medios de comunicación y que no vincula a la CNMC.  Reproducción permitida solo si se cita a la fuente.\n\nActuaciones\n\nSNC/DC/083/23   Icono flecha\n\n## También puede interesarte\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtículo",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/eu/node/406407",
+      "title": "La CNMC termina el expediente sancionador a Naviera Armas tras el pago de la multa y la asunción por la empresa de su responsabilidad | CNMC",
+      "snippet": "Artikulua\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el…\n\n## Pagination\n\n 1\n 2\n 3\n → Next page\n » Last page\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtikulu\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtikulu\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\n## Pagination\n\n 1\n 2\n 3\n → Next page\n » Last page [...] La multa asciende a un total de 750.000 euros, de los cuales la empresa ha pagado 450.000 euros, al acogerse al beneficio del artículo 85.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que prevé una reducción de hasta el 40 % del importe de la sanción si la empresa reconoce su responsabilidad en los hechos y realiza el pago anticipado de la multa. [...] Press release\n\nDocumento no oficial destinado a los medios de comunicación y que no vincula a la CNMC.  Reproducción permitida solo si se cita a la fuente.\n\nActuaciones\n\nSNC/DC/083/23   Icono flecha\n\n## También puede interesarte\n\nArtikulua\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtikulua\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtikulua\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtikulua",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/gl/node/406407",
+      "title": "La CNMC termina el expediente sancionador a Naviera Armas tras el pago de la multa y la asunción por la empresa de su responsabilidad | CNMC",
+      "snippet": "Artigo\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el…\n\n## Paxinación\n\n 1\n 2\n 3\n → Páxina Seguinte\n » Last page\n\nArtigo\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtigo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtigo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\n## Paxinación\n\n 1\n 2\n 3\n → Páxina Seguinte\n » Last page [...] La multa asciende a un total de 750.000 euros, de los cuales la empresa ha pagado 450.000 euros, al acogerse al beneficio del artículo 85.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que prevé una reducción de hasta el 40 % del importe de la sanción si la empresa reconoce su responsabilidad en los hechos y realiza el pago anticipado de la multa. [...] Press release\n\nDocumento no oficial destinado a los medios de comunicación y que no vincula a la CNMC.  Reproducción permitida solo si se cita a la fuente.\n\nActuaciones\n\nSNC/DC/083/23   Icono flecha\n\n## También puede interesarte\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtigo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtigo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtigo",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/la-cnmc-incoa-expediente-sancionador-contra-cinco-empresas-por-posibles-practicas-restrictivas-de",
+      "title": "La CNMC incoa expediente sancionador contra cinco empresas por posibles prácticas restrictivas de la competencia en el mercado de baterías usadas | CNMC",
+      "snippet": "Por esta razón, la CNMC ha incoado un expediente sancionador contra Azor Ambiental SL., Exide Technologies SLU y su matriz, Exide Holding Europe SAS, y Recobat-Recuperación Ecológica de Baterías SL, y su matriz, Layro SA.\n\nSe inicia un periodo máximo de 18 meses para la instrucción del expediente y para su resolución por la CNMC, sin que la incoación de este expediente prejuzgue el resultado final de la investigación. [...] Artículo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtículo\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el...\n\n## Paginación\n\n 1\n 2\n 3\n → Siguiente página\n » Última página\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtículo [...] La CNMC (Comisión Nacional de Mercados y Competencia) ha incoado expediente sancionador contra varias empresas por posibles prácticas restrictivas de la competencia en el mercado de baterías usadas.\n\nDurante los días 15, 16 y 17 de diciembre de 2015 se realizaron inspecciones en las sedes de varias empresas del sector de baterías, a la vista de determinada información relacionada con posibles prácticas anticompetitivas en el mercado español de compra de baterías usadas.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/prensa/tc-expediente-sancionador-adidas/20200218",
+      "title": "La CNMC aprueba en terminación convencional el expediente sancionador incoado contra Adidas Spain | CNMC",
+      "snippet": "La resolución de un expediente sancionador mediante terminación convencional constituye una forma de finalizar un procedimiento sancionador en la que CNMC hace vinculantes los compromisos ofrecidos voluntariamente por el presunto infractor sin imponer una multa. [...] Artículo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtículo\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el...\n\n## Paginación\n\n 1\n 2\n 3\n → Siguiente página\n » Última página\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo [...] Documento no oficial, destinado a los medios de comunicación y que no vincula a la CNMC. El texto de la Resolución se publica en la página web de la CNMC, una vez eliminados sus elementos confidenciales, y puede consultarse a través del enlace que figura en la nota de prensa. Reproducción permitida solo si se cita la fuente. \n\nNota de prensa\n\nPress release\n\n## También puede interesarte\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/expediente-sancionador-contra-nokia-solutions-and-networks-spain-sl-271434",
+      "title": "Expediente sancionador contra Nokia Solutions and Networks Spain, SL. | CNMC",
+      "snippet": "La CNMC (Comisión Nacional de los Mercados y la Competencia) ha incoado expediente sancionador contra Nokia Solutions and Networks Spain, S.L (Nokia) por posibles prácticas restrictivas de la competencia prohibidas en el artículo 2 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia (LDC), así como en el artículo 102 del Tratado de Funcionamiento de la Unión Europea (TFUE). [...] La incoación de este expediente no prejuzga el resultado final de la investigación. Se abre ahora un periodo máximo de 18 meses para la instrucción del expediente y para su resolución por la CNMC.\n\nNota de prensa\n\n## También puede interesarte\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\nArtículo [...] Artículo\n\nLa Audiencia Nacional estima parcialmente el recurso de Telefónica contra la resolución de la CNMC en el...\n\n## Paginación\n\n 1\n 2\n 3\n → Siguiente página\n » Última página\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Lyntia Networks\n\nArtículo\n\nLa CNMC investiga posibles prácticas anticompetitivas en los mercados energéticos en España\n\nArtículo\n\nLa CNMC inicia un expediente sancionador contra Apple y Amazon\n\n## Paginación\n\n 1\n 2\n 3\n → Siguiente página\n » Última página",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "d05ce040751de99a32c0096b": {
+   "op": "search",
+   "request": {
+    "query": "riesgos responsabilidad civil de productos importador distribuidor electrónica de consumo España seguro",
+    "max_results": 4,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://tusocioenchina.com/importar/responsabilidad-civil-importador-producto-defectuoso",
+      "title": "Responsabilidad civil del importador por producto defectuoso",
+      "snippet": "Jul 26, 2026 — El seguro de responsabilidad civil de producto protege al importador cuando un producto que ha puesto en el mercado causa daño a un consumidor ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://administracion.gob.es/tu-espacio-europeo/derechos-obligaciones/empresas/productos/defectuosos-seguridad",
+      "title": "Punto de Acceso General | Seguridad de los productos",
+      "snippet": "Se considerará que un producto que vaya a comercializarse en España es seguro cuando cumpla las disposiciones normativas de obligado cumplimiento en España que fijen los requisitos de salud y seguridad.\n\n### ¿Quién es responsable de la seguridad de los productos?\n\nLos operadores económicos tienen el deber de poner en el mercado y comercializar únicamente productos seguros. [...] Será considera «operador económico» el fabricante, el representante autorizado, el importador, el distribuidor, el prestador de servicios logísticos o cualquier otra persona física o jurídica sujeta a obligaciones en relación con la fabricación de productos o su comercialización de conformidad con el presente Reglamento. [...] Ante la existencia de un producto que puede generar riesgos para la salud y seguridad, se debe evitar que pueda llegar a los consumidores. Con el fin de organizar un intercambio de información eficaz, se hace preciso establecer un sistema de intercambio rápido de información, que permita su diseminación, de forma ágil, a todas las autoridades implicadas. En España existe una Red de Alerta de productos no alimenticios para las notificaciones de productos que presenten un riesgo grave entre las",
+      "published_date": null
+     },
+     {
+      "url": "https://espanol.nationwide.com/lc/resources/small-business/articles/what-is-product-liability-insurance",
+      "title": "Product Liability Insurance – Nationwide",
+      "snippet": "Product liability insurance isn’t merely a product guarantee or warranty. It protects businesses from the fallout that occurs in the event that a product causes injury or other damage to third parties.\n\nConsumers can be harmed by how a product is manufactured, designed, marketed or misused. Even if a product is used incorrectly, your business could still be liable for any damage that results. [...] More small business resources [...] + Employee retirement plans\n  + Group benefits and self-funded health\n  + Medical stop loss\n  + Voluntary pet benefits\n  + Multi-life insurance\n  + All employee benefits\n\n  ## By business type\n\n  + Auto service & repair\n  + Contractors\n  + Food service\n  + Professional offices\n  + Retail stores & services\n  + Wholesalers & distributors\n  + See products ...\n\n  ## Related Tasks\n\n  + Find an agent\n  + Find a farm agent\n  + Business claims FAQ\n\n  All business insurance",
+      "published_date": null
+     },
+     {
+      "url": "https://www.genre.com/us/knowledge/publications/2022/april/product-liability-claims-a-pocket-guide-to-risk-prevention-sp",
+      "title": "Reclamaciones por responsabilidad civil productos",
+      "snippet": "Apr 4, 2022 — 1. ¿El producto está hecho por un fabricante con buena reputación? · 2. ¿Qué tipo de daños podría causar potencialmente el producto? · 3. ¿Podría ...Read more",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "d3b2421be174fe60043fb7df": {
+   "op": "extract",
+   "request": {
+    "url": "https://zentrolixgroup.com/",
+    "query": "sede social, filiales, España, Ibérica, Dynamics, actividades, plantilla, certificaciones ISO"
+   },
+   "response": {
+    "url": "https://zentrolixgroup.com/",
+    "text": "## ZENTROLIX\n\n# ZENTROLIX\n\n![Image](img/slider1.png)\n![Image](img/slider2.png)\n![Image](img/slider3.png)\n![Image](img/slider4.png)\n![Image](img/slider5.png)\n![Image](img/slider1.png)\n\n# Empowering Life Through Technology, Purity & Innovation\n\n![Image](img/slider2.png)\n\n# Clean Water With Maaun\n\n![Image](img/slider3.png)\n\n# Shop Smarter With Kinuun\n\n![Image](img/slider4.png)\n\n# Global Growth Via Export & Import\n\n![Image](img/slider5.png)\n\n# Global Growth Via Export & Import\n\n![](img/about.jpg)\n\n# Welcome\n\n#### Welcome to Zentrolix Group—a multi-venture business group driven by innovation and purpose. From modern consumer electronics and purified drinking water to advanced e-commerce and international trade, we’re committed to enhancing everyday living and shaping a smarter future.\n\n# Our Core Businesses\n\n##### Zayaan Electronics\n\nDelivering the future of tech—LED TVs, smart gadgets, and more.\n\n##### Maaun Water Solutions\n\nPure, safe, and reliable mineral water—direct to your doorstep.\n\n##### Kinuun E-commerce\n\nYour next-gen online marketplace—fast, secure, and user-focused.\n\n##### Export & Import Business\n\nConnecting local products with global markets—scaling businesses worldwide.\n\n# Zentrolix Group Story\n\nFounded with a bold vision to integrate technology, sustainability, and commerce, Zentrolix Group brings together innovative ventures across multiple industries. From Zayaan Electronics delivering smart living solutions, to Maaun offering pure, accessible drinking water, and Kinuun redefining e-commerce convenience—we aim to improve everyday life while solving real-world challenges.\nWe are not just a business group—we are a movement towards a smarter, healthier, and more connected future.\n\n# 10\n\nSatisfied Clients\n\n# 15\n\nComplete Projects\n\n# Our Values\n\n![](img/service-1.jpg)\n\n##### Quality We never compromise on excellence.\n\nWe never compromise on excellence.\n\n![](img/service-2.jpg)\n\n##### Innovation We embrace modern solutions for modern needs.\n\nWe embrace modern solutions for modern needs.\n\n![](img/service-3.jpg)\n\n##### Sustainability We believe in protecting resources, especially water, for future generations.\n\nWe believe in protecting resources, especially water, for future generations.\n\n![](img/service-4.jpg)\n\n##### Social Responsibility We stand for clean water awareness, digital empowerment, and better living standards for all.\n\nWe stand for clean water awareness, digital empowerment, and better living standards for all.\n\n# Zentrolix Contacts\n\nFeel Free to communicate with us\n\n###### Office Address\n\n###### Office Time\n\n## Contact\n\n# Founder's photo or team behind the business.\n\n![](img/profile_chairmen.jpeg)\n\n##### A Message From Us\n\nAt Zentrolix, we don’t just sell products—we solve problems. Whether it’s making your home smarter with Zayaan Electronics, ensuring safe hydration with Maaun, or helping you shop smarter with Kinuun, we build for the future—with people and planet in mind.\n\n# Newsletter\n\nStay informed with our newsletter—your trusted source for the latest updates, expert insights, and valuable resources delivered straight to your inbox. We share carefully curated content to help you stay ahead, grow smarter, and make better decisions every week.\n\n##### Our Office\n\nDhaka\n\n+880 1716 698212\n\n+880 1914 314151\n\ninfo@example.com\n\n##### Quick Links\n\n##### Business Hours\n\nSatuday - Wednesday\n\n09:00 am - 07:00 pm\n\nFriday\n\nClosed\n\n##### Gallery\n\n![](img/service-1.jpg)\n![](img/service-2.jpg)\n![](img/service-3.jpg)\n![](img/service-4.jpg)\n![](img/service-5.jpg)\n![](img/service-6.jpg)"
+   }
+  },
+  "d637b6e56d1ebdad801b7ce5": {
+   "op": "search",
+   "request": {
+    "query": "\"Zentrolix Dynamics Ibérica SL\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.boe.es/borme/dias/2019/07/02/pdfs/BORME-A-2019-124-28.pdf",
+      "title": "[PDF] Actos de MADRID del BORME núm. 124 de 2019 - BOE.es",
+      "snippet": "SL, NIF B 80345119 domicilio en el Parque Empresarial La Garena calle Pierre Curie naves 12 13 Alcalá de Henares 28806 Madrid.y se declaran abiertas la fase común del concurso y la fase. Situación concursal. Procedimiento concursal 760/2019. FIRME: No, Fecha de resolución 10/06/2019. Resoluciones acordando la intervención o suspensión de las factultades de administración y disposición del concursado. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 13 DE MADRID. Juez: GUILLAMON RUIZ MOISES. [...] Situación concursal. Procedimiento concursal 56/2019. FIRME: Si, Fecha de resolución 28/01/2019. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 14 DE MADRID. Juez: JUAN CARLOS PICAZO MENENDEZ. Situación concursal. Procedimiento concursal 56/2019. FIRME: Si, Fecha de resolución 28/01/2019. Resoluciones acordando la intervención o suspensión de las factultades de administración y disposición del concursado. Juzgado: num. 0 JUZGADO DE LO MERCANTIL [...] Ceses/Dimisiones. Adm. Solid.: MAURO NUÑEZ LUIS;BURGALETA GONZALEZ SALVADOR. Nombramientos. Representan: MUÑOZ ROIG JORGE. Situación concursal. Procedimiento concursal 760/2019. FIRME: No, Fecha de resolución 10/06/2019. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 13 DE MADRID. Juez: GUILLAMON RUIZ MOISES. Resoluciones: Declarar en concurso de acreedores, con carácter de voluntario, al deudor S.T.S. Servicios Técnicos y Suministros SL, NIF B",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2021/04/08/pdfs/BORME-A-2021-65-46.pdf",
+      "title": "[PDF] Actos de VALENCIA del BORME núm. 65 de 2021 - BOE.es",
+      "snippet": "Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 VALENCIA. Juez: MAR FERNANDEZ BARJAU. Resoluciones: Se declara el estado de concurso voluntario de acreedores. Situación concursal. Procedimiento concursal 000036/2021. FIRME: Si, Fecha de resolución 27/01/2021. Auto de conclusión del concurso. Insuficiencia de la masa activa. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 VALENCIA. Juez: MAR FERNANDEZ BARJAU. Resoluciones: Se declara concluso el estado de concurso voluntario de acreedores. Se [...] Ceses/Dimisiones. Adm. Unico: PACHECO NOTARIO FRANCISCO MIGUEL. Situación concursal. Procedimiento concursal 965/2020. FIRME: Si, Fecha de resolución 13/01/2021. Solicitud de declaración. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 VALENCIA. Juez: MAR FERNANDEZ BARJAU. Resoluciones: Se tiene por solicitada la DECLARACION DE CONCURSO VOLUNTARIO DE ACREEDORES de la sociedad de esta hoja. Situación concursal. Procedimiento concursal 965/2020. FIRME: Si, Fecha de resolución 13/01/2021. Auto de [...] VILATA MENADAS. Resoluciones: SE DECLARA CONCLUSO EL CONCURSO DE ACREEDORES. Extinción. Datos registrales. T 10208, L 7490, F 64, S 8, H V 173665, I/A 2 (30.03.21).",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2019-107-41",
+      "title": "BORME-A-2019-107-41 SEVILLA",
+      "snippet": "Situación concursal. Procedimiento concursal 160/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad así como la INHABILITACION DE DON JUAN ANTONIO ROMERO MEJIAS.- Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO [...] Situación concursal. Procedimiento concursal 161/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE la CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad de esta hoja así como la INHABILITACION DE DON JUAN ANTONIO.ROMERO MEJIAS. Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF [...] Situación concursal. Procedimiento concursal 163/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE la CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad así como la INHABILITACION DE DON JUAN ANTONIO ROMERO MEJIASInhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2022/01/17/pdfs/BORME-A-2022-10-46.pdf",
+      "title": "[PDF] Actos de VALENCIA/VALÈNCIA del BORME núm. 10 de 2022",
+      "snippet": "Situación concursal. Procedimiento concursal 1270/2015. FIRME: Si, Fecha de resolución 1/09/2021. Auto de conclusión del concurso. Inexistencia de bienes. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 3 DE VALENCIA. Juez: EDUARDO PASTOR MARTINEZ. Resoluciones: la conclusión del concurso conforme a lo previsto en el art. 468.1 TRLC, por agotamiento de las operaciones de liquidación, dando cumplimiento al mandato de los arts. 468.2 y 478 TRLC. Situación concursal. Procedimiento concursal [...] Juez: AMPARO SALOM LUCAS. Resoluciones: Se DECLARA CONCLUSO EL CONCURSO DE ACREEDORES de LAWSON BAR SL por inexistencia.de masa activa para atender los gastos del concurso, cesando todos los efectos de la declaración del concurso. Se acuerda la extinción de la mercantil decretándose la cancelación de su hoja registral de inscripción. Extinción. Datos registrales. T 10496, L 7777, F 191, S 8, H V 181866, I/A 3 (10.01.22). [...] Situación concursal. Procedimiento concursal 511/2021. FIRME: Si, Fecha de resolución 16/09/2021. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 VALENCIA. Juez: AMPARO SALOM LUCAS.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2019/01/18/pdfs/BORME-A-2019-12-46.pdf",
+      "title": "[PDF] Actos de VALENCIA del BORME núm. 12 de 2019 - BOE.es",
+      "snippet": "Procedimiento concursal 1384/2015. FIRME: Si, Fecha de resolución 28/09/2018. Auto de conclusión del concurso. Inexistencia de bienes. Juzgado: num. 0 JUZGADO DE LO MERCANTIL DE VALENCIA. Juez: SALVADOR VILATA MENADAS. Resoluciones: Se declara concluso el concurso de acreedores de la entidad. Se acuerda la extinción de la sociedad decetándose la cancelación de su hoja registral de inscripción. Se aprueba la cuenta rendida por la administración concursal en su informe de fecha 2 de julio de [...] Situación concursal. Procedimiento concursal 69/2011. FIRME: Si, Fecha de resolución 24/10/2018. Auto de conclusión del concurso. Inexistencia de bienes. Juzgado: num. 0 JUZGADO DE LO MERCANTIL Nº 3 DE VALENCIA. Juez: EDUARDO PASTOR MARTINEZ. Resoluciones: Se decreta la conclusión del concurso ordinario por no existir ni bienes ni derechos del concursado ni de terceros responsables con los que satisfacer a los acreedores. Se acuerda el cese de las limitaciones de las facultades de [...] Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 VALENCIA. Juez: MONTSERRAT MOLINA PLA. Resoluciones: En el procedimiento nº 186/2018 que se sigue Juzgado Mercantil Nº 4 de Valencia, en auto nº 14/18 FIRME de fecha 29/09/2018 se Declara el Estado de Concurso Voluntario Abreviado de Acreedores de la Sociedad \"BOG & TING SL\". Situación concursal. Procedimiento concursal 186/2018. FIRME: Si, Fecha de resolución 24/09/2018.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2024/11/06/pdfs/BORME-A-2024-214-08.pdf",
+      "title": "[PDF] Actos de BARCELONA del BORME núm. 214 de 2024 - BOE.es",
+      "snippet": "472535 - THE TROPIC FEEL SL.\nNombramientos. AUDIT.CUENT.: BAKER TILLY AUDITORES SLP. Datos registrales. S 8 , H B 499824, I/A 20 (29.10.24).\n472536 - GLOBAL BATTERY SERVICE SA.\nNombramientos. AUDIT.CUENT.: ARFA OLIVER SL. Datos registrales. S 8 , H B 461737, I/A 9 (29.10.24).\n472537 - A E B IBERICA SA.\nNombramientos. AUDIT.CUENT.: ERNST & YOUNG SL. Datos registrales. S 8 , H B 57334, I/A 47 (29.10.24).\n472538 - UNIQUE EMPIRE S.L. [...] Otros conceptos: JUZGADO MERCANTIL 2 BARCELONA, PROCEDIMIENTO CONCURSO VOLUNTARIO 753/2024, AUTO FIRME DE FECHA 29/07/2024, DECLARACION DE CONCURSO VOLUNTARIO;AUTO FIRME 08/10/2024:CONCLUSION DE CONCURSO Y CIERRE PROVISIONAL DE LA HOJA REGISTRAL. Datos registrales. S 8 , H B 28625, I/A 13 (29.10.24).\n472382 - 1305 SITGES SL.\nReducción de capital. Importe reducción: 3.400.000,00 Euros. Resultante Suscrito: 115.000,00 Euros. Datos registrales. S 8 , H B 470850, I/A 3 (28.10.24). [...] Otros conceptos: INSERCION DE PROYECTO DE FUSION Y DEL ANUNCIO QUE INFORMA A SOCIOS, ACREEDORES Y REPRESENTANTES DE TRABAJADORES, O, EN SU CASO, A TRABAJADORES DE QUE PUEDEN PRESENTAR A LA SOCIEDAD, A MAS TARDAR 5 DIAS LABORABLES ANTES DE LA FECHA DE LA JUN Datos registrales. S 8 , H B 568020, I/A 29 N (22.10.24).\n BOLETÍN OFICIAL DEL REGISTRO MERCANTIL D.L.: M-5188/1990 - ISSN: 0214-9958",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "f95cc36fea119950c8a2787d": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Iberica SL empresite OR einforma OR axesor OR BORME",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.einforma.com/informacion-empresa/recticel-iberica",
+      "title": "Carpenter Iberica SL: telfono, CIF y direccin",
+      "snippet": "eInforma, marca de INFORMA D&B S.A.U. (S.M.E.), es el lder en el mercado Espaol de informacin de empresas e informes de empresas. Contamos con una base de datos de empresas de ms de 500 millones de registros de empresas, donde podr buscar empresas de todo el mundo, ms de 7 millones de agentes econmicos nacionales y acceso a Prospecta. [...] eInforma, marca de INFORMA D&B S.A.U. (S.M.E.), es el líder en el mercado Español de información de empresas e informes de empresas. Contamos con una base de datos de empresas de más de 600 millones de registros de empresas, donde podrás buscar empresas de todo el mundo, más de 7 millones de agentes económicos nacionales y acceso a Prospecta.\n\nPerfil de Empresa\n\nEl Informe puede incluir: [...] El Informe puede contener, entre otros, los siguientes módulos de información:\n\n¿Quiere buscar otra empresa?\n\n Otros servicios de eInforma:\n\n  + Informes de empresas\n  + Cif nif\n  + Prospectos comerciales\n  + Ayudas a las PYMES\n  + Acceder al fichero RAI\")\n  + SABI - Sistema de Análisis de Balances Ibéricos\n  + ASNEF Particulares\n  + BORME\n  + Cuentas Anuales\n\n Últimas actividades buscadas:",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/Bd020VpX5vmN",
+      "title": "empresite",
+      "snippet": "# Empresite\nID: Bd020VpX5vmN\nWebsite: www.empresite.jornaldenegocios.pt/\nHeadquarters: LISBOA, Portugal\nLinkedIn: www.linkedin.com/company/empresite · 15 followers\nIndustry: Business Consulting and Services [...] Description: Empresite Portugal is the largest motor of research for companies, managers, businesses, and locations in Portugal. It provides a free platform for businesses to enhance their brand, products, work, and services. The company is the largest online directory of companies in Portugal. [...] ## Products and services\nKeywords: business services, portugal, companies, research, businesses, online directory\n\n## Headcount\n- Now: 14 · -1 yearly (-6.7%) · -1 quarterly · -1 monthly\n\n## Reputation\n- Open roles: 0",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/FBTnVlOPHNCQ",
+      "title": "einforma",
+      "snippet": "# eInforma\nID: FBTnVlOPHNCQ\nWebsite: www.einforma.com\nHeadquarters: Alcobendas, Madrid, Spain\nLinkedIn: www.linkedin.com/company/einforma · 977 followers\nIndustry: Financial Services\nIndustry codes: SIC 87, 874, NAICS 54, 541\nCompany type: Privately Held\nFounded: 2001\nSocial profiles: www.facebook.com/informadb, www.twitter.com/einforma, www.crunchbase.com/organization/einforma, www.youtube.com/user/informamkt\nEmail: clientes@einforma.com\nPhone: 900 10 30 20 [...] Phone: 900 10 30 20\nDescription: eInforma es una marca de INFORMA D&B S.A, líder en el mercado de información sobre empresas españolas, y pertenece al GRUPO CESCE. INFORMA fue la primera compañía de toda Europa en suministrar información comercial y financiera a través de Internet. Prueba gratis nuestros servicios de información de empresas en www.einforma.com [...] ## Products and services\nKeywords: business_and_consumer_services/business_services, información de empresas, riesgo comercial, bases de datos para marketing, ayudas y subvenciones, concursos públicos, technology, digital-marketing-agency, it-services, financial services",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/w0pAypARqsF5",
+      "title": "axesor",
+      "snippet": "# Experian | axesor\nID: w0pAypARqsF5\nWebsite: www.axesor.es\nLegal name: AXESOR CONOCER PARA DECIDIR S.A.\nHeadquarters: Granada, Andalusia, Spain\nLinkedIn: www.linkedin.com/company/axesor · 17,960 followers\nIndustry: Information Services\nCompany type: Privately Held\nFounded: 1996\nSocial profiles: www.facebook.com/axesor, www.twitter.com/axesor, www.crunchbase.com/organization/axesor-marketing-intelligence, www.youtube.com/channel/uct-mu2lmdi3vpai3czom3bg, www.youtube.com/@axesor [...] Email: contacto@axesor.es\nPhone: +34-902101033, 958010168, 958011480\nDescription: Axesor is a company that provides information and services for Spanish and foreign companies. [...] ## Products and services\nKeywords: information technology, gestoría virtual, servicios de marketing, bpo, conocimiento empresarial, gestión del riesgo de crédito comercial, spanish companies, services, information, foreign companies, business, business-services",
+      "published_date": null
+     },
+     {
+      "url": "https://www.linkedin.com/company/zentroxsolution",
+      "title": "Zentrox Solution",
+      "snippet": "LinkedIn:  · 16 followers\nIndustry: IT Services and IT Consulting\nType: Public Company [...] # Zentrox Solution [...] ## Products and services\nKeywords: technology/digital agency, web platforms, tech, smart hardware, creativity, digital agency",
+      "published_date": null
+     },
+     {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/16727044",
+      "title": "ZENTROX GLOBAL LIMITED overview - Find and update company information - GOV.UK",
+      "snippet": "Tell us what you think of this service(link opens a new window) Is there anything wrong with this page?(link opens a new window) [...] Companies House does not check the accuracy of the information filed(link opens a new window)\n\nSign in / Register\n\nAdvanced company searchLink opens in new window\n\n# ZENTROX GLOBAL LIMITED\n\nCompany number 16727044\n\nFollow this company  File for this company\n\n Company Overview for ZENTROX GLOBAL LIMITED (16727044)\n Filing history for ZENTROX GLOBAL LIMITED (16727044)\n People for ZENTROX GLOBAL LIMITED (16727044)\n More for ZENTROX GLOBAL LIMITED (16727044) [...] ## Cookies on Companies House services\n\nWe use some essential cookies to make our services work.\n\nWe'd also like to use analytics cookies so we can understand how you use our services and to make improvements.\n\nView cookies\n\nYou've accepted analytics cookies. You can change your cookie settings at any time.\n\nYou've rejected analytics cookies. You can change your cookie settings at any time.\n\nFind and update company information",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "fd50c67243e94c561a7c1636": {
+   "op": "search",
+   "request": {
+    "query": "Zentrolix Dynamics Ibérica Axesor Informa resultado ejercicio",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.axesor.es/ejemplos/informe-axesor-360.htm",
+      "title": "Informe axesor 360º - SOCIEDAD EJEMPLO SA",
+      "snippet": "| Margen BrutoImage 17: ? | 45.33% | 45.85% | 1,14% |\n| Resultado Bruto de ExplotaciónImage 18: ? | 227.900.000 € | 173.463.000 € | -23,89% |\n| EndeudamientoImage 19: ? | 1,63 | 1,73 | 6,19% |\n| Resultado del EjercicioImage 20: ? | 205.526.000 € | 138.176.000 € | -32,77% |\n| Fondos PropiosImage 21: ? | 1.079.655.000 € | 1.123.904.000 € | 4,1% |\n| Flujo de EfectivoImage 22: ? | -49.792.000 € | -15.142.000 € | 69,59% |\n| Fondo de ManiobraImage 23: ? | 418.709.000 € | 387.525.000 € | -7,45% | [...] ## Ejercicio\n\nPARA EL EJERCICIO  LAS EXPECTATIVAS DE NEGOCIO SON: - EXPANSION Y CONSOLIDACION DE LA RED COMERCIAL A NIVEL NACIONAL. - FOMENTAR LOS \"PRODUCTOS ESPECIFICOS\" PARA NUESTROS ASEGURADOS CON LAS COMPAÑIAS DE SEGUROS. - FORMAR A NUESTRA RED DE PROFESIONALES Y COLABORADORES PARA PODER OFERTAR A NUESTRO MERCADO ESPECIFICO LA MEJOR ATENCION Y SERVICIO. - DOTAR A LA CORREDURIA DE LOS MEDIOS TECNICOS Y MATERIALES NECESARIOS PARA SU CORRECTA ADMINISTRACION. [...Ver resto [+]]( [...] ## Ejercicio:\n\nSociedad Avalada:SOCIEDAD EJEMPLO SA)\n\nImporte del Aval:844.244.992,00€\n\nObservaciones:El importe está reflejado en miles de euros, como garantía de cumplimiento de contratos por un importe de 747.288 millones de euros.\n\nComprar Memoria)Fuente: Memoria ejercicio de SOCIEDAD EJEMPLO SA\n\n[Ver resto[+]](\n\n## Ejercicio:\n\nSociedad Avalada:SOCIEDAD EJEMPLO SA)\n\nImporte del Aval:70.000.000,00€\n\nEntidad encargada de la gestión:ACCIONISTA 1",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/w0pAypARqsF5",
+      "title": "Axesor",
+      "snippet": "# Experian | axesor\nID: w0pAypARqsF5\nWebsite: www.axesor.es\nLegal name: AXESOR CONOCER PARA DECIDIR S.A.\nHeadquarters: Granada, Andalusia, Spain\nLinkedIn: www.linkedin.com/company/axesor · 17,960 followers\nIndustry: Information Services\nCompany type: Privately Held\nFounded: 1996\nSocial profiles: www.facebook.com/axesor, www.twitter.com/axesor, www.crunchbase.com/organization/axesor-marketing-intelligence, www.youtube.com/channel/uct-mu2lmdi3vpai3czom3bg, www.youtube.com/@axesor [...] ## Financials\n- Annual revenue: 16.45M EUR\n- Y, 2020: revenue 16.45M gross profit 14.55M EBIT 1.14M net income 977.07K EUR\n- Y, 2019: revenue 16.23M gross profit 14.40M EBIT 1.56M net income 1.21M EUR\n- Y, 2018: revenue 15.49M gross profit 13.50M EBIT 1.49M net income 1.17M EUR\n\n## Funding\n- Rounds: 1\n- Total raised: 29.22M USD\n- Investors: Santander, McKinsey & Company, Capital Z Partners\n- Last round: Venture Round 2000-08-15 29.22M USD\n- Venture Round 2000-08-15 29.22M USD [...] Email: contacto@axesor.es\nPhone: +34-902101033, 958010168, 958011480\nDescription: Axesor is a company that provides information and services for Spanish and foreign companies.",
+      "published_date": null
+     },
+     {
+      "url": "https://datos.gob.es/es/aplicaciones/axesor",
+      "title": "Axesor | datos.gob.es",
+      "snippet": "empresas\n\nComercio [...] Además de gestoría virtual y servicios de marketing, Axesor proporciona información nacional e internacional sobre empresas y autónomos. Ésta hace referencia a balances, morosidad, riesgo, impagados, RAI, embargos, información financiera, calificación de crédito, investigación, incidencias judiciales, cargos y dirigentes.\n\nGracias a la reutilización de la información, Axesor ofrece los siguientes servicios: [...] Informes de sociedades: acceso online a informes mercantiles, incidencias, vinculaciones, financieros de riesgo, de mora bancaria y comercial.\n Informes internacionales: información comercial y financiera de empresas de más de 22 países.\n Informes investigados: información completa del mercado apoyada en una rigurosa investigación cualitativa de ámbito comercial y mora bancaria y comercial.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.axesor.es",
+      "title": "Información de Empresas Españolas y Extranjeras | Axesor",
+      "snippet": "## monitoriza plus\n\nEl sistema más avanzado para una Gestión integral del Riesgo de Crédito nacional e internacional\n\nDescubre más\n\nmonitoriza\n\n## investiga pro\n\nInvestiga de forma más inteligente y rápida con el sistema nº 1 del mercado\n\nDescubre más\n\ninvestiga\n\nmonitoriza\n\n## monitoriza\n\nProtección total frente a los impagos: Toda la gestión de riesgo de crédito en una única plataforma.\n\nInformación de empresas\n\n## Información de Empresas [...] La información más completa y actualizada sobre cualquier empresa, autónomo y ejecutivo de su interés.\n\nInformación Internacional\n\n## Información Internacional\n\nEl mundo se mueve, las empresas también.\n\nConsulte toda la información comercial y financiera a nivel internacional.\n\nGestoría Virtual\n\n## Gestoría Virtual\n\nAhorre tiempo y dinero.\n\nRealice online todas sus gestiones en Registros y Organismos Públicos.\n\nServicios de Marketing\n\n## Servicios de Marketing [...] axesor - conocer para decidir axesor - conocer para decidir\n\n¡Novedad!\n\n## Bureau Badexcug de Comunidades de Propietarios (BCP)\n\nLa solución para incentivar el recobro de morosos exponiendo su deuda al sistema financiero\n\nDescubre cómo podemos ayudarte\n\nBCP\n\n## Evita tener morosos en tu empresa\n\nPublica en EBE\\ los impagos de tus clientes morosos exponiendo su deuda a las entidades financieras\n\n\\EBE: Experian Bureau EmpresarialDescubre cómo podemos ayudarte\n\nBCP\n\n## monitoriza plus",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com",
+      "title": "Información de Empresas Españolas | eInforma",
+      "snippet": "MÁS INFORMACIÓN\n\neInforma\n\n### API empresas\n\nConecta los sistemas ERP o CRM de tu negocio con la base de datos más completa y actualizada del mercado.\n\nActiva  ahora tu API de empresas\n\nACTIVAR API\n\nCifras\n\n## Unas cifras que nos hacen líderes\n\nemp\n\n650MILLONESEMPRESAS EN TODO EL MUNDO\n\nbalance\n\n22MILLONESBALANCES DE EMPRESAS ESPAÑOLAS\n\neuros-invertidos\n\n12MILLONESINVERTIDOS EN INFORMACIÓN\n\nejecutivos\n\n19MILLONESADMINISTRADORES Y EJECUTIVOS\n\npaises\n\n200PAISESEN TODO EL MUNDO\n\nsectores-dbk [...] La información de fuente primaria procede directamente de la empresa hasta nuestro portal informativo. Se trata de datos objetivos como son el balance y cuenta de resultados, datos de contacto o información financiera y comercial. Desde eInforma recopilamos este tipo de datos de empresas a través de entrevistas directas con los administradores de dichas compañías.\n\n### Fuentes de información empresarial secundarias [...] Encuentra todos los datos de contacto de una empresa, cuál es la actividad principal en la que se centra, sus estados financieros e información comercial o quiénes desempeñan los cargos más relevantes dentro de la compañía. Accede a todos los actos publicados por el BORME de la misma, conoce cuál es su riesgo financiero, cuál es su competencia o para saber si la empresa con la que deseas crear vínculos comerciales tiene deudas o no.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/l/NASDAQ_LAZR_2022.pdf",
+      "title": "NASDAQ_LAZR_2022.pdf",
+      "snippet": "our results of operations to fluctuate on a quarterly and annual basis; whether we will be able to successfully transition our engineering designs into high volume manufacturing, including our ability to transition to an outsourced manufacturing business model and whether we and our outsourcing partners and suppliers can successfully operate complex machinery; whether we can successfully select, execute or integrate our acquisitions; whether the complexity of our products results in undetected [...] and government regulations of such technologies; our ability to manage our growth and expand our business operations effectively, including into international markets, such as China, which exposes us to operational, financial and regulatory risks; adverse impacts due to limited availability and quality of materials, supplies, and capital equipment, or dependency on third-party service providers and single-source suppliers; the project-based nature of our orders, which can cause our results of [...] 100 SIGNATURES 101 Table of Contents CAUTIONARY NOTE REGARDING FORWARD LOOKING STATEMENTS This Annual Report on Form 10-K (this “Form 10-K”) includes forward-looking statements in addition to historical information. These forward-looking statements are included throughout this Form 10-K, including in the sections entitled “Business,” “Risk Factors,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” and in other sections of this Form 10-K and include",
+      "published_date": null
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "casos-limite",
+  "example": "cl-11",
+  "skill": "pre-suscripcion-riesgos",
+  "recorded_at": "2026-11-06T02:07:57.489265+00:00"
+ },
+ "entries": {
+  "0f42fafcb4fc5547cbcac33e": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa holding grupo actividades empleados sedes",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "178e76160ae3c267b1e44ca3": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Nueva Rumasa",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "22e9aae033570ed0715bb172": {
+   "op": "extract",
+   "request": {
+    "url": "https://es.wikipedia.org/wiki/Nueva_Rumasa",
+    "query": "forma jurídica, razón social, domicilio, sociedades del grupo, actividades, empleados, sedes"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "29f662fa08aaeb86fe721ae0": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa accidente incendio vertido fábrica",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2024-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "41f1530a7644a1b7b4cd028b": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.nuevarumasa.com/",
+    "query": "cifras de facturación, resultados, empleados, deuda, cuentas anuales, concurso"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "461fcca508b5beef52cb3e08": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa concurso acreedores Rumasa Ruiz-Mateos Nueva Rumasa estado",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "5f51490930a8f3713ad2da30": {
+   "op": "search",
+   "request": {
+    "query": "\"Nueva Rumasa\" expediente sancionador resolución multa",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmc.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "6db6f417f6b286425f124fa2": {
+   "op": "search",
+   "request": {
+    "query": "\"Nueva Rumasa\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "788c49c7ab0fa9bd7a59bffa": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa noticias",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2024-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7ba2421335067163004d27fa": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa concurso acreedores litigio sanción",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2024-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7c84031f5d1fe55ff0eb4d9e": {
+   "op": "mcp",
+   "request": {
+    "server": "sanciones",
+    "tool": "screen_sanctions",
+    "args": {
+     "name": "Nueva Rumasa S.A.",
+     "max_results": 5
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool screen_sanctions: El índice de sanciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "93fb3ed9ac71dccd2b676588": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa empresa sociedad anónima razón social",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "a392be22174427a50d753cef": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa facturación resultado neto cuentas anuales",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "d502df2b7ec5fb5dcd29fd11": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "e4e9ad05a7b1a609a2f775da": {
+   "op": "search",
+   "request": {
+    "query": "Nueva Rumasa empleados deuda refinanciación 2024",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "f74de654ca2be0a6e81d588b": {
+   "op": "search",
+   "request": {
+    "query": "\"Nueva Rumasa\" sanción OR concurso OR inhabilitación OR prohibición de contratar",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  }
+ }
+}

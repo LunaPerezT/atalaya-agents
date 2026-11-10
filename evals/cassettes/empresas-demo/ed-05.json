@@ -1,0 +1,1350 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "empresas-demo",
+  "example": "ed-05",
+  "skill": "radar-licitaciones",
+  "recorded_at": "2026-11-06T01:49:48.125467+00:00"
+ },
+ "entries": {
+  "0106127172e4dd8f10d1e8ac": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.elperiodico.com/es/economia/20260716/santa-barbara-pide-suspender-tribunal-132507192",
+    "query": "Santa Bárbara recurso Tribunal Supremo Audiencia Nacional suspensión créditos Indra EM&E acuerdo General Dynamics fecha"
+   },
+   "response": {
+    "url": "https://www.elperiodico.com/es/economia/20260716/santa-barbara-pide-suspender-tribunal-132507192",
+    "text": "## Más de 14.000 millones en financiación pública\n\nLos préstamos vinculados a los programas de artillería están regulados por el real decreto aprobado el 14 de octubre de 2025, que estableció las condiciones para la concesión directa de créditos destinados al desarrollo industrial de los Programas Especiales de Modernización (PEM).\n\nEn conjunto, el Gobierno ha concedido 14.224 millones de euros en préstamos sin intereses a distintas compañías para prefinanciar estos proyectos de defensa.\n\nNoticias relacionadas [...] Fuentes de la compañía han aclarado que esta petición no supone la retirada ni el desistimiento de las acciones judiciales emprendidas en la Audiencia Nacional, según ha confirmado este periódico. Santa Bárbara mantiene, por tanto, el recurso presentado contra las resoluciones que adjudicaron a la UTE de Indra y EM&E los Programas Especiales de Modernización (PEM) de artillería autopropulsada sobre ruedas y cadenas, conocidos como ATP Ruedas y ATP Cadenas.\n\nAmbos proyectos, promovidos por el Ministerio de Defensa, están valorados conjuntamente en unos 7.000 millones de euros. Los 3.000 millones cuya paralización cautelar reclamó Santa Bárbara corresponden a créditos estatales al 0 % destinados a prefinanciar su desarrollo industrial. [...] La decisión de solicitar la suspensión temporal de la tramitación judicial se produce mientras Santa Bárbara e Indra mantienen conversaciones para recomponer sus relaciones y estudiar posibles fórmulas de colaboración. Los contactos, retomados a finales del mes pasado, buscan aprovechar las capacidades industriales y tecnológicas de ambas compañías y reforzar su posición ante los grandes contratos de defensa previstos en España y en Europa.\n\nSegún fuentes conocedoras de las negociaciones, las conversaciones han avanzado, aunque las dos empresas rebajan por el momento su alcance. No existe todavía un acuerdo cerrado ni se contempla de manera inmediata la creación de una sociedad conjunta. El objetivo inicial consiste en identificar ámbitos concretos de cooperación industrial y comercial. [...] Pablo Gallén\n\nPor qué confiar en El Periódico\n\nSanta Bárbara Sistemas (SBS) ha solicitado al Tribunal Supremo la suspensión de la tramitación del recurso relacionado con la concesión y el desembolso de 3.000 millones de euros en préstamos públicos sin intereses a la unión temporal de empresas formada por Indra y Escribano Mechanical & Engineering (EM&E). [...] Las relaciones entre ambas compañías se habían deteriorado durante la etapa de Ángel Escribano al frente de Indra. Tras su nombramiento como presidente a mediados de enero, Escribano criticó públicamente la gestión de General Dynamics en España, acusó al grupo de haber debilitado parte de su tejido industrial y expresó su interés en adquirir Santa Bárbara, que cuenta con una destacada presencia productiva en el norte del país.\n\nEn ese contexto, Santa Bárbara inició una batalla legal contra la adjudicación de los programas de artillería a Indra y a EM&E, empresa controlada por la familia Escribano."
+   }
+  },
+  "06338fb0301a4e821f088aa6": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "72000000"
+     ],
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "07a4cd9d4ed9ff311d9d84e3": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas contrato 2026 Defensa Ejército adjudica millones",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.elperiodico.com/es/economia/20260821/indra-adjudica-contrato-1-65-133540633",
+      "title": "Indra se adjudica un contrato de 1,65 millones para los vehículos acorazados del Ejército",
+      "snippet": "Indra se ha adjudicado un contrato del Ministerio de Defensa valorado en 1,65 millones de euros, impuestos no incluidos, para el mantenimiento de los sistemas electrónicos, ópticos y optrónicos instalados en vehículos acorazados del Ejército de Tierra. La documentación administrativa del expediente establece el próximo 30 de noviembre como fecha prevista para la finalización de los trabajos. El contrato no contempla la posibilidad de prórroga. [...] La adjudicación, formalizada por la Jefatura de Asuntos Económicos del Mando de Apoyo Logístico del Ejército de Tierra y publicada en el Boletín Oficial del Estado (BOE), deriva de un acuerdo marco previamente suscrito con Defensa. [...] En este caso, el Ministerio de Defensa requirió a Indra a finales de junio para que presentara una oferta para prestar el servicio. El presupuesto base de licitación ascendía a 2 millones de euros, impuestos incluidos, y la adjudicación se ha realizado de forma directa al amparo del acuerdo marco vigente.",
+      "published_date": "Fri, 21 Aug 2026 10:11:05 GMT"
+     },
+     {
+      "url": "https://www.elconfidencial.com/empresas/2026-08-21/indra-se-adjudica-un-contrato-vehiculos-ejercito-tierra_4409672",
+      "title": "Indra se adjudica un contrato para los vehículos acorazados del Ejército de Tierra por 1,65 M",
+      "snippet": "Indra se ha adjudicado un contrato para el mantenimiento de los sistemas electrónicos, ópticos y optrónicos de los vehículos acorazados del Ejército de Tierra por 1,65 millones de euros, sin incluir impuestos. De acuerdo con la documentación administrativa del contrato, a la que ha tenido acceso Europa Press, el plazo de ejecución o la fecha estimada para el comienzo y finalización de su ejecución es el 30 de noviembre de este año y no admite prórroga alguna. [...] En virtud del acuerdo marco con Defensa, Indra recibió a finales de junio un requerimiento del Ministerio para presentar una oferta por este contrato, cuyo presupuesto base de licitación --con impuestos incluidos-- alcanza los 2 millones de euros. El contrato se adjudica, por tanto, de forma directa. [...] Indra se ha adjudicado un contrato para el mantenimiento de los sistemas electrónicos, ópticos y optrónicos de los vehículos acorazados del Ejército de Tierra por 1,65 millones de euros, sin incluir impuestos. De acuerdo con la documentación administrativa del contrato, a la que ha tenido acceso Europa Press, el plazo de ejecución o la fecha estimada para el comienzo y finalización de su ejecución es el 30 de noviembre de este año y no admite prórroga alguna.\n\nSeguir en Google Síguenos",
+      "published_date": "Fri, 21 Aug 2026 15:18:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/ub4o1LabRWwC",
+      "title": "Defensa",
+      "snippet": "# defensa.com\nID: ub4o1LabRWwC\nWebsite: www.defensa.com\nHeadquarters: MADRID, Madrid, Spain\nLinkedIn: www.linkedin.com/company/defensa-com · 11,597 followers\nIndustry: Broadcast Media Production and Distribution\nIndustry codes: SIC 27, 271, NAICS 92, 928\nCompany type: Privately Held\nFounded: 1978\nSocial profiles: www.facebook.com/pages/fuerzas-de-defensa-y-seguridad/109593529104182, www.twitter.com/defensacom, www.instagram.com/defensacom\nPhone: (2025-2028 [...] Phone: (2025-2028\nDescription: defensa.com is a website that provides news and information about the military, armed forces, their armed forces, and the latest technologies in the defense industry. [...] ## Products and services\nKeywords: defense, news_and_media, technology, defense industry, military, armed forces",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/NTer1U3J5YwC",
+      "title": "Ejército",
+      "snippet": "# Ejército Argentino\nID: NTer1U3J5YwC\nWebsite: www.argentina.gob.ar\nHeadquarters: Comuna 1, Ciudad Autónoma de Buenos Aires, Argentina\nLinkedIn: www.linkedin.com/company/ejercitoargentino · 16,679 followers\nIndustry: Armed Forces\nCompany type: Government Agency\nFounded: 1810\nSocial profiles: www.facebook.com/ejercitoargentinopaginaoficial, www.twitter.com/ejercito_arg, www.instagram.com/ejercitoarg, www.youtube.com/user/cominstea\nPhone: (54-11) 4346-6100, 54-8005555065 [...] ## Products and services\nKeywords: government, ejército argentino, interests, argentina, defense, development [...] ## Technology\n- Detected: 114\n- teamviewer · last seen 2026-08-30\n- asp · last seen 2026-08-30\n- veeam · last seen 2026-08-30\n- anydesk · last seen 2026-08-30\n- linux · last seen 2026-08-30\n- python · last seen 2026-08-30\n- fortinet vpn · last seen 2026-08-30\n- confluence · last seen 2026-08-30\n\n## Reputation\n- Employee review score: 3.9000000953674316 from 933 reviews\n- Open roles: 0",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/NrISWMGoak4s",
+      "title": "Ejército",
+      "snippet": "# Ejército Nacional de Colombia\nID: NrISWMGoak4s\nWebsite: www.ejercito.mil.co\nHeadquarters: Bogotá , Cundinamarca, Colombia\nLinkedIn: www.linkedin.com/company/ejercito-nacional-de-colombia · 42,355 followers\nIndustry: Security and Investigations\nIndustry codes: SIC 97, 971, NAICS 92, 928\nCompany type: Public Company [...] Description: El Ejército Nacional conduce operaciones militares orientadas a defender la soberanía, la independencia y la integridad territorial y proteger a la población civil y los recursos privados y estatales para contribuir a generar un ambiente de paz, seguridad y desarrollo, que garantice el orden constitucional de la nación. [...] ## Technology\n- Detected: 34\n- python · last seen 2026-08-24\n- gmail · last seen 2026-08-24\n- persona · last seen 2026-08-24\n- maestro · last seen 2026-08-24\n- adobe illustrator · last seen 2026-08-24\n- doctrine · last seen 2026-08-24\n- moodle · last seen 2026-08-24\n- seg · last seen 2026-08-24\n\n## Web traffic\n- Monthly visits: 850,831 (65.6% change)\n- Pages per visit: 2.52\n- Average visit duration: 118 seconds\n- Bounce rate: 66%\n- Global rank: 65,860\n- Country rank: 911\n- Category rank: 94",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "0f78d0cdd1a56280564de64f": {
+   "op": "search",
+   "request": {
+    "query": "Indra comunicado CNMV consejero delegado Recasens Ángel Simón presidente",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://elpais.com/economia/2026-05-26/indra-nombra-a-recasens-como-consejero-delegado-en-sustitucion-de-de-los-mozos.html",
+      "title": "Indra nombra a Recasens como consejero delegado en sustitución de De los Mozos | Economía | EL PAÍS",
+      "snippet": "Fumata blanca en el consejo de administración de Indra. La compañía de defensa ha informado en la tarde de este martes, en un comunicado a la Comisión Nacional del Mercado de Valores (CNMV), de que Josep Maria Recasens será el nuevo consejero delegado de la cotizada del Ibex 35, como avanzó EL PAÍS el lunes, en sustitución de José Vicente de los Mozos, que ha presentado la dimisión. De esta forma, el relevo se produce entre dos hombres provenientes de Renault, donde Recasens es el presidente de [...] El nombramiento de Recasens llega apenas una semana después de que Indra informase públicamente de que De los Mozos no continuaría al frente de la tecnológica, a pesar de que había salido con vida de la crisis de gobernanza originada en los últimos meses de Ángel Escribano como presidente de Indra, con quien De los Mozos acabó muy enfrentado, según fuentes de la empresa. Los hermanos Escribano se sintieron traicionados por el consejero delegado de la compañía después de que La Moncloa hiciese [...] La Moncloa hiciese saber que ya no apoyaba la fusión con Escribano Mechanical & Engineering (EM&E) por el conflicto de intereses que suponía tener a los Escribano tanto en la parte compradora —hasta principios de mayo, poseían el 14,3% de los títulos de Indra, lo que les convertía en el segundo mayor accionista, solo por detrás del Estado, que a través de la SEPI tiene el 28%— como en la vendedora. El elegido entonces para pacificar la empresa fue Ángel Simón, que asumió la presidencia el 2 de",
+      "published_date": "Tue, 26 May 2026 15:48:13 GMT"
+     },
+     {
+      "url": "https://www.eleconomista.es/industria/noticias/13937934/05/26/josep-maria-recasens-se-posiciona-como-el-favorito-para-ser-el-nuevo-consejero-delegado-de-indra.html",
+      "title": "El consejo de Indra aprueba el nombramiento de Josep Maria Recasens como CEO",
+      "snippet": "Josep Maria Recasens, director general de Renault Group Iberia, es el elegido para convertirse en el nuevo consejero delegado de Indra. La compañía lo ha comunicado oficialmente a la CNMV esta tarde, después de celebrar un consejo de administración para elegir al sustituto de José Vicente de los Mozos, que ha confirmado su salida después del nuevo nombramiento. [...] De esta forma, Recasens se ha impuesto a otras opciones como Manuel Cermerón, ex-CEO de Suez y de Agbar, y actual director de Crecimiento y Transformación de Veolia. Cermerón era la opción favorita de Ángel Simón, presidente de Indra, y una persona de su máxima confianza. No obstante, Simón también tiene buena relación con Recasens. [...] El pasado 1 de abril Moncloa ya forzó la dimisión de Ángel Escribano, hasta ese momento presidente de Indra. En ese momento el Gobierno otorgó todos los poderes ejecutivos a De los Mozos, y fichó a Ángel Simón como presidente no ejecutivo.",
+      "published_date": "Tue, 26 May 2026 10:29:49 GMT"
+     },
+     {
+      "url": "https://www.eleconomista.es/industria/noticias/14017476/09/26/la-nueva-direccion-de-indra-cesa-a-los-responsables-de-estrategia-tecnologia-y-espacio.html",
+      "title": "La nueva cúpula de Indra cesa a cinco directivos y fusiona las áreas de Defensa y Espacio",
+      "snippet": "Ángel Simón y Josep Maria Recasens han ejecutado su primera gran reorganización interna en Indra a nivel ejecutivo. La propia compañía ha comunicado a la CNMV las salidas de Manuel Ausaverri, director de Estrategia; Manuel Escalante, director de Tecnología; Miguel Ángel Panduro, director general de la división espacial del grupo; Antonio Mora, director general de Organización; y Juan Pedro Rodríguez, director general de Internacional. [...] Con estos movimientos, Simón y Recasens empiezan a desmontar el comité de dirección heredado de la etapa de Ángel Escribano, como presidente, y del anterior consejero delegado, José Vicente de los Mozos.\n\n## Los tres ceses anunciados [...] Tras la llegada de Simón a la presidencia de Indra el pasado 1 de abril, a la que poco después se unió el nombramiento de Recasens el 26 de mayo, se tenía decidido acometer una renovación en la cúpula que finalmente, aunque se ha dilatado más de lo previsto, ha acabado produciéndose. De esta manera, la nueva dirección de la empresa ha dado el primer golpe de timón de cara al nuevo plan estratégico, que se presentará el próximo 25 de noviembre y se está elaborando junto a la consultora McKinsey.",
+      "published_date": "Tue, 29 Sep 2026 19:04:35 GMT"
+     },
+     {
+      "url": "https://cincodias.elpais.com/companias/2026-09-29/simon-da-un-vuelco-a-la-cupula-de-indra-prescinde-de-cinco-directivos-de-la-epoca-escribano.html",
+      "title": "Simón da un vuelco a la cúpula de Indra: prescinde de cinco directivos de la época Escribano",
+      "snippet": "La compañía fusiona las áreas de defensa y espacio, que serán dirigidas por Juan Ramón Hernández.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://linkedin.com/in/angel-simon-250a31b2",
+      "title": "Ángel Simón",
+      "snippet": "# Angel Simon\n\nHeadline: President at AGBAR\nCurrent role: Senior Vice President Iberia & Latam At Veolia\nLocation: Barcelona, Catalonia, Spain\nExperience: 37 years 4 months\nLinkedIn: www.linkedin.com/in/angel-simon-250a31b2 [...] ## Experience\n- Senior Vice President Iberia & Latam at Veolia at Veolia (Mar 2022 to present)\n- Presidente at AGBAR (Jan 2018 to present)\n- Chairman and CEO at AGBAR (Jan 2010 to present)\n- CEO at AGBAR (Jan 2002 to Jan 2010)\n- Executive Vice President in charge of Spain, North America and Latin America at SUEZ (Jan 2018 to Mar 2022)\n- Executive Vicepresident, Water Europe at SUEZ (Jan 2013 to Jan 2022)\n\n## Education\n- Universitat Politècnica de Catalunya, Civil Engineer [...] ## Skills\nsanitation, general manager, president, chief executive, latin language, executive leadership, ceo, management, water sanitation, latin america\n\nLanguages: portuguese (full professional proficiency), english (full professional proficiency), french (full professional proficiency), spanish (native or bilingual proficiency), catalan (native or bilingual proficiency)",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/TvrLToTHBFut",
+      "title": "CNMV",
+      "snippet": "# CNMV\nID: TvrLToTHBFut\nWebsite: www.cnmv.es\nHeadquarters: Madrid, Spain\nLinkedIn: www.linkedin.com/company/cnmv · 73,874 followers\nIndustry: Financial Services\nIndustry codes: SIC 60, 602, NAICS 52, 522\nCompany type: Government Agency\nFounded: 1988 [...] Founded: 1988\nSocial profiles: www.twitter.com/cnmv_ip, www.twitter.com/cnmv_medios, www.twitter.com/cnmv_ifi, www.crunchbase.com/organization/comision-nacional-de-mercado-de-valores, www.instagram.com/cnmv_es, www.youtube.com/live/oitovj4kh1a?si=4ar2gb5am4c_db3y&t=7692, www.youtube.com/@cnmv\nEmail: informacion@cnmv.es\nPhone: 900 535 015 [...] Phone: 900 535 015\nDescription: CNMV - Comisión Nacional del Mercado de Valores is an organization responsible for supervising and inspectioning Spanish values and the activities of those involved in them.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "0fa6c7c3311ba4b9ef233a02": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "48000000",
+      "48100000"
+     ],
+     "max_results": 20
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "210e6849a40b0547ac0bf38f": {
+   "op": "search",
+   "request": {
+    "query": "Indra EM&E fusión Escribano General Dynamics acuerdo Santa Bárbara",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.elperiodico.com/es/economia/20260412/angel-simon-acelera-actualizacion-plan-estrategico-indra-reactiva-fusion-escribano-em-e-128949454",
+      "title": "Ángel Simón acelera la actualización del plan estratégico de Indra y reactiva la fusión con Escribano (EM&E)",
+      "snippet": "Más allá de acelerar las fusiones y adquisiciones con el objetivo de reforzarse como coordinador de programas de Defensa en Europa, Simón tratará de tender puentes con el sector, ampliar las alianzas y sobre todo intentar que Santa Bárbara-General Dynamics retire el recurso contencioso-administrativo que presentó ante el Tribunal Supremo el pasado año que solicita, como medida cautelar, la suspensión de 3.000 millones de euros en préstamos estatales a un interés del 0% concedidos a la unión [...] a la unión temporal de empresas (UTE) entre Indra y EM&E para prefinanciar los dos principales programas de artillería contemplados en la estrategia de modernización militar elaborada por el Gobierno. El Ministerio de Defensa no quiere bajo ningún concepto que el proceso se complique en los tribunales y el nuevo embajador estadounidense, Benjamín León, Jr., también se ha fijado entre sus principales objetivos retomar el entendimiento entre Indra y Santa Bárbara-General Dynamics. [...] ## Alcanzar un acuerdo con Santa Bárbara y retomar la buena evolución bursátil son sus grandes retos como presidente no ejecutivo de la cotizada\n\nÁngel Simón en el I Foro Económico y Social del Mediterráneo, celebrado en Valencia en 2024, en una imagen de archivo.\n\n¿Ya nos sigues?Márcanos como medio preferente\n\n Añádenos en Google\n\nPablo Gallén\n\nPablo Gallén\n\nMadrid\n\nPor qué confiar en El Periódico Por qué confiar en El Periódico Por qué confiar en El Periódico",
+      "published_date": "Sun, 12 Apr 2026 04:00:16 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/ydBOorYnKz5B",
+      "title": "Escribano",
+      "snippet": "# Escribano\nID: ydBOorYnKz5B\nWebsite: www.escribanoycia.cl\nHeadquarters: Las Condes, Región Metropolitana de Santiago, Chile\nLinkedIn: www.linkedin.com/company/escribano-y-cia · 158 followers\nIndustry: Law Practice\nIndustry codes: SIC 58, 581, NAICS 72, 722\nCompany type: Partnership\nFounded: 2012\nEmail: contacto@escribanoycia.cl\nPhone: +56 9 3112 2323 [...] Description: Escribano & Cía. is an interdisciplinary law firm specializing in legal, accounting, and financial advisory services for the mining and corporate sector in Chile. With over 15 years of experience, they have been advising companies and mining suppliers in Santiago, Chile. [...] ## Products and services\nKeywords: legal services, mining, law firm, accounting, chile, financial advisory",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/FTXNHHTe8FWi",
+      "title": "General Dynamics",
+      "snippet": "# General Dynamics\nID: FTXNHHTe8FWi\nWebsite: www.gd.com\nLegal name: General Dynamics Corporation\nHeadquarters: Reston, Virginia, United States\nLinkedIn: www.linkedin.com/company/general-dynamics · 368,663 followers\nIndustry: Defense and Space Manufacturing\nIndustry codes: SIC 37, 371, NAICS 33, 336\nCompany type: Public Company\nFounded: 1952 [...] ## M&A\n- CSRA Inc. (2018-02-01): 9.60B USD\n- Electronics & Comms Division, Advatech Pacific Inc (2017-05-01)\n- Applied Physical Sciences and General Dynamics (2012-12-01)\n- Open Kernel Labs, Inc. (2012-09-01)\n- Fidelis Security Systems Inc. (2012-08-01)\n- Gayston Corporation (2012-08-01) [...] Description: General Dynamics is a global aerospace and defense company that offers a broad portfolio of products and services including business aviation, combat vehicles, weapons systems and munitions, C4ISR and IT solutions, and shipbuilding.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/X36UIvAgHj3J",
+      "title": "Escribano",
+      "snippet": "# Mecanizados Escribano S.L.\nID: X36UIvAgHj3J\nWebsite: www.mecaes.es\nHeadquarters: ALCALA DE HENARES, Spain\nLinkedIn: www.linkedin.com/company/mecanizados-escribano-s.l. · 52 followers\nIndustry: Machinery Manufacturing\nCompany type: Privately Held\nPhone: 34-911-898-293 [...] ## Reputation\n- Employee review score: 3 from 62 reviews\n- Open roles: 0 [...] ## Headcount\n- Now: 16 · +6 yearly (60%) · +3 quarterly · +1 monthly\n  - Southern Europe: 2\n  - Eastern Europe: 0\n  - Latin America: 0\n  - Sub Saharan Africa: 0\n  - Central Asia: 0\n  - Northern America: 0\n  - Australia New Zealand: 0\n  - Northern Europe: 0\n  - South Eastern Asia: 0\n  - Polynesia: 0\n  - Southern Asia: 0\n  - Northern Africa: 0\n  - Melanesia: 0\n  - Western Europe: 0\n  - Western Asia: 0\n\n## Financials\n- Annual revenue: 2.50M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/Fw5uadojHR7Q",
+      "title": "EM&E",
+      "snippet": "# EM-E\nID: Fw5uadojHR7Q\nWebsite: www.em-e.uk\nHeadquarters: Banbury, United Kingdom\nLinkedIn: www.linkedin.com/company/em-e · 154 followers\nIndustry: Retail Apparel and Fashion\nCompany type: Self-Employed\nFounded: 2022\nSocial profiles: www.facebook.com/108097258779435, www.instagram.com/emembroidery2\nEmail: filler@godaddy.com, sales@em-e.uk\nPhone: 07786 625292 [...] ## Products and services\nKeywords: fashion, embroidered work wear, embroidered team wear, embroidered clothing, embroidered gifts, equestrian wear, bespoke clothing, embroidered dog coats, quality products, quick turnaround, team wear [...] Phone: 07786 625292\nDescription: EM-E is a company that specializes in embroidered work wear, team wear, and equestrian wear. They offer quality products, quick turnaround, and excellent customer service. Based in Banbury, Oxfordshire.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "374cfa6292c2e03b0931d5ff": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Indra Sistemas, S.A.",
+     "years": 3,
+     "max_results": 15
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "43b8837cd55dec08c478d5d6": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Indra Sistemas",
+     "years": 3,
+     "max_results": 15
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "5e44ea8d4e40a640607535f2": {
+   "op": "search",
+   "request": {
+    "query": "Indra Group plantilla número de empleados diciembre 2025 personas",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/cms-content/2026/02/Memoria-Consolidado-FY-2025-2026-02-25-20-56.pdf",
+      "title": "Memoria Consolidado - FY 2025-2026-02-25-20-56",
+      "snippet": "una plantilla de 80 empleados. Con esta operación, Indra group se posiciona de cara a la creciente demanda de este tipo de soluciones y servicios de simulación, reforzando su posición en Reino Unido y también en Oriente Medio y Asia-Pacífico. [...] de horas no garantizadas, a tiempo completo y a tiempo parcial se aplican conforme a la normativa vigente en cada país en el que opera Indra Group. 31.12.2025 Mujer Hombre Otro No comunicado Total Número de personas asalariadas 19.467 42.929 – – 62.396 Número de personas asalariadas permanentes 18.307 39.711 – – 58.018 Número de personas asalariadas temporales 1.160 3.218 – – 4.378 Número de personas asalariadas de horas no garantizadas – – – – – Número de personas asalariadas a tiempo completo [...] El número medio de empleados con discapacidad mayor o igual del 33%, durante los ejercicios 2025 y 2024, desglosado por categorías, es como sigue: 118 Indra Sistemas, S.A. y Sociedades dependientes Memoria de Cuentas Anuales al 31 de diciembre de 2025 Cuentas Anuales Consolidadas | 2025 Número de Personas 2025 2024 Hombres Mujeres Total Hombres Mujeres Total Dirección 1 2 3 1 2 3 Gestión 31 8 39 32 9 41 Técnico 240 140 380 236 134 370 Soporte 75 55 130 86 74 160 Otras Categorías 6 3 8 5 2 7",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-group-acelera-crecimiento-ingresos-rentabilidad-semestre-logra-beneficio-215-millones",
+      "title": "Indra Group acelera su crecimiento de ingresos y rentabilidad en el primer semestre y logra un beneficio de 215 millones | Actualidad | Indra Group",
+      "snippet": "La plantilla media aumentó un 6% en el primer semestre en tasa interanual. La plantilla final a cierre de junio de 2025 estaba formada por 61.162 empleados, lo que ha supuesto un incremento del 6% frente el dato de junio de 2024. En total se han incorporado 3.542 empleados en los seis primeros meses del año, concentrándose ese aumento principalmente en España (2.618 empleados más) y América (672 empleados más).\n\n#### Proyecciones para nueva división IndraMind [...] La Deuda Neta se situó en 4 M€ en junio de 2025 versus una posición positiva de Caja Neta de 86 M€ en diciembre de 2024 y una Deuda Neta de 93 M€ en junio de 2024.\n\n#### La plantilla crece en 3.542 personas [...] La contratación neta en el primer semestre de 2025 aumentó un 18%, con un fuerte crecimiento en todos los negocios destacando:\n\n Defensa (+53%), principalmente por el proyecto Eurofighter y los contratos de radares en Alemania y Omán.\n Movilidad (+41%), gracias a los contratos de Irlanda y Colombia.\n Tráfico Aéreo, ATM (+38%), principalmente por la contribución de los radares de navegación aérea del Reino Unido y por el negocio en España.\n\n#### Avance del 6% de los ingresos",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-group-gana-58-adelanta-cumplimiento-fase-plan-estrategico",
+      "title": "Indra Group gana un 58% más y adelanta un año el cumplimiento de la primera fase del Plan Estratégico | Actualidad | Indra Group",
+      "snippet": "A cierre de septiembre, la plantilla ascendía a 61.475 empleados, un 5% más. Un crecimiento que viene sobre todo apoyado en España, donde el número de trabajadores crece todavía más, un 7%, y supera ya las 36.000 personas en plantilla.\n\n#### Acontecimientos destacados del tercer trimestre",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/cms-content/2026/02/Rdos-FY25_eng.pdf",
+      "title": "[PDF] Results for the financial year 2025 - Indra Group",
+      "snippet": "Mobility 3,086 5% 2,740 5% 13% Overheads 1,553 2% 1,264 2% 23% Total 62,396 100% 60,633 100% 3% 12 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com • On December 2, 2025, Indra Group reached an agreement with Teknei, a technology company specializing in consulting, software development and IT solutions, for the sale of its Business Process Outsourcing (BPO) unit in Spain, Colombia, Italy, Peru, [...] Italy, Peru, Mexico, Chile and Portugal for €96.6m. • On December 2, 2025, the Board of Directors of Indra Group resolved, prior a favorable report from the Appointments, Remunerations and Corporate Governance Committee (“ARCGC”), to appoint Ms. María Teresa Busto del Castillo as a member of the ARCGC and of the Strategy Committee, and Ms. María Aránzazu Díaz-Lladó Prado as a member of the Audit and Compliance Committee and of the Sustainability Committee, with the composition of the Executive [...] +57% growth. 16 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Consolidated Balance Sheet As of December 2 2025, Indra Group has signed a sale agreement with Teknei for the Business Process Outsourcing (BPO) business in Spain, Colombia, Italy, Peru, Mexico and Portugal. The BPO business in Brazil and the Philippines is excluded from the transaction and remains within the Group. Since the process",
+      "published_date": null
+     },
+     {
+      "url": "https://www.linkedin.com/company/indragroupglobal",
+      "title": "Indra Group",
+      "snippet": "## Employees\n- Now: 39,788",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "5f2e213b2211233277844fff": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indracompany.com/",
+    "query": "quiénes somos, divisiones, productos y servicios, mercados, presencia geográfica, sede"
+   },
+   "response": {
+    "url": "https://www.indracompany.com/",
+    "text": "Elevando la automatización y seguridad de su red.\n\n### Nuestras principales magnitudes de un vistazo\n\n #### Ventas 2025\n\n  5.457 M€\n\n  #### >13% vs 2024\n #### Profesionales 2025\n\n  >62.000\n\n  #### en todo el mundo\n #### Presencia comercial\n\n  >140\n\n  #### países\n #### Esfuerzo I+D+i sobre ventas 2025\n\n  8,7%\n\n  #### Inversión: 472 M€\n\n### Descubre nuestros negocios\n\n #### Defence\n\n  Desarrollamos soluciones y tecnologías avanzadas que integran sensores, comunicaciones y sistemas de mando y control para proteger a fuerzas y ciudadanos en cualquier escenario operativo.\n #### Air Traffic\n\n  Optimizamos la gestión del espacio aéreo con soluciones que sincronizan radares, controladores y aeronaves, elevando la eficiencia, la seguridad y la puntualidad en cada vuelo.\n #### Space [...] Transformamos organizaciones con plataformas digitales, analítica e inteligencia artificial, creando nuevos modelos de negocio y eficiencia operativa con impacto positivo en la sociedad.\n\n### Actualidad\n\nIndra Group\n\n  Edificio Sede Arroyo de la Vega de Indra Group  \n\n16 . 10 . 2026\n\n#### Indra Group renueva en Colombia su certificación ISO 37001 y refuerza su compromiso con la ética, la transparencia y el buen gobierno corporativo\n\nVer noticia\n\nIndraMind\n\n  JPG-1920×1080-41  \n\n15 . 10 . 2026\n\n#### Nuek integra el SOC inteligente de IndraMind Cybersecurity en sus servicios para reforzar la protección de los pagos digitales\n\nVer noticia\n\nAir Traffic\n\n  PR Indra Group USA  \n\n15 . 10 . 2026 [...] Proporcionamos capacidades end-to-end y una oferta dual, civil y militar, combinando innovación, resiliencia y seguridad para fortalecer la autonomía y respaldar misiones críticas en todo el mundo.\n\n #### Mobility\n\n  Digitalizamos carreteras, ferrocarriles, puertos y aeropuertos para que sean más inteligentes, sostenibles y seguros, mejorando la experiencia de viaje de millones de personas.\n #### IndraMind\n\n  Desarrollamos la IA soberana en un entorno ciberresiliente para la protección integral de nuestros ciudadanos, territorios, e infraestructuras y activos críticos físicos y digitales.\n #### Minsait [...] Air Traffic\n\n  PR Indra Group USA  \n\n15 . 10 . 2026\n\n#### Indra Group recibe al secretario de Transporte de EE. UU., Sean Duffy, y al senador Marshall en sus instalaciones de Kansas para mostrar su potencia industrial y tecnológica en aviación y defensa.\n\nVer noticia\n\nIndra Group\n\n  Foto 3 Enric Blasco, director Indra Group in Catalonia-Marta P. Estarellas, CEO in Qilimanjaro Quantum Tech. (3)  \n\n14 . 10 . 2026\n\n#### Indra Group adquiere una participación en la empresa Qilimanjaro para acelerar la aplicación de la cuántica en la IA física y la robótica\n\nVer noticia\n\nIndra Group\n\n  USA, New Jersey, rush hour traffic at Fort Lee in the morning, aerial view  \n\n02 . 10 . 2026 [...] LogoLogo\n\n# Tech for the future\n\nDescubre más\n\n### Día del Inversor\n\n#### 25 Noviembre 2026 Madrid - España\n\n Más información\n\n### Resultados Trimestrales 3T26\n\n Detalles conference call\n\n #### Indra Group crea junto con la Universidad de Vigo una Cátedra en Sistemas Aéreos Autónomos\n\n  Enmarcado en la apuesta de la Xunta de Galicia e Indra, en colaboración con la UVigo y a través de la iniciativa Civil UAV.\n #### Indra Group reorganiza su Comité de Dirección para adaptarlo a su nuevo modelo operativo\n\n  La nueva estructura simplifica la organización, maximiza las sinergias entre áreas y fortalece las capacidades tecnológicas e industriales de la compañía.\n #### Indra Group modernizará y evolucionará el sistema de gestión del tráfico ferroviario de Lituania"
+   }
+  },
+  "71b9e00d4b2dcf7c8ed96b6c": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "servicios de defensa sistemas de información software",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "7585c914ce6202e651b94b3e": {
+   "op": "search",
+   "request": {
+    "query": "Indra Group negocios Defence Space Air Traffic Mobility Minsait IndraMind resultados 2025 ventas división",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/en/news/indra-group-exceeds-all-its-guidances-in-2025-and-sets-even-more-ambitious-guidances-for-2026-than-those-set-out-in-its-leading-the-future-strategic-plan",
+      "title": "Indra Group exceeds all its guidances in 2025 and sets even more ambitious guidances for 2026 than those set out in its ‘Leading the Future’ Strategic Plan | Actualidad | Indra Group",
+      "snippet": "The backlog in 2025 totaled €16.083 billion, of which €6.79 billion corresponded to the Special Modernization Programs (SMPs) in the Defence business and €1.429 billion to the consolidation of TESS Defence. If both impacts are excluded, the backlog would have increased by 9% with respect to 2024, driven by the double-digit growths recorded in Air Traffic Management (ATM) (up more than 23%), Minsait (up 9%), Mobility (up 6%), and Defence (up 5%). The ratio between the backlog and sales in the [...] Minsait (+5%). Minsait recorded €3.129 billion in sales/revenues during 2025, a year with excellent performances in the business lines for the civil sector, including Public Administrations & Healthcare (which rose by 12%), Financial Services (up 4%) and Energy & Industry (up 2%). [...] Revenues in 2025 rose by 13%, with all of the  divisions displaying considerable growth: Defence 23%, ATM 23%, Mobility 10%, and Minsait 5%. Revenues also rose in all of the divisions in the fourth quarter of 2025: Defence 79%, Mobility 32%, Minsait 10%, and ATM 2%.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/en/fy-2025-results",
+      "title": "FY 2025 Results | Indra Group",
+      "snippet": "The fourth-quarter orderintakein 2025 totaled €8.329 billion, raising the full-year backlog to €16.083 billion (122% more than in 2024). The Defence backlog stood at €11.336 billion, far exceeding the target of more than €10 billion set for 2026.\n   Revenues increased by 13% in 2025 with respect to 2024, with double-digit year-on-year rises in Defence, ATM and Mobility Revenues recorded a 28% year-on-year rise in the final quarter of the year. [...] The backlog in 2025 totaled €16.083 billion, of which €6.79 billion corresponded to the Special Modernization Programs (SMPs) in the Defence business and €1.429 billion to the consolidation of TESS Defence. If both impacts are excluded, the backlog would have increased by 9% with respect to 2024, driven by the double-digit growths recorded in Air Traffic Management (ATM) (up more than 23%), Minsait (up 9%), Mobility (up 6%), and Defence (up 5%). The ratio between the backlog and sales in the [...] €375 M+\n\nImage 12\n\nImage 13: Logo\n\nTech for the future\n\nContact\n\n### About us\n\n   About the Group\n   Investor Relations\n   Transformative Technologies\n   Sustainable Impact\n\n### Business\n\n   Indra Defence\n   Indra Air Traffic\n   Indra Space\n   Indra Mobility\n   IndraMind\n   Minsait\n\n### Transparency\n\n   Innovation Projects\n   Certifications\n   Direct Channel\n   Supplier\n\n### Connect\n\n   Talent\n   i2i Blog\n   Press\n   Where We Are\n\n   LinkedIn\n   X\n   Youtube\n   Instagram",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/en",
+      "title": "Indra Group | Home",
+      "snippet": "#### 2025 sales\n\n  5,457 M€\n\n  #### 13%+ vs 2024\n #### 2025 employees\n\n  62,000+\n\n  #### around the world\n #### Commercial presence\n\n  140+\n\n  #### countries\n #### R&D&I intensity of 2025 sales\n\n  8.7%\n\n  #### Investment: 472 M€\n\n### Get to know our business areas\n\n #### Defence\n\n  We develop advanced solutions and technologies that integrate sensors, communications, and command and control systems to protect both forces and civilians in any operational environment.\n #### Air Traffic [...] #### Mobility\n\n  We digitalise roads, railways, ports and airports to make them smarter, more efficient, more sustainable, and safer, improving the travel experience for millions of people worldwide.\n #### IndraMind\n\n  We develop sovereign AI in a cyber-resilient environment for the comprehensive protection of our citizens, territories, and critical physical and digital infrastructure and assets.\n #### Minsait [...] 10 . 02 . 2026\n\n#### Indra strengthens global smart mobility leadership with Australia’s North East Link tolling Back Office System contract\n\nView news\n\nDefence\n\n  Drones Dares-Indra  \n\n10 . 01 . 2026\n\n#### Indra Group reinforces its leadership of the radar and drone sector with the acquisition of Dares Technology\n\nView news\n\nDefence\n\n  Dron familia Drizzle 2  \n\n09 . 30 . 2026",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Group",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] - Q2, 2025: revenue 1.29B gross profit 1.20B EBITDA 110.90M EBIT 84.82M net income 155.78M EUR\n- Q1, 2025: revenue 1.16B gross profit 837.40M EBITDA 124.60M EBIT 94.90M net income 59.90M EUR\n- FY, 2024: revenue 4.84B gross profit 3.83B EBITDA 539.61M EBIT 433.09M net income 280.28M EUR [...] ## Financials\n- Stock: IDR.MC · IPO 2001-01-19\n- Stock: BME Spanish Exchanges:IDR · IPO 2001-01-19\n- Annual revenue: 5.46B EUR\n- Quarterly revenue: 1.16B EUR\n- Market cap: 2.90B EUR as of 2024-10-29\n- Q1, 2026: revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n- FY, 2025: revenue 5.46B gross profit 4.20B EBITDA 633.04M EBIT 514.46M net income 438.98M EUR\n- Q3, 2025: revenue 1.16B gross profit 459.90M EBITDA 166.00M EBIT 134.88M net income 77.22M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indramind.com/en",
+      "title": "IndraMind | Home",
+      "snippet": "#### Indra Group's wrap on MWC 2026 Barcelona\n\n  It has been showcased IndraMind, along our solutions for Defence, Space, Air Traffic, AI, cyber and advanced technologies sectors.\n #### IndraMind joins the BWT Alpine Formula One Team's ecosystem\n\n  Indra Group has signed a technology collaboration agreement for the integration of its sovereign artificial intelligence platform.\n #### Indra Group, set to roll out its comprehensive critical technologies proposal at the MWC Barcelona [...] (I-D) El director general de marketing de Indra, Jesús Presa, el presidente de Indra, Ángel Escribano, y el consejero delegado de Indra Group, José Vicente de los Mozos, durante una reunión para trabajar en los Programas Especiales de Modernización (PEM), en IFEMA, a 29 de octubre de 2025, en Madrid (España). Indra ha organizado el evento con el objetivo de coordinar con las empresas y proveedores que serán parte de la cadena de suministro y colaboración para ejecutar los Programas Especiales [...] 29 OCTUBRE 2025;INDRA;MINISTERIO DE DEFENSA  \n  Alberto Ortega / Europa Press  \n  29/10/2025",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "763b9fe37bcacb0de06de9e9": {
+   "op": "search",
+   "request": {
+    "query": "Indra acción precio capitalización bursátil millones de euros noviembre 2026",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": "2026-07-09",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.expansion.com/empresas/2026/10/29/indra-cierra-maximos-historicos-bolsa-presentar-resultados-capitalizacion-supera-11-500-millones.html",
+      "title": "Indra marca récord en Bolsa tras presentar resultados y su ...",
+      "snippet": "7 days ago — la capitalización bursátil de la compañía ha crecido en casi 3.000 millones de euros desde el 31 de diciembre de 2025, hasta 11.553 millones de euros.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.xtb.com/es/analisis-de-mercado/indra-bate-maximos-la-accion-sube-mas-de-un-2-intradia-y-roza-los-66-euros",
+      "title": "Indra bate máximos: la acción sube más de un 2% intradía ...",
+      "snippet": "Aug 13, 2026 — El valor cotiza en los 65,72 euros, en lo que supone un 2% de incremento con respecto al cierre de ayer. Su máximo intradía ha alcanzado los 65,96 euros, ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://www.estrategiasdeinversion.com/cotizaciones/indices/mercado-continuo/indra",
+      "title": "Indra, cotización y precio de la acción hoy [IDR]",
+      "snippet": "2 hours ago — El capital social es de 35.330.880,40 €, dividido en 176.654.402 acciones ordinarias de 0,20 € de valor nominal cada una de ellas. Indra forma parte de ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Financials\n- Stock: IDR.MC · IPO 2001-01-19\n- Stock: BME Spanish Exchanges:IDR · IPO 2001-01-19\n- Annual revenue: 5.46B EUR\n- Quarterly revenue: 1.16B EUR\n- Market cap: 2.90B EUR as of 2024-10-29\n- Q1, 2026: revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n- FY, 2025: revenue 5.46B gross profit 4.20B EBITDA 633.04M EBIT 514.46M net income 438.98M EUR\n- Q3, 2025: revenue 1.16B gross profit 459.90M EBITDA 166.00M EBIT 134.88M net income 77.22M EUR [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://es.finance.yahoo.com/noticias/iberdrola-bate-r%C3%A9cord-hist%C3%B3rico-supera-124000065.html",
+      "title": "Iberdrola bate un nuevo récord histórico y supera los 150.000 millones de capitalización bursátil",
+      "snippet": "En estos momentos, los títulos de la eléctrica avanzaban un 2,310%, situando su valor en bolsa por encima de los 150.000 millones. En estos momentos, las acciones se mueven en los 22,59 euros. Si mantiene estos niveles al cierre, también superará el récord de cierre de 22,25 euros registrado el pasado lunes 2 de noviembre.\n\nCotizacion iberdrola 2026\n\nCotizacion iberdrola 2026 [...] El avance en bolsa coincide también con el esfuerzo inversor desplegado por Iberdrola. La compañía destinó 10.087 millones de euros a inversiones durante los nueve primeros meses de 2026, un 13% más que en el mismo periodo del ejercicio anterior. La actividad de redes continúa siendo uno de los principales motores del grupo. Sus activos regulados alcanzaron los 56.000 millones de euros, un 14% más, con Reino Unido y Estados Unidos concentrando ya el 61% del total. En generación, Iberdrola [...] De cara al conjunto de 2026, la compañía espera lograr un crecimiento de al menos el 10% en su beneficio neto ajustado. Asimismo, prevé que su base de activos regulados supere los 90.000 millones de euros en 2030.\n\nCondiciones  y Política de privacidad\n\nPanel de control de privacidad\n\n## Historias recomendadas",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "7a7c753d474df1e1305cce20": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indragroup.com/es/oficinas-indra",
+    "query": "listado de oficinas y ciudades en España (provincias, localidades)"
+   },
+   "response": {
+    "url": "https://www.indragroup.com/es/oficinas-indra",
+    "text": "Ver mapa\n\n#### A Coruña\n\nCarretera De Baños De Arteixo 47  \n Pol. De La Grela, Camino Monte Patelo  \n 15008 A Coruña   \n Tel.: (+34) 981 18 34 00  \n Fax.: (+34) 981 13 29 36\n\nVer mapa\n\n#### Alaquàs\n\nCamp Del Turia, 11-13  \n Polígono Industrial Bovalar  \n 46970 Alaquàs - Valencia   \n Tel.: (+34) 96 159 40 91  \n Fax.: (+34) 96 159 40 92\n\nVer mapa\n\n#### Albacete\n\nPaseo De Cuba 17,Planta3  \n 2005 Albacete\n\nVer mapa\n\nCalle De La Investigacion 1  \n Edificio Instituto Desarrollo Industrial  \n 2006 Albacete\n\nVer mapa\n\n#### Alcobendas\n\nAvenida De Bruselas, 35  \n 28108 Alcobendas - Madrid   \n Tel.: (+34) 91 480 50 00  \n Fax.: (+34) 91 480 50 80\n\nVer mapa\n\nCalle Francisca Delgado 9  \n 28108 Alcobendas - Madrid\n\nVer mapa\n\n#### Alicante\n\nAvenida Jean Claude Combaldieu S/N  \n 3008 Alicante\n\nVer mapa [...] Ver mapa\n\n#### Málaga\n\nAvenida Juan López Peñalver, 4-7  \n 29590 Málaga\n\nVer mapa\n\nC. Severo Ochoa, 9  \n Campanillas  \n 29590 Málaga\n\nVer mapa\n\n#### Murcia\n\nCalle Nelva 1 Edificio Torres Azules  \n Torre A 2ª Planta  \n 30006 Murcia\n\nVer mapa\n\n#### Narón\n\nAvenida Dos Ferreiros5-7  \n Poligono Rio Do Pozo  \n 15578 Narón - A Coruña\n\nVer mapa\n\n#### Orense\n\nRua Bedoya 27  \n 32004 Orense\n\nVer mapa\n\n#### Oviedo\n\nCalle San Francisco 2 - Bajo  \n 33003 Oviedo - Asturias\n\nVer mapa\n\n#### Palma de Mallorca\n\nVia Sindicat 67 1º-1ª  \n 7002 Palma de Mallorca - Baleares\n\nVer mapa\n\n#### Pamplona/Iruña\n\nArcadio Maria Larraona, 1 -2ª Planta  \n 31008 Pamplona/Iruña - Navarra\n\nVer mapa\n\n#### Pozuelo de Alarcón\n\nVía De Las Dos Castillas 33  \n 28224 Pozuelo de Alarcón - Madrid\n\nVer mapa\n\n#### Puertollano [...] Ver mapa\n\n#### Almeria\n\nAvenida De La Innovación Nº1, Edificio Cajamar  \n Autovía Del Mediterraneo (A-7) Salida 460  \n 4160 Almeria - Almería\n\nVer mapa\n\n#### Aranjuez\n\nJoaquín Rodrigo, 11  \n 28300 Aranjuez - Madrid   \n Tel.: (+34) 91 894 88 00  \n Fax.: (+34) 91 891 80 56\n\nVer mapa\n\n#### Badajoz\n\nAvenida De Elvas, S/N  \n Edif. Ceinntec - Parq. Cient. Tecn. De Extremadura  \n 6006 Badajoz   \n Tel.: (+34) 92 420 91 00  \n Fax.: (+34) 92 427 05 89\n\nVer mapa\n\n#### Badalona\n\nManuel Fernández Márquez, 23  \n 8918 Badalona - Barcelona   \n Tel.: (+34) 93 463 00 00  \n Fax.: (+34) 93 498 96 97\n\nVer mapa\n\n#### Barcelona\n\nRoc Boronat, 133  \n 8018 Barcelona   \n Tel.: (+34) 93 463 00 00  \n Fax.: (+34) 93 463 09 07\n\nVer mapa\n\nCalle Vía Trajana 50-56  \n 8020 Barcelona\n\nVer mapa [...] Ver mapa\n\nRua De Amio 114  \n Parque Empresarial Costa Vella  \n 15707 Santiago de Compostela - A Coruña\n\nVer mapa\n\n#### Segovia\n\nPolígono 6 Parcela 36  \n 40142 Marugán, Segovia  \n 40142 Segovia\n\nVer mapa\n\n#### Sevilla\n\nAv. Innovacion S/N  \n 41020 Sevilla\n\nVer mapa\n\nAvenida Eduardo Dato 69 5ª Planta  \n Edificio Galia  \n 41005 Sevilla\n\nVer mapa\n\nC. Wilbur Y Orville Wright, 29  \n 41300 La Rinconada  \n 41300 Sevilla\n\nVer mapa\n\n#### Tarragona\n\nPort Tarraco, Moll De Llevant, Bloque 5, 2A.2B.  \n 43004 Tarragona\n\nVer mapa\n\n#### Toledo\n\nPlaza De Grecia, 1 Portal 1-2º  \n 45005 Toledo   \n Tel.: (+34) 92 533 31 58\n\nVer mapa\n\n#### Torrejón de Ardoz\n\nCarretera De Loeches, 9  \n 28850 Torrejón de Ardoz - Madrid   \n Tel.: (+34) 916 271 000,\n\nVer mapa [...] Ver mapa\n\nCalle Eduardo Benot 35  \n Edificio 3 Planta Primera Oficina B  \n 35008 Las Palmas de Gran Canaria\n\nVer mapa\n\nCalle Palenque Parcela K Nave 7  \n Polígono Industrial Díaz Casanova  \n 35010 Las Palmas de Gran Canaria\n\nVer mapa\n\n#### León\n\nMoises De León, 57, 4ª  \n 24006 León   \n Tel.: (+34) 987 849 888  \n Fax.: (+34) 987 849 904\n\nVer mapa\n\nPolígono Industrial De Valdespín  \n Módulo A, Nave Vivero La Norte  \n 24600 León\n\nVer mapa\n\n#### Lleida\n\nParc De Gardeny. Edificio 28 A  \n 25071 Lleida   \n Tel.: (+34) 973 19 35 00  \n Fax.: (+34) 973 28 91 28\n\nVer mapa\n\n#### Logroño\n\nVara De Rey, 9, 7ºf  \n 26003 Logroño - La Rioja\n\nVer mapa\n\n#### Lugo\n\nAerodromo De Rozas  \n 27271 Lugo\n\nVer mapa\n\n#### Madrid\n\nMadrid, Miguel Yuste 45, 45 Bis Y Cronos  \n 28037 Madrid\n\nVer mapa\n\n#### Málaga"
+   }
+  },
+  "7e684ca236f079ea6395ba1a": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas S.A. razón social sede Madrid Tres Cantos aviso legal",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/es/informacion-legal",
+      "title": "Información Legal | Indra Group",
+      "snippet": "### Quiénes somos\n\nIndra Sistemas S.A. con N.I.F. nº A-28599033, tiene su domicilio social en Madrid, Avenida de Bruselas nº 35, 28108, Alcobendas, y está inscrita en el Registro Mercantil de Madrid al Tomo 865, Hoja M-11339, Folio 28.\n\n### Condiciones generales [...] El presente aviso legal así como el resto de los contenidos de la página web se rigen por las leyes españolas quedando Indra y el usuario sometidos para cualquier controversia a los Juzgados y Tribunales de la Villa de Madrid (España) con renuncia expresa a cualquier otro fuero. [...] LogoLogo\n\n# Información legal\n\n### Aviso legal\n\nBienvenido a la página Web de Indra Sistemas S.A.  (Indra). Esta página Web tiene por objeto facilitar al público en general la información relativa a los productos y servicios de Indra.\n\nLas presentes disposiciones tienen por objeto regular el acceso y la navegación de esta página Web que Indra pone a disposición de los usuarios de Internet.\n\n### Quiénes somos",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/indra-sistemas",
+      "title": "Indra Sistemas, Sociedad Anonima: telfono, CIF y direccin",
+      "snippet": "| Información de INDRA SISTEMAS, SOCIEDAD ANONIMA |\n| Nombre Comercial |  ELECTRONICA ENSA, S.A.  CENTRAL INFORMATICA,S.A. (CENINSA) |\n| Denominación | INDRA SISTEMAS, SOCIEDAD ANONIMA |\n| NIF | A28599033 |\n| Denominación Antigua |  CESELSA INISEL SA  CESEL SA |\n| Domicilio social anterior | CALLE VELAZQUEZ, 132 - 28006 MADRID (Madrid) |\n| Número DUNS | 4620...Más información sobre el número DUNS | [...] | Revocaciones | 02/09/2026 | 401014 | Madrid | Consultar |\n| Nombramientos | 24/08/2026 | 389616 | Madrid | Consultar |\n| Nombramientos | 06/08/2026 | 367315 | Madrid | Consultar |\n| Revocaciones | 06/08/2026 | 367315 | Madrid | Consultar | [...] INDRA SISTEMAS, SOCIEDAD ANONIMA está dedicada al Otras actividades relacionadas con la informática. Su CNAE es 6290 - Otros servicios relacionados con las tecnologías de la información y la informática y su SIC 73790000 - Servicios relacionados con ordenadores ncop.\n\n### ¿Dónde está la sede de INDRA SISTEMAS, SOCIEDAD ANONIMA?\n\nINDRA SISTEMAS, SOCIEDAD ANONIMA tiene su sede y Domicilio social en la provincia de Madrid, en la localidad de ALCOBENDAS.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.itecskynex.com/legal-advice",
+      "title": "Legal Information | iTEC SkyNex",
+      "snippet": "## 2. WHO WE ARE\n\nINDRA SISTEMAS, S.A., holder of company tax code A-28599033, has its registered offices in Madrid, Avenida de Bruselas nº 35, 28108 Alcobendas and is entered in the Business Registry of Madrid in Volume 865, Sheet M-11339, Page 28.\n\n## 3. GENERAL TERMS AND CONDITIONS [...] Logo Itec Sky Nex\n\n Home\n Vision\n Collaboration\n Members\n News\n Contact us\n\n## 1. LEGAL NOTICE\n\nWelcome to the website of Indra Sistemas, S.A. (Indra). The purpose of this website is to provide the general public information on products and services owned by Indra.\n\nThese provisions regulate accessing and browsing this Indra website available to its Internet users.\n\n## 2. WHO WE ARE [...] to: dpo@indra.es, indicating which channel or subject you want to cancel; or by writing to: Data Protection and Privacy Office-Indra Sistemas S.A., Avenida de Bruselas, 33-35, Alcobendas, 28108 Madrid. Similarly, users may lodge any claims that they consider appropriate with the supervisory authority through the following link: /.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas S.A.",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] Social profiles: www.facebook.com/indracompany, www.twitter.com/indracompany, www.twitter.com/indracompany?lang=es, www.crunchbase.com/organization/indra, www.instagram.com/indracompany, www.instagram.com/indragroupglobal, www.youtube.com/@theindracompany, www.youtube.com/user/theindracompany\nEmail: indra@indracompany.com\nPhone: 34-91-480-50-00, +34 914 80 50 00\nDescription: Indra Group is a company involved in defense, air traffic, space, and mobility. They are in partnership with ATESE. [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/FC028001/officers",
+      "title": "INDRA SISTEMAS, S.A. people - Find and update company information - GOV.UK",
+      "snippet": "Place of residence\n:   Spain\n\n## DE ORIOL E ICAZA, Monica\n\nCorrespondence address\n:   Paseo De La Florida, 2, Local 28008, Madrid, Spain\n\nRole Resigned\n:   Director\n\nDate of birth\n:   May 1961\n\nAppointed on\n:   12 December 2007\n\nResigned on\n:   30 April 2015\n\nNationality\n:   Spanish\n\n## DEL BARIO, Ignacio Santillana\n\nCorrespondence address\n:   6 Avenida De Los Artesanos, Tres Cantos, Madrid 28760, Spain\n\nRole Resigned\n:   Director\n\nDate of birth\n:   January 1948\n\nAppointed on\n:   21 June 2011 [...] Correspondence address\n:   Avenida De Europa 34, Portal J, Cp28023, Aravaca, Madrid, Spain\n\nRole Resigned\n:   Secretary\n\nAppointed on\n:   12 December 2007\n\nResigned on\n:   22 September 2020\n\n## RAMON Y CAJAL, Pedro\n\nCorrespondence address\n:   16-18, Calle Almagro, Madrid, Cp28010, Spain\n\nRole Resigned\n:   Secretary\n\nAppointed on\n:   25 June 2009\n\nResigned on\n:   30 April 2015\n\n## AGUILERA NAVARRO, Isabel\n\nCorrespondence address\n:   80-3 Dcha, Núňez De Balboa, Madrid, 28006, Spain [...] Company Overview for INDRA SISTEMAS, S.A. (FC028001)\n Filing history for INDRA SISTEMAS, S.A. (FC028001)\n People for INDRA SISTEMAS, S.A. (FC028001)\n UK establishments for INDRA SISTEMAS, S.A. (FC028001)\n More for INDRA SISTEMAS, S.A. (FC028001)\n\n Officers\n Persons with significant control\n\n## Officers: 52 officers / 36 resignations\n\n## SALA, Ana Maria\n\nCorrespondence address\n:   No.35, Avenida De Bruselas, Alcobendas, Madrid, 28108, Spain\n\nRole Active\n:   Secretary",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "88d2d634f8ca3380264853e4": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas facturación resultados ejercicio 2024 cartera de pedidos",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/sites/default/files/memoria_consolidada_2024.pdf",
+      "title": "Memoria Consolidado",
+      "snippet": "CARTERA DE PEDIDOS 2024 2023 Cartera Minsait 2.460 2.172 Cartera Defensa 2.972 2.953 Cartera Tráfico Aéreo 855 737 Cartera Mobility 959 914 Cartera de Pedidos 7.245 6.776 Ratio Cartera de pedidos / Ventas últimos doce meses 34 Indra Sistemas, S.A. y Sociedades dependientes Informe de gestión correspondiente al ejercicio cerrado al 31 de diciembre de 2024 Informe de Gestión | 2024 • Definición: es el importe de la contratación acumulada menos las ventas ejecutadas más/menos los ajustes por tipo [...] 4 Indra Sistemas, S.A. y Sociedades dependientes Informe de gestión correspondiente al ejercicio cerrado al 31 de diciembre de 2024 Informe de Gestión | 2024 Defensa 2024 2023 Variación (%) (M€) (M€) Rep./Mon. Local Cartera 2.972 2.953 0,6/0,6 Contratación 1.053 817 28,8/28,8 Ingresos 1.031 817 26,2/26,2 EBITDA 207 163 26,7 Margen EBITDA % 20,0 % 20,0 % 0,0 pp Margen Operativo 191 152 25,8 Margen Operativo % 18,5 % 18,6 % (0,1) pp EBIT 186 146 27,7 Margen EBIT % 18,0 % 17,8 % 0,2 pp [...] 1,25 1,03 22,0 Cart./Ventas 12m 1,83 2,04 (10,5) 5 Indra Sistemas, S.A. y Sociedades dependientes Informe de gestión correspondiente al ejercicio cerrado al 31 de diciembre de 2024 Informe de Gestión | 2024 Mobility 2024 2023 Variación (%) (M€) (M€) Rep./Mon. Local Cartera 959 914 4,8 / 5,1 Contratación 411 348 18,2 / 18,6 Ingresos 362 366 (1,3) / (0,5) EBITDA 24 12 N/A Margen EBITDA % 6,7 % 3,2 % 3,5 pp Margen Operativo 21 9 N/A Margen Operativo % 5,7 % 2,5 % 3,2 pp EBIT 18 6 N/A Margen EBIT %",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/cms-content/2026/02/Memoria-Consolidado-FY-2025-2026-02-25-20-56.pdf",
+      "title": "Memoria Consolidado - FY 2025-2026-02-25-20-56",
+      "snippet": "Análisis por mercados verticales A continuación, se muestran las principales cifras del 2025 de las cuatro unidades de negocio: 4 Indra Sistemas, S.A. y Sociedades dependientes Informe de gestión correspondiente al ejercicio cerrado al 31 de diciembre de 2025 Informe de Gestión | 2025 Defensa 2025 2024 Variación (%) (M€) (M€) Rep./Mon. Local Cartera 11.336 2.972 281,5/281,6 Contratación 8.160 1.053 675,0/675,2 Ingresos 1.407 1.031 36,4/36,5 EBITDA 258 207 25,0 Margen EBITDA % 18,4 % 20,0 % [...] 25 407.517 203.493 Pasivos Corrientes 3.624.284 2.458.769 Pasivos 7.142.023 3.640.977 Patrimonio Neto y Pasivos 9.134.785 4.955.684 Cuentas Anuales Consolidadas | 2025 Indra Sistemas, S.A. y Sociedades dependientes Cuenta de Resultados Consolidada al 31 de diciembre de 2025 y 2024 (Expresadas en Miles de Euros) Estado de Resultados Nota 2025 2024 Ingresos ordinarios 27 5.456.652 4.842.857 Otros ingresos de explotación 28 58.715 34.189 Variación de existencias 14 136.888 125.616 Trabajos [...] pp Margen Operativo 55 60 (8,2) Margen Operativo % 10,5 % 12,7 % (2,2) pp EBIT 54 58 (8,0) Margen EBIT % 10,3 % 12,5 % (2,2) pp Book-to-Bill 1,39 1,25 10,9 Cart./Ventas 12m 2,01 1,83 10,2 5 Indra Sistemas, S.A. y Sociedades dependientes Informe de gestión correspondiente al ejercicio cerrado al 31 de diciembre de 2025 Informe de Gestión | 2025 Mobility 2025 2024 Variación (%) (M€) (M€) Rep./Mon. Local Cartera 1.014 959 5,8/7,5 Contratación 469 411 14,0/16,1 Ingresos 398 362 10,0 / 11,8 EBITDA",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/resultados-fy-2025",
+      "title": "Resultados FY 2025 | Indra Group",
+      "snippet": "La contratación del cuarto trimestre de 2025 alcanza los 8.329 millones de euros y sitúa la cartera de todo el año en 16.083 millones de euros (un 122% más que en 2024). La cartera de Defensa se sitúa en los 11.336 millones de euros y ya supera ampliamente el objetivo de más de 10.000 millones de euros fijado para 2026. [...] El Resultado Neto en 2025 se situó en 436 M€ en contraste con los 278 M€ del 2024, lo que supuso un crecimiento del 57%, como consecuencia principalmente de la mejora operativa, y por el impacto puntual en los resultados financieros derivado del aumento en la valoración de la participación en TESS, entre otros aspectos. [...] El Flujo de Caja Libre en 2025 se colocó en 364 M€ frente a los 328 M€ en el 2024. En el cuarto trimestre del año, la generación de caja fue de 307 M€ vs. 234 M€ en el mismo periodo del año anterior.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/rdos_9m25_0.pdf",
+      "title": "Resultados de los primeros nueve meses de 2025",
+      "snippet": "cultura, para dar respuesta a los retos sociales y ambientales presentes y futuros. A cierre del ejercicio 2024, Indra tuvo unos ingresos de 4.843 millones de euros, más de 60.000 empleados, presencia local en 46 países y operaciones comerciales en más de 140 países. Disclaimer El presente informe puede contener manifestaciones de futuro, expectativas, estimaciones o previsiones sobre la Compañía a la fecha de realización de este. Estas estimaciones o previsiones no constituyen, por su propia [...] La generación de caja (FCF) se sitúa en 57 M€ en el 9M25 frente a 94 M€ en el 9M24. • En el mes de julio se ha anunciado la adquisición de Aertec y la compra de la planta “El Tallerón” a Duro Felguera. • La compañía reafirma todos los objetivos financieros para 2025. • Tras la adjudicación de la financiación de los PEM (Programas Especiales de Modernización) Indra espera superar los 10.000 M€ de cartera en Defensa durante el ejercicio 2026. • Indra Group anuncia un Capital Markets Day en el [...] 4,4% (0,7) pp 3,4% 5,7% (2,3) pp Book-to-Bill 1,13 1,03 9,6 0,89 1,34 (33,6) Cart./Ventas 12m 2,68 2,29 17,2 Movilidad 6 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com • La contratación en el 9M25 aumentó un +10% impulsada por el contrato de mantenimiento ferroviario en Chile, los sistemas de peaje en Colombia y el proyecto ferroviario en Rumanía. Por regiones, destacaron los incrementos",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] - Q2, 2025: revenue 1.29B gross profit 1.20B EBITDA 110.90M EBIT 84.82M net income 155.78M EUR\n- Q1, 2025: revenue 1.16B gross profit 837.40M EBITDA 124.60M EBIT 94.90M net income 59.90M EUR\n- FY, 2024: revenue 4.84B gross profit 3.83B EBITDA 539.61M EBIT 433.09M net income 280.28M EUR [...] ## Financials\n- Stock: IDR.MC · IPO 2001-01-19\n- Stock: BME Spanish Exchanges:IDR · IPO 2001-01-19\n- Annual revenue: 5.46B EUR\n- Quarterly revenue: 1.16B EUR\n- Market cap: 2.90B EUR as of 2024-10-29\n- Q1, 2026: revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n- FY, 2025: revenue 5.46B gross profit 4.20B EBITDA 633.04M EBIT 514.46M net income 438.98M EUR\n- Q3, 2025: revenue 1.16B gross profit 459.90M EBITDA 166.00M EBIT 134.88M net income 77.22M EUR",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "8b79e6e6915236fac7b405ec": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas empleados plantilla 2024 informe anual",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/cms-content/2026/02/Memoria-Consolidado-FY-2025-2026-02-25-20-56.pdf",
+      "title": "Memoria Consolidado - FY 2025-2026-02-25-20-56",
+      "snippet": "Cuentas Anuales Consolidadas 2025 Indra Sistemas, S.A. y Sociedades dependientes Balance de Situación Financiera Consolidado al 31 de diciembre de 2025 y 2024 (Expresado en Miles de Euros) Activo Notas 31.12.2025 31.12.2024 Inmovilizado Material 6 1.145.909 118.765 Inversiones Inmobiliarias 9.284 9.601 Activos por derechos de uso 7 162.026 125.861 Fondo de Comercio 8 1.443.569 1.043.490 Activos intangibles distintos al Fondo de Comercio 9 459.504 250.450 Inversiones contabilizadas aplicando el método de la participación 11 47.884 14.678 Derivados de activos no corrientes 10, 12 y 37 19.069 868 Deudores comerciales y otras cuentas a cobrar no corrientes 10 y 16 379.036 42.014 Otros activos financieros no corrientes 10 y 12 496.489 294.981 Activos contractuales no corrientes 14 448.640 132.988 Activos por impuestos diferidos 35 43.328 104.174 Activos No Corrientes 4.654.738 2.137.870 Activos mantenidos para la venta 13 120.523 213.696 Existencias y activos contractuales corrientes 14 1.261.415 658.756 Deudores comerciales y otras cuentas a cobrar 10 y 16 1.746.345 1.155.084 Activos por impuesto corriente 35 116.224 65.588 Derivados de activos corrientes 10, 12 y 37 7.885 3.530 Otros activos financieros corrientes 10 y 12 90.223 90.419 Otros activos no financieros corrientes 15 161.241 75.595 Efectivo y equivalentes al efectivo 10 y 17 976.192 555.147 Activos Corrientes 4.480.047 2.817.814 Activos 9.134.785 4.955.684 Cuentas Anuales Consolidadas | 2025 Indra Sistemas, S.A. y Sociedades dependientes Balance de Situación Financiera Consolidado al 31 de diciembre de 2025 y 2024 (Expresado en Miles de Euros) Patrimonio Neto y Pasivo 31.12.2025 31.12.2024 Capital suscrito 18 35.330 35.330 Prima de emisión 18 523.754 523.754 Reservas por ganancias acumuladas 18 1.290.087 898.677 Acciones propias 18 (65.158) (12.635) Otros instrumentos de patrimonio propio 18 14.570 7.830 Activos Financieros a Valor Razonable 18 179.189 -Coberturas de flujo de efectivo 18 10.826 (12.079) Diferencias de conversión 18 (254.419) (143.720) Patrimonio total atribuible a los propietarios de la sociedad dominante 1.734.179 1.297.157 Participaciones no dominantes 258.583 17.550 Patrimonio Neto 1.992.762 1.314.707 Provisiones no corrientes",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\n[https://tavily.com/knowledge/company/q8TavWWmksUa](https://tavily.com/knowledge/company/q8TavWWmksUa)\n**ID:** q8TavWWmksUa\n**Website:** https://www.indragroup.com\n**Legal name:** Indra Sistemas, SA\n**Headquarters:** Madrid, Madrid, Spain\n**LinkedIn:** https://www.linkedin.com/company/indragroupglobal · 1,298,319 followers\n**Industry:** Defense and Space Manufacturing\n**Company type:** Privately Held\n**Social profiles:** https://www.facebook.com/indracompany, https://www.twitter.com/indracompany, https://www.twitter.com/indracompany?lang=es, https://www.crunchbase.com/organization/indra, https://www.instagram.com/indracompany, https://www.instagram.com/indragroupglobal, https://www.youtube.com/@theindracompany, https://www.youtube.com/user/theindracompany\n**Email:** indra@indracompany.com\n**Phone:** 34-91-480-50-00, +34 914 80 50 00\n**Description:** Indra Group is a company involved in defense, air traffic, space, and mobility. They are in partnership with ATESE.\n\n## Products and services\n**Keywords:** defense and mobility, analytics platforms, indra, jobs_and_career/jobs_and_employment, tecnologías de la información, consultoría, defensa, transporte, tráfico áreo, ciberseguridad, transformación digital, ingeniería tecnológica\n\n## Leadership\n- Mari Carmen Moneva Montero, Chief Human Resources Officer\n- Frank Torres, CPO Indra Group CEO Indra Land Vehicles\n- Jose Fernando Quintero Vargas, CEO Indra Group Colombia, Ecuador, Centroamérica y Caribe\n\n## Headcount\n- **Now:** 39,788\n\n## Financials\n- **Stock:** IDR.MC · IPO 2001-01-19\n- **Annual revenue:** 5.46B EUR\n- **Quarterly revenue:** 1.16B EUR\n- **Q1, 2026:** revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n\n## Funding\n- **Rounds:** 13\n- **Total raised:** 738.85M USD\n- **Total raised:** 542.38M EUR\n- **Total raised:** 5.20M NOK\n- **Investors:** Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- **Last round:** Secondary Market 2026-05-01",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/informe_de_sostenibilidad_2024.pdf",
+      "title": "Informe de Sostenibilidad",
+      "snippet": "Descripción del proceso para identificar y evaluar incidencias, riesgos y oportunidades de importancia relativa Requerimientos Ley 11/2018 Marco normativo Apartado del Informe de Sostenibilidad que da respuesta Epígrafe Subepígrafe Información a divulgar Información general Información medioambiental Información social Información sobre la gobernanza Cumplimiento de la Ley 11/2018 Informe de Sostenibilidad | 2024 373 Información sobre cuestiones sociales y relativas al personal Políticas Políticas que aplica el grupo, que incluya los procedimientos de diligencia debida aplicados para la identificación, evaluación, prevención y atenuación de riesgos e impactos significativos y de verificación y control, incluyendo qué medidas se han adoptado. Página 191 Requerimientos Ley 11/2018 Marco normativo Apartado del Informe de Sostenibilidad que da respuesta Epígrafe Subepígrafe Información a divulgar Información general Información medioambiental Información social Información sobre la gobernanza Cumplimiento de la Ley 11/2018 Informe de Sostenibilidad | 2024 379 Información relativa a la lucha contra la corrupción y el soborno Políticas Políticas que aplica el grupo respecto a dichas cuestiones, que incluirá los procedimientos de diligencia debida aplicados para la identificación, evaluación, prevención y atenuación de riesgos e impactos significativos y de verificación y control, incluyendo qué medidas se han adoptado.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/memoria_consolidada_2024.pdf",
+      "title": "Memoria Consolidado",
+      "snippet": "Indra Sistemas, S.A. y Sociedades dependientes Balance de Situación Financiera Consolidado al 31 de diciembre de 2024 y 2023 (Expresado en Miles de Euros) Activo Notas 2024 2023 Inmovilizado Material 6 118.765 99.143 Inversiones Inmobiliarias 9.601 11.708 Activos por derechos de uso 7 125.861 119.025 Fondo de Comercio 8 1.043.490 996.374 Activos intangibles distintos al Fondo de Comercio 9 250.450 263.827 Inversiones contabilizadas aplicando el método de la participación 11 14.678 16.898 Derivados de activos no corrientes 10, 12 y 37 868 1.376 Deudores comerciales y otras cuentas a cobrar no corrientes 10 y 16 42.014 31.805 Otros activos financieros no corrientes 10 y 12 294.981 364.150 Activos contractuales no corrientes 14 132.988 106.191 Activos por impuestos diferidos 35 104.174 118.109 Activos No Corrientes 2.137.870 2.128.606 Activos mantenidos para la venta 13 213.696 108 Existencias y activos contractuales corrientes 14 658.756 554.747 Deudores comerciales y otras cuentas a cobrar 10 y 16 1.155.084 1.229.826 Activos por impuesto corriente 35 65.588 75.764 Derivados de activos corrientes 10, 12 y 37 3.530 4.671 Otros activos financieros corrientes 10 y 12 90.419 60.548 Otros activos no financieros corrientes 15 75.595 72.579 Efectivo y equivalentes al efectivo 10 y 17 555.147 595.741 Activos Corrientes 2.817.814 2.593.985 Activos 4.955.684 4.722.590 Cuentas Anuales Consolidadas | 2024 Indra Sistemas, S.A. y Sociedades dependientes Balance de Situación Financiera Consolidado al 31 de diciembre de 2024 y 2023 (Expresado en Miles de Euros) Patrimonio Neto y Pasivo Notas 2024 2023 Capital suscrito 18 35.330 35.330 Prima de emisión 18 523.754 523.754 Reservas por ganancias acumuladas 18 898.677 701.154 Acciones propias 18 (12.635) (32.960) Otros instrumentos de patrimonio propio 18 7.830 21.090 Coberturas de flujo de efectivo 18 (12.079) (4.044) Diferencias de conversión 18 (143.720) (126.817) Patrimonio total atribuible a los propietarios de la sociedad dominante 1.297.157 1.117.507 Participaciones no dominantes 17.550 18.461 Patrimonio Neto 1.314.707 1.135.968 Provisiones no corrientes por retribución a los empleados 24 34.873 11.384 Otras provisiones",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/accionistas/informe-anual-gobierno-corporativo",
+      "title": "Informes anuales | Indra Group",
+      "snippet": "Elaborado de conformidad con lo previsto en la Circular 3/2021 de 28 de septiembre de la CNMV. ### **Informe de la Comisión de Auditoría y Cumplimiento sobre las operaciones vinculadas**. ### **Informe de funcionamiento de la Comisión de Auditoría y Cumplimiento 2025**. ### **Informe de funcionamiento de la Comisión de Nombramientos y Gobierno Corporativo hasta junio 2025**. ### **Informe de funcionamiento de la Comisión de Retribuciones hasta junio 2025**. ### **Informe de funcionamiento de la Comisión de Nombramientos, Retribuciones y Gobierno Corporativo desde julio 2025**. ### Informe Anual de Gobierno Corporativo. ### Informe de funcionamiento de la Comisión de Nombramientos, Retribuciones y Gobierno Corporativo. ### Informe de funcionamiento de la Comisión de Nombramientos y Gobierno Corporativo. ### Informe de funcionamiento de la Comisión de Retribuciones. Elaborado de conformidad con lo previsto en la Circular 1/2020 de 6 de octubre de la CNMV. Elaborado de conformidad con lo previsto en la Circular 2/2018 de 12 de junio de la CNMV.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "9174f432ab057f54c5fc8505": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "72000000"
+     ],
+     "max_results": 20
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "99d6c01b58408140dd39fd4b": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indracompany.com/es/noticias",
+    "query": "noticias 2026: contratos, alianzas, adquisiciones, nombramientos consejero delegado, TRC, General Dynamics"
+   },
+   "response": {
+    "url": "https://www.indracompany.com/es/noticias",
+    "text": "[![Logo](/cms-content/2025/06/indra-group-logo.svg)](/es)[![Logo](/cms-content/2025/06/indra-group-logo-dark.svg)](/es)\n\n# Notas de prensa\n\nAir Traffic\n\n  [![Indra lidera la transformación y automatización del tráfico aéreo europeo y de iTEC con más de 40 millones de euros en nuevos proyectos de innovación SESAR](/cms-content/2026/11/Foto-Indra-Remote-Tower-Budapest-1024x640.jpeg)](/es/noticias/indra-lidera-la-transformacion-y-automatizacion-del-trafico-aereo-europeo-y-de-itec-con-mas-de-40-millones-de-euros-en-nuevos-proyectos-de-innovacion-sesar)  \n\n03 . 11 . 2026\n\n### Indra lidera la transformación y automatización del tráfico aéreo europeo y de iTEC con más de 40 millones de euros en nuevos proyectos de innovación SESAR\n\n[Ver noticia](/es/noticias/indra-lidera-la-transformacion-y-automatizacion-del-trafico-aereo-europeo-y-de-itec-con-mas-de-40-millones-de-euros-en-nuevos-proyectos-de-innovacion-sesar)\n\nAcción social\n\n  [![Indra Group y Fundación Universia celebran diez ediciones impulsando la investigación universitaria para crear tecnologías más accesibles](/cms-content/2026/11/Tecnologias-Accesibles-premiados-1024x768.jpeg)](/es/noticias/indra-group-y-fundacion-universia-celebran-diez-ediciones-impulsando-la-investigacion-universitaria-para-crear-tecnologias-mas-accesibles)  \n\n03 . 11 . 2026\n\n### Indra Group y Fundación Universia celebran diez ediciones impulsando la investigación universitaria para crear tecnologías más accesibles\n\n[Ver noticia](/es/noticias/indra-group-y-fundacion-universia-celebran-diez-ediciones-impulsando-la-investigacion-universitaria-para-crear-tecnologias-mas-accesibles)\n\nIndra Group\n\n  [![Telefónica y Minsait desarrollarán las comunicaciones seguras para el euro digital del Banco Central Europeo](/cms-content/2026/10/GettyImages-1205501345_Baja-1024x683.jpeg)](/es/noticias/telefonica-y-minsait-desarrollaran-las-comunicaciones-seguras-para-el-euro-digital-del-banco-central-europeo)  \n\n30 . 10 . 2026\n\n### Telefónica y Minsait desarrollarán las comunicaciones seguras para el euro digital del Banco Central Europeo\n\n[Ver noticia](/es/noticias/telefonica-y-minsait-desarrollaran-las-comunicaciones-seguras-para-el-euro-digital-del-banco-central-europeo)\n\nDefence\n\n  [![Indra presenta en Euronaval su nuevo radar Prisma-S digital de barrido electrónico para buques militares y sus avances en vigilancia submarina](/cms-content/2026/10/Submarino-1024x689.jpeg)](/es/noticias/indra-presenta-en-euronaval-su-nuevo-radar-prisma-s-digital-de-barrido-electronico-para-buques-militares-y-sus-avances-en-vigilancia-submarina)  \n\n30 . 10 . 2026\n\n### Indra presenta en Euronaval su nuevo radar Prisma-S digital de barrido electrónico para buques militares y sus avances en vigilancia submarina\n\n[Ver noticia](/es/noticias/indra-presenta-en-euronaval-su-nuevo-radar-prisma-s-digital-de-barrido-electronico-para-buques-militares-y-sus-avances-en-vigilancia-submarina)\n\nIndra Group\n\n  [![Indra Group acelera la contratación en el tercer trimestre, y registra de nuevo crecimientos de doble dígito en ingresos y EBIT](/cms-content/2026/10/Sede-de-Indra-Group.jpg)](/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit)  \n\n29 . 10 . 2026\n\n### Indra Group acelera la contratación en el tercer trimestre, y registra de nuevo crecimientos de doble dígito en ingresos y EBIT\n\n[Ver noticia](/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit)\n\nIndra Group\n\n  [![Indra Group desarrollará las nuevas estaciones remotas de Galileo](/cms-content/2026/10/Foto-Ennio-Guarino-ESA-y-Fernando-Garcia-director-de-Indra-Espacio-1024x682.jpg)](/es/noticias/indra-group-desarrollara-las-nuevas-estaciones-remotas-de-galileo)  \n\n28 . 10 . 2026\n\n### Indra Group desarrollará las nuevas estaciones remotas de Galileo\n\n[Ver noticia](/es/noticias/indra-group-desarrollara-las-nuevas-estaciones-remotas-de-galileo)\n\nDefence\n\n  [![Indra presenta en As Pontes su tercera fábrica en el corredor norte de la defensa, con capacidad para producir 80 vehículos militares al año](/cms-content/2026/10/Indra-As-Pontes-autoridades-2-1024x701.jpg)](/es/noticias/indra-presenta-en-as-pontes-su-tercera-fabrica-en-el-corredor-norte-de-la-defensa-con-capacidad-para-producir-80-vehiculos-militares-al-ano)  \n\n28 . 10 . 2026\n\n### Indra presenta en As Pontes su tercera fábrica en el corredor norte de la defensa, con capacidad para producir 80 vehículos militares al año\n\n[Ver noticia](/es/noticias/indra-presenta-en-as-pontes-su-tercera-fabrica-en-el-corredor-norte-de-la-defensa-con-capacidad-para-producir-80-vehiculos-militares-al-ano)\n\nDefence\n\n  [![Indra Group y el Principado de Asturias sellan un acuerdo que facilitará la instalación de una nueva fábrica vinculada a la industria de defensa en Langreo](/cms-content/2026/10/Acuerdo-Principado-Indra-Group--1024x768.jpg)](/es/noticias/indra-group-y-el-principado-de-asturias-sellan-un-acuerdo-que-facilitara-la-instalacion-de-una-nueva-fabrica-vinculada-a-la-industria-de-defensa-en-langreo)  \n\n27 . 10 . 2026\n\n### Indra Group y el Principado de Asturias sellan un acuerdo que facilitará la instalación de una nueva fábrica vinculada a la industria de defensa en Langreo\n\n[Ver noticia](/es/noticias/indra-group-y-el-principado-de-asturias-sellan-un-acuerdo-que-facilitara-la-instalacion-de-una-nueva-fabrica-vinculada-a-la-industria-de-defensa-en-langreo)\n\nDefence\n\n  [![El sistema ARACNE de Indra y EM&E se integra en la defensa aérea española durante ATLAS 26 para contrarrestar ataques de saturación con drones](/cms-content/2026/10/Indra-Aracne-1024x571.jpeg)](/es/noticias/el-sistema-aracne-de-indra-y-eme-se-integra-en-la-defensa-aerea-espanola-durante-atlas-26-para-contrarrestar-ataques-de-saturacion-con-drones)  \n\n23 . 10 . 2026\n\n### El sistema ARACNE de Indra y EM&E se integra en la defensa aérea española durante ATLAS 26 para contrarrestar ataques de saturación con drones\n\n[Ver noticia](/es/noticias/el-sistema-aracne-de-indra-y-eme-se-integra-en-la-defensa-aerea-espanola-durante-atlas-26-para-contrarrestar-ataques-de-saturacion-con-drones)\n\nSala de prensa\n\n### Conoce todas las novedades que nos conectan con el mundo\n\n* [Ver actualidad](/es/sala-de-prensa)"
+   }
+  },
+  "9c8cb1689794d545b41f6414": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas expansión internacional acuerdo nuevo mercado 2026",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR [...] ## Financials\n- Stock: IDR.MC · IPO 2001-01-19\n- Stock: BME Spanish Exchanges:IDR · IPO 2001-01-19\n- Annual revenue: 5.46B EUR\n- Quarterly revenue: 1.16B EUR\n- Market cap: 2.90B EUR as of 2024-10-29\n- Q1, 2026: revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n- FY, 2025: revenue 5.46B gross profit 4.20B EBITDA 633.04M EBIT 514.46M net income 438.98M EUR\n- Q3, 2025: revenue 1.16B gross profit 459.90M EBITDA 166.00M EBIT 134.88M net income 77.22M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://www.democrata.es/democrata-pro/observatorio-de-geopolitica-industria-europea/indra-y-sus-socios-lanzan-2030-para-desarrollar-garnet-el-nuevo-motor-de-microlanzadores-europeos",
+      "title": "Indra y sus socios lanzan 2030+ para desarrollar Garnet, el nuevo motor de microlanzadores europeos",
+      "snippet": "Indra y tres socios europeos lanzan la alianza 2030+ para desarrollar el motor autófago Garnet y competir en el mercado global de microlanzadores.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.expansion.com/empresas/industria/2026/06/29/6a4162b2468aeb424f8b4582.html",
+      "title": "Indra y Santa Bárbara: una alianza con 14.000 millones en el horizonte",
+      "snippet": "El acercamiento entre ambas empresas se enmarca en los cambios en Indra, que presentará su nuevo plan estratégico después del verano, pero que ya deja",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.expansion.com/empresas/2026/06/09/6a270834e5fdeae80b8b4585.html",
+      "title": "GMV e Indra captan contratos para comunicaciones militares",
+      "snippet": "El Ministerio de Defensa ha adjudicado a Indra y a GMV los dos lotes de un acuerdo marco para el despliegue y operación de sistemas de comunicación y",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.defensa.com/fidae-2026/america-latina-mercado-estrategico-para-edge-entrevistamos-miles",
+      "title": "América Latina, un mercado estratégico para EDGE. Entrevistamos a Miles Chambers, SVP de Desarrollo de Negocio Internacional de EDGE",
+      "snippet": "América Latina es un mercado estratégico para las soluciones de defensa y seguridad de la emiratí EDGE , de ello hablamos en entrevistas con Miles Chambers.",
+      "published_date": "Fri, 10 Apr 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elconciso.es/empresas/escribano-empresa-conjunta-edge-emiratos-tecnologia-defensa_0_2006007842.html",
+      "title": "Escribano creará una empresa conjunta con EDGE en Emiratos para la producción de tecnología de defensa avanzada",
+      "snippet": "Escribano Mechanical & Engineering Group (EM&E) da un paso más en su internacionalización y creará una empresa conjunta (joint venture) con el grupo emiratí",
+      "published_date": "Wed, 11 Mar 2026 01:00:00 GMT"
+     }
+    ]
+   }
+  },
+  "9fdc2f5d36b25da1126ff6bc": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.defensa.com/espana/defensa-vuelve-adjudica-indra-escribano-nuevo-contrato-sistemas",
+    "query": "importe, objeto del contrato antidrones, fecha de adjudicación, Indra y Escribano"
+   },
+   "response": {
+    "url": "https://www.defensa.com/espana/defensa-vuelve-adjudica-indra-escribano-nuevo-contrato-sistemas",
+    "text": "La adjudicacin, adelantada por El Economista, no detalla pblicamente por ahora el importe, el nmero de sistemas ni el calendario de entregas. Tampoco permite confirmar si el contrato corresponde a una nueva fase de Aracne o a una ampliacin de capacidades ya contratadas. Esos datos debern precisarse cuando el Ministerio de Defensa o las empresas publiquen ms informacin.\n\nEl nuevo encargo no debe confundirse con el contrato adjudicado en diciembre de 2024 a la unin temporal de empresas formada por Indra y Escribano, con TRC como socio. Aquel acuerdo, valorado en 36,5 millones de euros, contemplaba el suministro de 14 sistemas antidrones para las Fuerzas Armadas.\n\n## Una arquitectura para detectar y neutralizar drones\n\n|  |\n\n|  | [...] ## Cooperacin industrial tras la fusin fallida\n\nEl nuevo contrato devuelve a primer plano la colaboracin entre Indra y Escribano en un momento en que su proyecto de fusin no ha salido adelante. La adjudicacin demuestra que ambas compaas siguen participando conjuntamente en programas concretos, en particular en un mbito que ha ganado importancia para las Fuerzas Armadas y para otros usuarios gubernamentales.\n\nEl sistema se enmarca, adems, en una evolucin tecnolgica que avanza ms all de la deteccin convencional. Indra ha presentado recientemente DRIZZLE, una familia de interceptores autnomos diseada para neutralizar drones y complementar las defensas contra ataques masivos. (Jos M Navarro Garca) [...] |  |\n\n|  |\n\n##### Desea recibir notificaciones de www.defensa.com?\n\n Suscrbase\n\ninicio\n\n\")\n\nAlguno de los sistemas que forman Aracne (Indra)\n\nAADE DEFENSA.COM EN GOOGLE\n\nEl Ministerio de Defensa ha adjudicado un nuevo contrato de sistemas antidrones a Indra y Escribano, en una decisin que vuelve a unir a ambas compaas en torno al programa Aracne. El acuerdo se produce despus de que no prosperara su fusin y confirma que las empresas mantienen su cooperacin en proyectos de defensa, en este caso para reforzar la proteccin frente a sistemas areos no tripulados. [...] De chiste. En el ultimo ejercicio o prueba antidron pudiero derribar un DJI, volando en estatico, a 50 metros. Cuando enviamos drones a una velocidad moderada no acerto ni un hardkill. Idem con los caones y sistemas de 35 mm. Al final los tumbaron saturando la frecuencia de 2.4GHz, es decir, no funciono nada. Pues toma subvencion encubierta. Lamentable, en el informe que tuvimos que \"hacer\" nos lo dieron ya escrito. Adivinen que coronel y general de brigada trabajara por 200k ao en una subcontrata de Indra\n5. Jos Francisco | 25/09/2026 19:43h. Avisar al moderador; \"Aviso al moderador\")\n\n   Buenos sistemas para derribar drones, tienen el mejor radar del mundo para detectar drones, tambin para APS.\n6. Trubia | 25/09/2026 13:05h. Avisar al moderador; \"Aviso al moderador\") [...] Sistema ARACNE (Hispamast)\n\n## Indra ya mostr Aracne a Zelenski\n\nEn noviembre de 2025, Indra present sus capacidades antidrones al presidente ucraniano Volodmir Zelenski durante su visita a Espaa. La compaa mostr radares, sistemas contra drones y estaciones de armas, entre otros equipos. La visita puso el foco en la relevancia de las defensas C-UAS en conflictos donde los drones se emplean para reconocimiento, vigilancia y ataque.\n\nLa compaa tambin llev Aracne a Eurosatory 2026, donde present el sistema como parte de su oferta para la digitalizacin del combate terrestre. Entre los equipos asociados a su arquitectura figuran el radar AESA NEMUS, sensores de radiofrecuencia, medios de interferencia, sistemas electropticos y estaciones de armas."
+   }
+  },
+  "ab73569c8bbed136ebb2e125": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas centros de trabajo España plantas Madrid Sevilla Cádiz Valencia Andalucía Galicia Cataluña empleados",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.economiadigital.es/sociedad/indra-ere-despedira-mas-200-trabajadores-ciudad-espana.html",
+      "title": "Indra se suma a los ERE: despedirá a más de 200 trabajadores en esta ciudad de España",
+      "snippet": "La multinacional española Indra Sistemas ha anunciado un despido colectivo en su centro de llamadas de Sevilla, que afectará directamente a 210 empleados. Este nuevo Expediente de Regulación de Empleo (ERE) se suma a la oleada de ajustes de plantilla que están acometiendo diversas empresas en España, en un contexto de reestructuraciones sectoriales y cambios en la externalización de servicios. [...] En el caso de Indra, este ERE impacta en uno de los centros que concentraba buena parte de su actividad de atención telefónica y soporte al cliente. Aunque la multinacional cuenta con otras divisiones centradas en tecnología, defensa y transporte, la actividad de ‘outsourcing’ de servicios ha ido perdiendo peso en los últimos años dentro de la estrategia global de la compañía.\n\n## Reclaman garantías de estabilidad y subrogación [...] Las protestas han contado con el respaldo mayoritario de la plantilla y se han desarrollado frente a las sedes de Indra y Caixabank en Sevilla. El objetivo de estas movilizaciones es presionar tanto a la empresa matriz como a los nuevos adjudicatarios y a la entidad financiera para que se paralice el ERE o se garantice la continuidad de los empleos mediante la subrogación.",
+      "published_date": null
+     },
+     {
+      "url": "https://indra.ofertas-trabajo.infojobs.net",
+      "title": "Trabajar en Indra Ofertas de empleo e informacin | InfoJobs - InfoJobs",
+      "snippet": "Men\n\nIngeniera y tecnologa\n\n \n + Madrid, Espaa\n  + 62.000 empleados\n\n 80%\n + 4,0\n  + 3.006 opiniones\n\n INFO\n OFERTAS\n OPINIONES\n\nDescripcin de la empresa\n\nEn Indra Group creemos que la tecnología tiene un propósito: ayudar a construir un futuro más seguro, más conectado y más sostenible.\n\nSomos miles de personas unidas por una misma misión. Personas que diseñan tecnologías que protegen, conectan, transforman y mejoran la vida de millones de personas en todo el mundo. [...] + Trabajo en Madrid\n  + Trabajo en Barcelona\n  + Trabajo en Valencia\n  + Trabajo en Vizcaya\n  + Trabajo en Baleares\n  + Trabajo en Sevilla\n  + Trabajo en Alicante\n  + Trabajo en Mlaga\n  + Trabajo en Guipzcoa\n  + Trabajo en Granada\n ### Top Bsquedas [...] + Trabajar en informtica y telecomunicaciones\n  + Trabajar en comercial y ventas\n  + Trabajar en ingenieros y tcnicos\n  + Trabajar en administracin de empresas\n  + Trabajar en primer empleo\n  + Trabajar en atencin al cliente\n  + Trabajar en sanidad y salud\n  + Trabajar en marketing y comunicacin\n  + Trabajar en recursos humanos\n  + Trabajar en farmacia\n ### Top Provincias",
+      "published_date": null
+     },
+     {
+      "url": "https://es.linkedin.com/company/indragroupglobal",
+      "title": "Indra Group",
+      "snippet": "## Employees\n- Now: 39,788 [...] LinkedIn:  · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nType: Privately Held\nHeadquarters: Madrid, Madrid, Spain\nSocial Profiles:",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/oficinas-indra",
+      "title": "Oficinas Indra | Indra Group",
+      "snippet": "Carretera De Loeches, 9  \n 28850 Torrejón de Ardoz - Madrid   \n Tel.: (+34) 916 271 000,\n\nVer mapa\n\nCarretera De Loeches, 9  \n 28850 Torrejón de Ardoz - Madrid   \n Tel.: (+34) 91 627 10 00\n\nVer mapa\n\n#### Tres Cantos\n\nRonda De Poniente, 19  \n Tres Cantos  \n 28760 Tres Cantos - Madrid\n\nVer mapa\n\n#### Valencia\n\nAvenida Cardenal Benlloch, 67  \n 46021 Valencia   \n Tel.: (+34) 91 480 50 00\n\nVer mapa\n\nCalle Elías Tormo 39  \n 46035 Valencia\n\nVer mapa\n\n#### Valladolid [...] Arcadio Maria Larraona, 1 -2ª Planta  \n 31008 Pamplona/Iruña - Navarra\n\nVer mapa\n\n#### Pozuelo de Alarcón\n\nVía De Las Dos Castillas 33  \n 28224 Pozuelo de Alarcón - Madrid\n\nVer mapa\n\n#### Puertollano\n\nCalle Francia 9  \n Polígono Industrial La Nava Iii  \n 13500 Puertollano - Ciudad Real\n\nVer mapa\n\n#### San Fernando de Henares\n\nAvenida De Castilla, 2  \n Edificio Kenya  \n 28830 San Fernando de Henares - Madrid   \n Tel.: (+34) 91 627 37 00  \n Fax.: (+34) 91 627 37 23\n\nVer mapa [...] #### Sevilla\n\nAv. Innovacion S/N  \n 41020 Sevilla\n\nVer mapa\n\nAvenida Eduardo Dato 69 5ª Planta  \n Edificio Galia  \n 41005 Sevilla\n\nVer mapa\n\nC. Wilbur Y Orville Wright, 29  \n 41300 La Rinconada  \n 41300 Sevilla\n\nVer mapa\n\n#### Tarragona\n\nPort Tarraco, Moll De Llevant, Bloque 5, 2A.2B.  \n 43004 Tarragona\n\nVer mapa\n\n#### Toledo\n\nPlaza De Grecia, 1 Portal 1-2º  \n 45005 Toledo   \n Tel.: (+34) 92 533 31 58\n\nVer mapa\n\n#### Torrejón de Ardoz",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] Social profiles: www.facebook.com/indracompany, www.twitter.com/indracompany, www.twitter.com/indracompany?lang=es, www.crunchbase.com/organization/indra, www.instagram.com/indracompany, www.instagram.com/indragroupglobal, www.youtube.com/@theindracompany, www.youtube.com/user/theindracompany\nEmail: indra@indracompany.com\nPhone: 34-91-480-50-00, +34 914 80 50 00\nDescription: Indra Group is a company involved in defense, air traffic, space, and mobility. They are in partnership with ATESE. [...] ## Headcount\n- Now: 39,788 · +1,629 yearly (4.3%) · -969 quarterly · +139 monthly\n  - Southern Europe: 14,765\n  - Latin America: 7,042\n  - South Eastern Asia: 890\n  - Western Asia: 153\n  - Northern Europe: 139\n  - Southern Asia: 116\n  - Northern America: 104\n  - Western Europe: 90\n  - Sub Saharan Africa: 85\n  - Australia New Zealand: 61\n  - Eastern Europe: 50\n  - Northern Africa: 48\n  - Eastern Asia: 19\n  - Central Asia: 3\n  - Polynesia: 0",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "b18afc2454bfe126dfe65a1d": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indragroup.com/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit",
+    "query": "ingresos 9M26 ingresos netos; cartera de pedidos septiembre 2026; plantilla empleados número; deuda neta; resultado neto"
+   },
+   "response": {
+    "url": "https://www.indragroup.com/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit",
+    "text": "En cuanto a la Deuda Neta, el grupo ha terminado en septiembre de 2026 con una posición positiva de Caja Neta de 1.192 M€ (Deuda Neta de 431 M€ excluyendo los anticipos de los PEM y considerando un factoring equivalente a los periodos anteriores) frente a una Deuda Neta de 583 M€ en diciembre de 2025 y de 114 M€ en septiembre de 2025. La ratio de Deuda Neta/EBITDA LTM (excluyendo el impacto NIIF 16) se situó en -1,4x en septiembre de 2026 (0,5x excluyendo los anticipos de los PEM y considerando un factoring equivalente a los periodos anteriores) frente al 1,0x en diciembre de 2025 y el 0,2x en septiembre de 2025.\n\n|  | [...] Magnitudes más importantes de los resultados\n\nLa cartera desde enero hasta septiembre de 2026 alcanzó los 22.165 M€, aumentando un 133% en comparación con los mismos meses de 2025, e impulsada principalmente por Defensa (6.909 M€) y por Espacio (4.645 M€), gracias a la consolidación de Hispasat e Hisdesat de 2.722 M€ y a los contratos de 1.926 M€ por el programa IRIS²; así como por Movilidad y el contrato de Transport for London (605 M€). Tanto Tráfico Aéreo (AT) como Minsait también aportaron crecimiento en el período. La ratio de cartera sobre ventas de los últimos doce meses se situó en 3,42x versus 1,88x en el mismo periodo del año anterior. [...] En cuanto al margen Operativo, en los nueve meses de 2026 fue del 10,6% versus 10,2% mismo plazo de 2025, con un crecimiento en términos absolutos del 33%. Otros ingresos y gastos operativos (diferencia entre Margen Operativo y EBIT) ascendieron a -37 M€ versus -51 M€ el año pasado, con el siguiente desglose: costes de reestructuración de la plantilla de -22 M€ frente a -29 M€; impacto del PPA (Purchase Price Allocation) en la amortización de los intangibles de -13 M€ versus -12 M€, provisión por la compensación retributiva en acciones del incentivo de medio plazo de -9 M€, misma cifra que en el mismo periodo de nueve meses de 2025; y por último el efecto de la venta del negocio de BPO que generó un beneficio de 7 M€. [...] Con relación al Resultado Neto, en los primeros nueve meses de 2026 se situó en 355 M€ frente a los 291 M€ del mismo periodo en 2025, lo que supuso un crecimiento del 22%, como consecuencia principalmente de la mejora operativa. Excluyendo el impacto puntual derivado del aumento en la valoración de la participación en TESS registrado el año anterior, el resultado neto habría aumentado un 64%. [...] Los ingresos, hasta septiembre de 2026, aumentaron un 29% interanualmente, con todas las divisiones presentando crecimientos en el período acumulado: Espacio creció un 372%, Defensa un 100%, AT un 23%, Movilidad el 2% y Minsait un 1%. Por su parte, los ingresos en el tercer trimestre crecieron un 26%, destacando los aumentos del 329% en Espacio, del 95% en Defensa, el 39% en AT y 3% en Movilidad, mientras que Minsait registró una caída del 3%."
+   }
+  },
+  "b4d006d15808cfda0d10c4d3": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "nif": "A28599033",
+     "years": 3,
+     "max_results": 15
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "b5a102b79bfbae66b4d7ce25": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indragroup.com/en/fy-2025-results",
+    "query": "employees headcount number of employees; net debt position; revenue 2025 2024; EBITDA"
+   },
+   "response": {
+    "url": "https://www.indragroup.com/en/fy-2025-results",
+    "text": "The Net Debt stood at €583 M in December 2025, set against the positive Net Cash position totaling €86 M in December 2024. The Net Debt/LTM EBITDA ratio (excluding the IFRS 16 impact) stood at 1.0x (affected by the payment of Hispasat+Hisdesat, which did not contribute to the EBITDA) in December 2025, set against the figure of 0.2x recorded in December 2024. [...] The fourth-quarter orderintakein 2025 totaled €8.329 billion, raising the full-year backlog to €16.083 billion (122% more than in 2024). The Defence backlog stood at €11.336 billion, far exceeding the target of more than €10 billion set for 2026.\n   Revenues increased by 13% in 2025 with respect to 2024, with double-digit year-on-year rises in Defence, ATM and Mobility Revenues recorded a 28% year-on-year rise in the final quarter of the year.\n   EBITDA and EBIT recorded respective 17% and 18% year-on-year increases, while Indra Group’s profitability improved by half a percentage point, with the EBIT margin standing at 9.5% in 2025. The EBIT marginin the fourth quarter stood at 10.8%. [...] The EBITDA Margin in 2025 stood at 11.7% vs. 11.3% in 2024, with 17% EBITDA growth in absolute terms. This improvement in the margins can chiefly be put down to the higher revenue increases in all of the divisions, particularly Defence and ATM. If the impacts of TESS and the exceptional clean-up of an iNM project in Central Europe in ATM are excluded, the EBITDA margin in 2025 would have been 12.2%. In the fourth quarter of 2025, the EBITDA margin stood at 12.5% (14.3% excluding the two impacts) vs. 12.2% in the same period of the previous year. The EBITDA for the fourth quarter rose by 31% in absolute terms. [...] The net result totaled €436 M, a figure 57% higher than in 2024, while the cash generation(FCF) stood at €364 in 2025, set against €328 M in 2024.\n   R&D and innovation investmentreached €472 million in fiscal year 2025.\n   The company sets itself financial guidances for 2026that are at least 17% higher than those laid down in the 2024-2026 Strategic Plan: over €7 billion in revenues in local currency, an EBIT greater than €700 M and a free cash flow amounting to over €375 M.\n   Indra Group announces the payment of a €0.30 dividend per share (more than 20% above the dividend in 2024) charged tothe earnings posted in 2025, payable on July 9, 2026. [...] The Net Profit in 2025 stood at €436 M compared to €278 M in 2024, constituting 57% growth, mainly as a result of the operational improvement and the one-off impact on the financial results stemming from the increase in the valuation of the stake in TESS, among other factors.\n   The Free Cash Flow in 2025 stood at €364 M compared to €328 M in 2024. In the fourth quarter of the year, the cash generation stood at €307 M vs. €234 M in the same period of the previous year."
+   }
+  },
+  "b735cd2477f9d352c21dbc75": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indragroup.com/es/informacion-legal",
+    "query": "domicilio social, Quiénes somos, NIF, Registro Mercantil"
+   },
+   "response": {
+    "url": "https://www.indragroup.com/es/informacion-legal",
+    "text": "LogoLogo\n\n# Información legal\n\n### Aviso legal\n\nBienvenido a la página Web de Indra Sistemas S.A.  (Indra). Esta página Web tiene por objeto facilitar al público en general la información relativa a los productos y servicios de Indra.\n\nLas presentes disposiciones tienen por objeto regular el acceso y la navegación de esta página Web que Indra pone a disposición de los usuarios de Internet.\n\n### Quiénes somos\n\nIndra Sistemas S.A. con N.I.F. nº A-28599033, tiene su domicilio social en Madrid, Avenida de Bruselas nº 35, 28108, Alcobendas, y está inscrita en el Registro Mercantil de Madrid al Tomo 865, Hoja M-11339, Folio 28.\n\n### Condiciones generales [...] ### Condiciones generales\n\nLas presentes condiciones generales regulan el acceso y utilización de la página [ que Indra pone gratuitamente a disposición de los usuarios de Internet. El acceso a la misma implica su aceptación sin reservas. La utilización de determinados servicios ofrecidos en este sitio se regirá además por las condiciones particulares previstas en cada caso, las cuales se entenderán aceptadas por el mero uso de tales servicios.\n\nIndra se reserva la facultad de efectuar, en cualquier momento y sin necesidad de previo aviso, modificaciones y actualizaciones de la información contenida en su web, de la configuración y presentación de éste y de las condiciones de acceso. [...] ### Legislación y jurisdicción aplicable\n\nEl presente aviso legal así como el resto de los contenidos de la página web se rigen por las leyes españolas quedando Indra y el usuario sometidos para cualquier controversia a los Juzgados y Tribunales de la Villa de Madrid (España) con renuncia expresa a cualquier otro fuero. [...] separadamente del texto o resto de imágenes que lo acompañan. [...] En cualquier caso, Indra Sistemas S.A. trata los datos personales de conformidad con la normativa aplicable y de acuerdo con la finalidad indicada en la cláusula del formulario de recogida de datos. Asimismo, los datos se conservarán durante el tiempo necesario para cumplir con la finalidad para la que se recaban. De forma posterior, se conservarán bloqueados durante el tiempo necesario para la exigencia de posibles responsabilidades que se pudieran derivar de la finalidad, y una vez transcurrido ese plazo se procederá a su destrucción. El Usuario tiene derecho a retirar el consentimiento prestado y/o ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad de los datos, dirigiéndose a dpo@indra.es, indicando el derecho que desea"
+   }
+  },
+  "b9741af6aff71603723f22a9": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas revenue 2025 results backlog net profit",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/en/fy-2025-results",
+      "title": "FY 2025 Results | Indra Group",
+      "snippet": "The backlog in 2025 totaled €16.083 billion, of which €6.79 billion corresponded to the Special Modernization Programs (SMPs) in the Defence business and €1.429 billion to the consolidation of TESS Defence. If both impacts are excluded, the backlog would have increased by 9% with respect to 2024, driven by the double-digit growths recorded in Air Traffic Management (ATM) (up more than 23%), Minsait (up 9%), Mobility (up 6%), and Defence (up 5%). The ratio between the backlog and sales in the [...] The Net Profit in 2025 stood at €436 M compared to €278 M in 2024, constituting 57% growth, mainly as a result of the operational improvement and the one-off impact on the financial results stemming from the increase in the valuation of the stake in TESS, among other factors.\n   The Free Cash Flow in 2025 stood at €364 M compared to €328 M in 2024. In the fourth quarter of the year, the cash generation stood at €307 M vs. €234 M in the same period of the previous year. [...] The fourth-quarter orderintakein 2025 totaled €8.329 billion, raising the full-year backlog to €16.083 billion (122% more than in 2024). The Defence backlog stood at €11.336 billion, far exceeding the target of more than €10 billion set for 2026.\n   Revenues increased by 13% in 2025 with respect to 2024, with double-digit year-on-year rises in Defence, ATM and Mobility Revenues recorded a 28% year-on-year rise in the final quarter of the year.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/250723_pr_results_1h25_indra_group.pdf",
+      "title": "250723_pr_results_1h25_indra_group.pdf",
+      "snippet": "Press release \n\n> Communications and Media Relations\n\nResults first half year 2025 \n\n# INDRA GROUP ACCELERATES THE GROWTH OF ITS \n\n# REVENUES AND PROFITABILITY IN THE FIRST HALF OF THE \n\n# YEAR, SECURING A €215  MILLION PROFIT \n\nThe order backlog in the first six months of the year reaches €9.474 billion for the first time, \n\nconstituting a 33% year -on -year increase with respect to the same period in 2024. This figure \n\nincludes €1.449 billion stemming from the acquisition of TESS Def ence.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/rdos_1s25_eng.pdf",
+      "title": "Results for the first half 2025",
+      "snippet": "1 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Results for the first half 2025 INDRA GROUP ACCELERATES REVENUE GROWTH AND OPERATING PROFITABILITY IN THE SECOND QUARTER OF 2025 • Backlog reached €9,474m, including €1,449m from the acquisition of TESS, up 12% year-on-year (excluding TESS) in 1H25, while order intake increased by 18% in the same period. • Revenues up 6% in 1H25 compared to 1H24, with [...] +34.91.480.97.05 indraprensa@indracompany.com Main Figures Acquisitions accounted for €72m in 1H25 sales vs €9m in 1H24. In Minsait, the acquisitions of Totalnet and MQA contributed inorganically, in Defense GTA, Deimos and CLUE contributed and in ATM Micronav and Global ATS. Backlog reached 9,474m, of which €1,449m corresponds to the consolidation of TESS Defense. Excluding this impact, backlog would have increased by +12% vs 1H24, driven by the double-digit growth registered in all divisions. [...] 0.89 41.6 0.74 0.72 2.1 Backlog / Revs LTM 2.74 2.32 18.3 Mobility 6 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Minsait • Order intake in 1H25 grew +2%, mainly driven by +21% growth registered in PPAA & Healthcare, as well Energy & Industry (+12%). The order backlog-to-sales ratio LTM stood at 0.90x vs 0.83x in the same period of the previous year. • Revenues in 1H25 grew +2%, standing out the",
+      "published_date": null
+     },
+     {
+      "url": "https://www.edrmagazine.eu/wp-content/uploads/2025/11/Q3-25-Indra.pdf",
+      "title": "Results for the first nine months 2025",
+      "snippet": "1 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Results for the first nine months 2025 INDRA GROUP CONTINUES TO GROW IN REVENUE AND OPERATING PROFITABILITY AND COMPLETES THE FIRST PHASE OF ITS STRATEGIC PLAN “LEADING THE FUTURE - FOCUS” A YEAR AHEAD OF SCHEDULE. • Backlog reaches €9,512m, including €1,476m from the acquisition of TESS, up 14% year-on-year (excluding TESS) in 9M25, while order [...] 9.8% 0.4 pp 0 10.9% 11.3% (0.4) pp EBIT 319 291 9.6 0 109 111 (2.1) EBIT margin % 8.8% 8.5% 0.3 pp 0 9.4% 10.2% (0.8) pp Net Profit 291 184 57.9 0 77 70 9.3 Basic EPS (€) 1.66 1.05 57.6 0 N/A N/A N/A Free Cash Flow 57 94 (38.9) 0 (8) 25 N/A Net Debt Position 114 70 62.2 0 114 70 62.2 Main Figures 3 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com 9M25 Net profit of the group reached €291m vs €184m in [...] each day at the company.\" 2 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Main Figures Acquisitions accounted for €115m in 9M25 sales vs €17m in 9M24. In Minsait, the acquisitions of Totalnet and MQA contributed inorganically, in Defense GTA, Deimos, CLUE, TESS Defence and AERTEC contributed and in ATM Micronav and Global ATS. Backlog reached €9,512m, of which €1,476m corresponds to the",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/en/news/indra-group-accelerates-growth-revenues-profitability-first-half-year-securing-eu215-million",
+      "title": "Indra Group accelerates the growth of its revenues and profitability in the first half of the year, securing a €215 million profit | Actualidad | Indra Group",
+      "snippet": "The order backlog in the first half of 2025 exceeded €9 billion for the first time, standing at €9.474 billion, which constitutes a 33% rise with respect to the same period of 2024. €1.449 billion of this amount corresponds to the consolidation of TESS Defence. If we exclude this impact, the backlog would have increased by 12% compared to the figure recorded in the first half of 2024, driven by the double-digit growth recorded across all of the divisions.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "bd74b65e8750082c9149ca90": {
+   "op": "extract",
+   "request": {
+    "url": "https://diario.infoperiodistas.info/indra-group-acuerda-la-compra-de-una-participacion-en-trc",
+    "query": "porcentaje de participación en TRC, IndraMind, importe de la operación, fecha"
+   },
+   "response": {
+    "url": "https://diario.infoperiodistas.info/indra-group-acuerda-la-compra-de-una-participacion-en-trc",
+    "text": "###### Redacción\n\nIndra Group acuerda una participación en la empresa de seguridad informática TRC para impulsar la ciberseguridad estratégica nacional. La empresa cotizada española ha cerrado una alianza corporativa estratégica en el ámbito tecnológico. Por este motivo, la firma compradora reforzará sus servicios de protección de redes e infraestructuras digitales.\n\nLa operación se ha encauzado a través de la filial especializada IndraMind. A través de esta unidad, la compañía ha pactado la adquisición del 30% del capital social de la firma madrileña. TRC es una tecnológica especializada en soluciones de protección de sistemas para áreas de interés nacional. [...] Asimismo, esta alianza comercial busca consolidar la soberanía tecnológica en el mercado europeo. Por consiguiente, ambas corporaciones impulsarán nuevas vías de colaboración en proyectos de seguridad digital de vanguardia.\n\nIndra Group acuerda una participación en TRC\n\nEl acuerdo estratégico contempla una opción de compra para incrementar la presencia de forma paulatina. De este modo, la corporación podrá adquirir el 100% de la propiedad en un plazo de dos años.\n\nPor su parte, la transacción aportará un catálogo completo de identidad y prevención de riesgos informáticos. Sin embargo, el traspaso definitivo de las acciones requerirá de la validación regulatoria pertinente. [...] Además, las entidades deben esperar la aprobación final de la Comisión Nacional de los Mercados y la Competencia. Este visto bueno institucional permitirá formalizar el control sobre los activos de la firma de ciberseguridad.\n\nEn definitiva, la operación de Indra Group acuerda una participación en TRC para elevar la resiliencia del tejido industrial. Así, la iniciativa empresarial potenciará la competitividad de las instituciones estratégicas españolas.\n\nNoticias relacionadas:\n\n> Indra inauguró en centros de control aéreo de cuatro países\n\n### Suscríbete Gratis a\n\n### INFOPERIODISTAS NEWS\n\n¡Únete a la mayor Comunidad de la Comunicación!\n\nElige tu perfil y conecta con miles de profesionales\n\n¡No te quedes fuera!\n\nSOY PERIODISTA SOY COMUNICADOR\n\nComparte esta Noticia [...] SOY PERIODISTA SOY COMUNICADOR\n\nComparte esta Noticia \n\n Facebook\n X\n Telegram\n Linkedin\n Threads\n Whatsapp\n\n ciberseguridad\n CNMC\n Indra Group\n IndraMind\n Infoperiodistas\n seguridad nacional\n TRC\n\n### Buscar\n\n### Últimas noticias\n\nResintonías de los canales de TDT  \n\n### La TDT reorganiza sus frecuencias e incorpora nuevos canales en ultra alta definición\n\nnoviembre 5, 2026\n\nEl Presidente de la República Argentina, Javier Milei  \n\n### RSF denuncia la persecución de periodistas ante la Cumbre Iberoamericana\n\nnoviembre 5, 2026\n\nGippsland Offshore Wind Transmission Project.  \n\n### Acciona, adjudicataria preferente de un megaproyecto eólico-marino en Australia\n\nnoviembre 5, 2026\n\nAlgunos de los ganadores de los Innovation Days 2026. [...] ### La UNESCO denuncia el asesinato de 189 periodistas y el aumento de la impunidad\n\nnoviembre 3, 2026\n\nPremios Onda 2026  \n\n### Los Premios Ondas destacan a Carlos Alsina y a la Cadena SER\n\nnoviembre 3, 2026\n\nPresentación del Observatorio de la Salud Mental de Constantes y Vitales,.  \n\n### Nace el Observatorio de la Salud Mental\n\nnoviembre 3, 2026\n\nLos resultados del Panel de Audiencias 2026 indican una baja de consumos digitales.  \n\n### Las audiencias digitales en España retroceden un 17,8 %\n\nnoviembre 3, 2026\n\nLa edición anterior de la Reputation Conference de Corporate Excellence.  \n\n### Corporate Excellence organiza la XV Reputation Conference\n\nnoviembre 3, 2026\n\nEl XV Foro Iberoamericano se realizó en Ecuador."
+   }
+  },
+  "c4d1c5dc0e1b9f2e0a75ef13": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas consejero delegado nombramiento cambio dirección",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.expansion.com/empresas/industria/2026/05/20/6a0cca68468aeb75488b4577.html",
+      "title": "Simón prepara una sustitución exprés de De los Mozos en Indra",
+      "snippet": "El presidente de Indra, Ángel Simón, está impulsando el nombramiento de José María de Paz, socio de Pérez-Llorca, como nuevo secretario del consejo de administración de Indra, en sustitución de Ana María Sala, según varias fuentes del mercado consultadas por EXPANSIÓN. El nombramiento está previsto que se formalice en la próxima reunión del máximo órgano de Indra. De Paz es un directivo de confianza de Simón, pues fue el director jurídico de Agbar entre 2004 y 2013. De Paz está especializado en [...] Simón prevé sustituir cuánto antes como consejero delegado a José Vicente de los Mozos, cuyo mandato vencía el 30 de junio. Se esperaba renovar por otros tres años, pero Simón, un directivo con amplia experiencia y siempre un importante peso ejecutivo en las empresas en que ha trabajado, como Agbar o Criteria, no contará con De los Mozos en su proyecto de futuro para Indra. Su intención pasaría por disponer del poder ejecutivo en Indra y nombrar un CEO que lleve la gestión diaria de la [...] De hecho, el comité de dirección se reunió en la mañana de ayer con total normalidad, sin que De los Mozos comunicase su salida, pese a que pocas horas después se comunicó de forma oficial el proceso de búsqueda de un nuevo consejero delegado. El CEO canceló en el último momento un viaje de trabajo que tenía previsto realizar a EEUU y Canadá.",
+      "published_date": "Wed, 20 May 2026 00:43:34 GMT"
+     },
+     {
+      "url": "https://www.vozpopuli.com/economia/empresas/simon-acelera-cambios-en-la-cupula-de-indra-con-varios-directivos-en-el-foco.html",
+      "title": "Simón acelera cambios en la cúpula de Indra con varios directivos en el foco",
+      "snippet": "Ángel Simón acelera los cambios en la cúpula de Indra dentro de la reorganización que impulsa junto al consejero delegado, Josep Maria Recasens.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.articulo14.es/economia/simon-remodela-la-cupula-de-indra-con-el-asignatura-pendiente-del-talento-femenino-20260524.html",
+      "title": "Simón remodela la cúpula de Indra con la asignatura pendiente del talento femenino",
+      "snippet": "Primera decisión de calado en la nueva etapa de Ángel Simón al frente de Indra: el nombramiento de su mano derecha como consejero delegado de la compañía.",
+      "published_date": "Tue, 09 Jun 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.lavanguardia.com/economia/20260706/11585113/cambios-politicos-consejo-indra-debate-cambra-aumento-sillas-plata.html",
+      "title": "Cambios ‘políticos’ en el consejo de Indra // Debate en la Cambra por el aumento de las sillas de plata",
+      "snippet": "Los cambios en la cúpula de Indra a raíz del nombramiento de Ángel Simón como presidente no solo afectan al equipo ejecutivo, visibilizados con la",
+      "published_date": "Sat, 08 Aug 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://cincodias.elpais.com/companias/2026-06-30/indra-retrasa-la-presentacion-de-su-nuevo-plan-estrategico-a-final-de-ano.html",
+      "title": "Simón reorganiza la cúpula de Indra: fusiona comisiones y refuerza la posición del nuevo CEO",
+      "snippet": "Cambios en la estructura de Indra. La cotizada en el Ibex 35 ha informado en la tarde de este martes en un comunicado remitido a la Comisión Nacional del",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elconfidencial.com/empresas/2026-09-22/simon-convoca-plana-mayor-indra-aprobar-cambios-direccion_4428478",
+      "title": "Simón convoca a la plana mayor de Indra para aprobar los cambios en la dirección",
+      "snippet": "El presidente de Indra llevará hoy a la Comisión de Estrategia y a la de Nombramientos la revolución de una cúpula todavía trufada de personas nombradas por",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.eleconomista.es/industria/noticias/14017476/09/26/la-nueva-direccion-de-indra-cesa-a-los-responsables-de-estrategia-tecnologia-y-espacio.html",
+      "title": "La nueva cúpula de Indra cesa a cinco directivos y fusiona las áreas de Defensa y Espacio",
+      "snippet": "Ángel Simón y Josep Maria Recasens han ejecutado su primera gran reorganización interna en Indra a nivel ejecutivo.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD [...] Social profiles: www.facebook.com/indracompany, www.twitter.com/indracompany, www.twitter.com/indracompany?lang=es, www.crunchbase.com/organization/indra, www.instagram.com/indracompany, www.instagram.com/indragroupglobal, www.youtube.com/@theindracompany, www.youtube.com/user/theindracompany\nEmail: indra@indracompany.com\nPhone: 34-91-480-50-00, +34 914 80 50 00\nDescription: Indra Group is a company involved in defense, air traffic, space, and mobility. They are in partnership with ATESE.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "c6d104094b54690719049100": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "servicios de telecomunicaciones",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[{\"cpv\":\"64000000\",\"descripcion\":\"Servicios de correos y telecomunicaciones.\"},{\"cpv\":\"50300000\",\"descripcion\":\"Servicios de reparación, mantenimiento y servicios asociados relacionados con ordenadores personales, equipo de oficina, telecomunicaciones y equipo audiovisual.\"},{\"cpv\":\"64200000\",\"descripcion\":\"Servicios de telecomunicaciones.\"},{\"cpv\":\"64220000\",\"descripcion\":\"Servicios de telecomunicaciones, excepto servicios telefónicos y de transmisión de datos.\"},{\"cpv\":\"50332000\",\"descripcion\":\"Servicios de mantenimiento de infraestructura de telecomunicaciones.\"},{\"cpv\":\"64225000\",\"descripcion\":\"Servicios de telecomunicaciones aire-tierra.\"},{\"cpv\":\"64227000\",\"descripcion\":\"Servicios de telecomunicaciones integradas.\"},{\"cpv\":\"71316000\",\"descripcion\":\"Servicios de consultoría en telecomunicaciones.\"}],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "cd08406eece52c3244397232": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "ciberseguridad",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "d3eaf55ebfc6eb4504ff3d47": {
+   "op": "search",
+   "request": {
+    "query": "Indra Group financiación deuda neta 2025 TESS Aertec préstamo ampliación de capital",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/es/resultados-fy-2025",
+      "title": "Resultados FY 2025 | Indra Group",
+      "snippet": "El Resultado Neto en 2025 se situó en 436 M€ en contraste con los 278 M€ del 2024, lo que supuso un crecimiento del 57%, como consecuencia principalmente de la mejora operativa, y por el impacto puntual en los resultados financieros derivado del aumento en la valoración de la participación en TESS, entre otros aspectos. [...] La Deuda Neta se situó en 583 M€ en diciembre de 2025 contra una posición positiva de Caja Neta de 86 M€ en diciembre de 2024. La ratio de Deuda Neta/EBITDA LTM (excluyendo el impacto NIIF 16) se situó en 1,0x (impactado por el pago de Hispasat+Hisdesat, que no tuvo contribución al EBITDA) en diciembre de 2025 frente al -0,2x registrado en diciembre de 2024. [...] La contratación neta en 2025 aumentó un 139% (un 10% excluyendo los PEM y TESS), con un fuerte crecimiento en todos los negocios y destacando, entre ellos, Defensa, principalmente por los segmentos de Sistemas de Defensa Aérea y Espacial, Vehículos Terrestres, Sistemas Terrestres, el proyecto FCAS, Armamento y Munición y el proyecto Eurofighter. También en ATM se ha incrementado la contratación por la contribución del contrato de renovación de radios en Estados Unidos, los radares de",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit",
+      "title": "Indra Group acelera la contratación en el tercer trimestre, y registra de nuevo crecimientos de doble dígito en ingresos y EBIT | Actualidad | Indra Group",
+      "snippet": "En cuanto a la Deuda Neta, el grupo ha terminado en septiembre de 2026 con una posición positiva de Caja Neta de 1.192 M€ (Deuda Neta de 431 M€ excluyendo los anticipos de los PEM y considerando un factoring equivalente a los periodos anteriores) frente a una Deuda Neta de 583 M€ en diciembre de 2025 y de 114 M€ en septiembre de 2025. La ratio de Deuda Neta/EBITDA LTM (excluyendo el impacto NIIF 16) se situó en -1,4x en septiembre de 2026 (0,5x excluyendo los anticipos de los PEM y considerando [...] Con relación al Resultado Neto, en los primeros nueve meses de 2026 se situó en 355 M€ frente a los 291 M€ del mismo periodo en 2025, lo que supuso un crecimiento del 22%, como consecuencia principalmente de la mejora operativa. Excluyendo el impacto puntual derivado del aumento en la valoración de la participación en TESS registrado el año anterior, el resultado neto habría aumentado un 64%.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-group-acelera-crecimiento-ingresos-rentabilidad-semestre-logra-beneficio-215-millones",
+      "title": "Indra Group acelera su crecimiento de ingresos y rentabilidad en el primer semestre y logra un beneficio de 215 millones | Actualidad | Indra Group",
+      "snippet": "La Deuda Neta se situó en 4 M€ en junio de 2025 versus una posición positiva de Caja Neta de 86 M€ en diciembre de 2024 y una Deuda Neta de 93 M€ en junio de 2024.\n\n#### La plantilla crece en 3.542 personas",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/en/news/indra-group-exceeds-all-its-guidances-in-2025-and-sets-even-more-ambitious-guidances-for-2026-than-those-set-out-in-its-leading-the-future-strategic-plan",
+      "title": "Indra Group exceeds all its guidances in 2025 and sets even more ambitious guidances for 2026 than those set out in its ‘Leading the Future’ Strategic Plan | Actualidad | Indra Group",
+      "snippet": "The backlog in 2025 totaled €16.083 billion, of which €6.79 billion corresponded to the Special Modernization Programs (SMPs) in the Defence business and €1.429 billion to the consolidation of TESS Defence. If both impacts are excluded, the backlog would have increased by 9% with respect to 2024, driven by the double-digit growths recorded in Air Traffic Management (ATM) (up more than 23%), Minsait (up 9%), Mobility (up 6%), and Defence (up 5%). The ratio between the backlog and sales in the [...] The Net Profit in 2025 stood at €436 M compared to €278 M in 2024, constituting 57% growth, mainly as a result of the operational improvement and the one-off impact on the financial results stemming from the increase in the valuation of the stake in TESS, among other factors.\n\nThe Free Cash Flow in 2025 stood at €364 M compared to €328 M in 2024. In the fourth quarter of the year, the cash generation stood at €307 M vs. €234 M in the same period of the previous year. [...] The net order intake in 2025 increased by 139% (10% excluding the SMPs and TESS), with significant growth in all of the businesses, particularly Defence, mainly due to the Air and Space Defence Systems, Ground Vehicles, Ground Systems, FCAS project, Weapons and Ammunitions and Eurofighter project segments. The order intakes also increased in ATM, due to the contribution of the radio renewal contract in the United States, the air navigation radars in the United Kingdom, and the business in",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/sites/default/files/rdos_9m25_0.pdf",
+      "title": "Resultados de los primeros nueve meses de 2025",
+      "snippet": "con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com El Resultado Neto en el 9M25 se situó en 291 M€ vs 184 M€ en el 9M24, lo que supuso un crecimiento del +58%, como consecuencia de la mejora operativa, y por el impacto puntual en los resultados financieros derivado del aumento en la valoración de la participación en TESS. El Flujo de Caja Libre en el 9M25 se situó en 57 M€ vs 94 M€ en el 9M24. En el 3T25, la [...] 343,2 273,4 Deuda financiera bruta 717,4 529,5 187,9 Efectivo y equivalentes (553,5) (555,1) 1,6 Deuda neta antes del traspaso a mantenido para la venta 163,9 (25,6) 189,5 Traspaso efectivo a mantenido para la venta (50,3) (60,8) 10,5 Deuda neta Total grupo 113,6 (86,5) 43,6 16 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com Flujos de tesorería consolidado Cifras no auditadas 9M25 9M24 Variación [...] Existencias 120 66 54 Clientes (36) 4 (40) Acreedores (64) (64) 1 Total 21 6 15 18 Relaciones con Inversores +34.91.480.98.00 irindra@indra.es Comunicación y Relación con los Medios +34.91.480.97.05 indraprensa@indracompany.com • Variación de acciones propias supuso una salida de caja de 21 M€ en el 9M25, misma cifra que en el 9M24. • La Deuda Neta se situó en 114 M€ en septiembre de 2025 vs una posición positiva de Caja Neta de 86 M€ en diciembre de 2024. La ratio de Deuda Neta/EBITDA LTM",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "d44c6912650e82806b2680e0": {
+   "op": "search",
+   "request": {
+    "query": "Indra contrato ENAIRE Ministerio de Defensa Programas Especiales de Modernización Minsait administraciones públicas 2025",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.lavanguardia.com/dinero/20260430/11526339/indra-alcanza-20-000-millones-pedidos-contratos-defensa-gobierno.html",
+      "title": "Indra alcanza 20.000 millones en pedidos por los contratos de defensa del Gobierno",
+      "snippet": "de Modernización de sistema avanzado integrado de entrenamiento de vuelo como subcontratista de Airbus), los Programas Especiales de Modernización (PEM) del Ministerio de Defensa y el proyecto FCAS internacional; y Minsait (+9%) gracias a los crecimientos del 58% registrados por Administraciones Públicas y Sanidad, así como por Servicios Financieros (+5%)”. [...] El beneficio de Indra en el primer trimestre de este año creció un 28% respecto al mismo periodo del 2025, alcanzando los 76 millones de euros. Los ingresos, por su parte, mejoraron un 14%, hasta 1.334 millones. La contratación fue de 2.856 millones, pulverizando así los registros comparables del año anterior.\n\nLee también\n\n## Así cayó Escribano en Indra: guerra con dossiers y una cita final en Moncloa\n\nFernando H. Valls [...] En Espacio, por su parte, la contratación mejoró un 87% gracias a América, por el negocio de servicios en Perú de Hispasat y por Hisdesat. “En ATM (+47%) con América (contrato de radares de vigilancia con la FAA en Estados Unidos), AMEA (contrato de fabricación de radares para el aeropuerto de Emiratos Árabes Unidos) y España presentando crecimientos de doble dígito; en Defensa (+43%) principalmente por la fuerte contribución del negocio de Simulación (Programa Especial de Modernización de",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-group-movilizara-industria-generara-3000-empleos-directos-espana-prestamos-programas",
+      "title": "Indra Group movilizará a la industria y generará más de 3.000 empleos directos en toda España con los préstamos para los grandes Programas de Modernización de Defensa | Actualidad | Indra Group",
+      "snippet": "Los proyectos que liderará Indra Group, incluidos en el denominado Programa Especial de Modernización (PEM) del Ministerio de Defensa, generarán un estimado de 3.000 empleos directos de ingeniería y producción, tanto dentro de la compañía como en su cadena de valor, así como muchos más en el conjunto de la economía distribuidos por todo el territorio nacional. La cifra de directos se multiplica si se tiene en cuenta el empleo indirecto e inducido, de acuerdo a los multiplicadores de empleo para [...] Indra Group se distingue además por ser una empresa española, que mantiene sus centros de decisión en nuestro país, lo que asegura que todo el conocimiento y tecnologías resultantes de estos programas se mantendrá en España, contribuyendo, por extensión, a la de nuestros aliados europeos.\n\nProgramas Especiales de Modernización [...] Los proyectos que liderará Indra Group, incluidos en el denominado PEM del Ministerio de Defensa, estarán dedicados a todos los dominios, la Tierra, el Mar, el Espacio y el Ciberespacio en respuesta al Plan Industrial y Tecnológico para la Seguridad y Defensa que aprobó el Gobierno español como respuesta al contexto internacional, la aparición de amenazas híbridas y el replanteamiento de la Alianza Atlántica.\n\nProgramas cuya prefinanciación ha sido aprobada para Indra son:",
+      "published_date": null
+     },
+     {
+      "url": "https://elpais.com/economia/2025-11-10/el-gobierno-presta-14200-millones-a-la-industria-de-defensa-para-el-rearme-navantia-indra-y-airbus-presentes-en-el-98-de-los-fondos.html",
+      "title": "El Gobierno presta 14.200 millones a la industria de defensa para el rearme: Navantia, Indra y Airbus, presentes en el 98% de los fondos | Economía | EL PAÍS",
+      "snippet": "En esa partida se incluyen 31 Programas Especiales de Modernización (PEM) destinados a mejorar el equipamiento de los tres ejércitos que componen las Fuerzas Armadas, en ámbitos tan dispares como la ciberseguridad, sistemas de escucha, buques, blindados, vehículos de apoyo, adiestramiento, comunicaciones, software, artillería terrestre e incluso uno dedicado al FCAS, el futuro sistema aéreo de combate europeo que España lidera junto a Alemania y Francia. De momento, el Ejecutivo ha dado la [...] tecnologías de la información y de las telecomunicaciones”, según la referencia del Consejo de Ministros del 28 de octubre. Este contrato tendrá un valor de aproximadamente 785 millones, con una prefinanciación de casi la mitad del valor del contrato. [...] obsoletos. El contrato tiene un valor de 158,6 millones.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/smKxZdItWGgN",
+      "title": "ENAIRE",
+      "snippet": "# ENAIRE\nID: smKxZdItWGgN\nWebsite: www.enaire.es\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/enaire · 47,139 followers\nIndustry: Airlines and Aviation\nIndustry codes: SIC 45, 458, NAICS 48, 488\nCompany type: Public Company\nFounded: 1990\nSocial profiles: www.facebook.com/enaire.es, www.twitter.com/enaire, www.crunchbase.com/organization/enaire, www.instagram.com/enaire, www.youtube.com/enaire, www.youtube.com/watch?v=wbvojy-xs-k [...] Description: ENAIRE is the air navigation manager in Spain, controlling over 2 million square kilometers of air space.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/4IVCSndAt7f4",
+      "title": "Minsait",
+      "snippet": "# Minsait\nID: 4IVCSndAt7f4\nWebsite: www.minsait.com\nHeadquarters: Alcobendas, Madrid, Spain\nLinkedIn: www.linkedin.com/company/minsait · 791,787 followers\nIndustry: IT Services and IT Consulting\nIndustry codes: SIC 73, 737, NAICS 54, 541\nCompany type: Privately Held\nParent company: Indra Company (www.indracompany.com/)\nFounded: 2016 [...] Description: Minsait is a company that focuses on digital transformation with a focus on business and technology, and aims to tackle disruption. [...] Social profiles: www.facebook.com/people/minsait-by-indra/100025721886660, www.twitter.com/minsaitbyindra, www.twitter.com/minsaitbyindra?lang=es, www.crunchbase.com/organization/minsait, www.instagram.com/minsait, www.youtube.com/@minsaitcompany, www.youtube.com/watch?v=qz5ruhtibiu&t=1076s, www.youtube.com/watch?v=41pe7fzyviiu0026t=1460s, www.youtube.com/watch?v=ftgkpwxqdo4, www.youtube.com/watch?v=ntp6uvgz71cu0026t=187s, www.youtube.com/channel/ucdz8akghznoobvd2khfw4qw,",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "d45131fa17b20db2577efa7b": {
+   "op": "search",
+   "request": {
+    "query": "Indra adquisición alianza anuncio 2026",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.capitalmadrid.com/2026/7/3/72001/sanchez-fuerza-una-alianza-entre-indra-y-santa-barbara-para-limar-las-relaciones-con-eeuu.html",
+      "title": "Sánchez fuerza una alianza entre Indra y Santa Bárbara para ‘limar’ las relaciones con EEUU",
+      "snippet": "General Dynamics accederá a los contratos de los ATP (7.240 millones) a cambio de retirar sus demandas. Andrés Romero 3 julio 2026 / 05:00h.",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.expansion.com/empresas/industria/2026/06/29/6a4162b2468aeb424f8b4582.html",
+      "title": "Indra y Santa Bárbara: una alianza con 14.000 millones en el horizonte",
+      "snippet": "El acercamiento entre ambas empresas se enmarca en los cambios en Indra, que presentará su nuevo plan estratégico después del verano, pero que ya deja",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://portalerp.com/es/noticia/indra-group-acuerda-la-compra-del-30-de-la-firma-de-ciberseguridad-trc",
+      "title": "Indra Group acuerda la compra del 30% de la firma de ciberseguridad TRC",
+      "snippet": "La operación, que se canalizará a través de IndraMind, se enmarca en el impulso de España y la UE a la autonomía estratégica y la soberanía tecnológica.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://diario.infoperiodistas.info/indra-group-acuerda-la-compra-de-una-participacion-en-trc",
+      "title": "Indra Group acuerda la compra de una participación en TRC",
+      "snippet": "La multinacional tecnológica acuerda una participación en TRC para impulsar la ciberseguridad estratégica nacional.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://theobjective.com/economia/2026-07-09/eeuu-alianza-general-dynamics-indra-socialista",
+      "title": "EEUU veta una alianza de General Dynamics con Indra: «La controla el Gobierno»",
+      "snippet": "EEUU se opone a una alianza de Indra con General Dynamics porque estaría controlada por el Gobierno socialista de Pedro Sánchez.",
+      "published_date": "Sat, 08 Aug 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://cincodias.elpais.com/companias/2026-04-07/indra-estrena-la-era-simon-de-los-mozos-sin-purgas-a-la-vista-y-con-la-mira-en-mas-operaciones.html",
+      "title": "Indra estrena hoy la era Simón-De los Mozos sin purgas a la vista y en busca de compras",
+      "snippet": "La SEPI aceptó una presidencia no ejecutiva para salvar la votación en el consejo. La fusión con EM&E no está descartada.",
+      "published_date": "Sun, 10 May 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elliberal.cat/2026/08/21/a-indra-le-sienta-bien-la-presidencia-de-angel-simon",
+      "title": "A Indra le sienta bien la presidencia de Ángel Simón",
+      "snippet": "Aunque la salida de Escribano de la presidencia de Indra fue traumática , la compañia presidida ahora por Ángel Simón ha crecido en bolsa, ha rehecho las",
+      "published_date": "Mon, 07 Sep 2026 01:00:00 GMT"
+     }
+    ]
+   }
+  },
+  "d925529fa352e63163f98f38": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.indracompany.com/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit",
+    "query": "cartera de pedidos, contratación, ingresos y EBIT del tercer trimestre 2026; cifras principales"
+   },
+   "response": {
+    "url": "https://www.indracompany.com/es/noticias/indra-group-acelera-la-contratacion-en-el-tercer-trimestre-y-registra-de-nuevo-crecimientos-de-doble-digito-en-ingresos-y-ebit",
+    "text": "Magnitudes más importantes de los resultados\n\nLa cartera desde enero hasta septiembre de 2026 alcanzó los 22.165 M€, aumentando un 133% en comparación con los mismos meses de 2025, e impulsada principalmente por Defensa (6.909 M€) y por Espacio (4.645 M€), gracias a la consolidación de Hispasat e Hisdesat de 2.722 M€ y a los contratos de 1.926 M€ por el programa IRIS²; así como por Movilidad y el contrato de Transport for London (605 M€). Tanto Tráfico Aéreo (AT) como Minsait también aportaron crecimiento en el período. La ratio de cartera sobre ventas de los últimos doce meses se situó en 3,42x versus 1,88x en el mismo periodo del año anterior. [...] > La cartera alcanza los 22.165 M€ en los nueve primeros meses de 2026 frente a 9.512 M€ en el mismo periodo del año anterior, con todas las divisiones contribuyendo al crecimiento.\n>\n> La contratación continúa su senda de crecimiento interanual y se sitúa en 8.085 M€, acelerando su desempeño en el tercer trimestre del año (139%), principalmente impulsada por los contratos de IRIS² en Espacio.\n>\n> Los ingresos suben un 29% respecto a los nueve primeros meses de 2025, con incrementos interanuales en todas las divisiones, destacando Defensa (100%) y Tráfico Aéreo (Air Traffic-AT- 23%).\n> [...] Los ingresos, hasta septiembre de 2026, aumentaron un 29% interanualmente, con todas las divisiones presentando crecimientos en el período acumulado: Espacio creció un 372%, Defensa un 100%, AT un 23%, Movilidad el 2% y Minsait un 1%. Por su parte, los ingresos en el tercer trimestre crecieron un 26%, destacando los aumentos del 329% en Espacio, del 95% en Defensa, el 39% en AT y 3% en Movilidad, mientras que Minsait registró una caída del 3%. [...] La contratación neta en los primeros nueve meses de 2026 aumentó un 82%, con un fuerte crecimiento en todos los negocios, entre los que destaca Espacio, que creció más de un 3.191%, principalmente impulsado por el programa IRIS², cuya adjudicación a Hispasat como contratista principal del segmento terreno del programa y de la constelación Low LEO  generó una contratación de 1.926 M€ en el trimestre; así como Movilidad (más del 222%), sobre todo debido al contrato de Transport for London, el contrato de sistemas ferroviarios en Arabia Saudí y el contrato de Transport for Washington. Por su parte, la contratación en Defensa aumentó un 80%, impulsada por la fuerte contribución del proyecto Eurofighter (489 M€), los Programas Especiales de Modernización (206 M€), el negocio de Simulación (PEM [...] Por su parte la contratación en AT ascendió un 27% del que destaca el contrato de radares en la República Democrática del Congo y en Emiratos Árabes Unidos, y radios en Egipto, así como el contrato de radares de vigilancia con la FAA en Estados Unidos. Por último, la contratación en Minsait cayó un 1% principalmente condicionada por los descensos registrados en Telecom y Media y Energía e Industria.\n\nLa contratación neta en el periodo del tercer trimestre de 2026 creció un 139% impulsada por Espacio, gracias a los contratos ya mencionados bajo el marco del programa IRIS².\n\nCon todo ello, la ratio book-to-bill de contratación sobre ventas se situó en el 1,74x versus 1,23x en los nueve meses del ejercicio anterior."
+   }
+  },
+  "dc43d2f5abe18b2189d5999f": {
+   "op": "search",
+   "request": {
+    "query": "Indra Group acciones IDR cotización capitalización bursátil 2026",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Group",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Financials\n- Stock: IDR.MC · IPO 2001-01-19\n- Stock: BME Spanish Exchanges:IDR · IPO 2001-01-19\n- Annual revenue: 5.46B EUR\n- Quarterly revenue: 1.16B EUR\n- Market cap: 2.90B EUR as of 2024-10-29\n- Q1, 2026: revenue 1.33B gross profit 1.40B EBITDA 621.39M EBIT 546.19M net income 507.39M EUR\n- FY, 2025: revenue 5.46B gross profit 4.20B EBITDA 633.04M EBIT 514.46M net income 438.98M EUR\n- Q3, 2025: revenue 1.16B gross profit 459.90M EBITDA 166.00M EBIT 134.88M net income 77.22M EUR [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-sube-8-d%C3%ADas-recorrido-090000440.html",
+      "title": "Un acción que sube un 8% en tres días y con recorrido de doble dígito",
+      "snippet": "Por otro lado, desde Bestinver, las acciones de Indra son una compra con PO de 64,55 euros, más moderado que en el caso anterior, mientras que colocan el posible recorrido alcista de sus acciones en un 9%.\n\nAdemás, el mercado espera su nuevo plan estratégico que, tal y como ha anunciaba la empresa la pasada semana, se conocerá el próximo 25 de noviembre, día en el que celebrará su Capital Markets Day que ya se había retrasado en varias ocasiones tras el cambio de la cúpula de la compañía. [...] Un acción que sube un 8% en tres días y con recorrido de doble dígito\n\n \n\nMás allá de ello, sus dos últimas recomendaciones individuales colocan a Indra en una posición inmejorable. Por un lado, Bernstein que califica de sobreponderar sus acciones con precio objetivo de 68 euros y un potencial que roza el 15% para sus títulos. [...] ^IBEX\n\n  -0,79%\n\nLas amenazas globales de la IA que están azotando en este comienzo de semana bursátil a los valor tecnológicos, tienen en su contraparte a una Indra que en el Ibex 35 recupera posiciones y con fuerza por tercer día consecutivo.\n\nY lo hace tras entrar en estado de gracia tras unas caídas profundas que habían llevado al valor a cotizar un 9% por debajo de sus máximos.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/OVK6WWYcjH4r",
+      "title": "IDR",
+      "snippet": "# IDR, Inc.\nID: OVK6WWYcjH4r\nWebsite: www.idr-inc.com\nLegal name: Internal Data Resources, Inc.\nHeadquarters: Alpharetta, Georgia, United States\nLinkedIn: www.linkedin.com/company/idrinc · 668,386 followers\nIndustry: Staffing and Recruiting\nIndustry codes: SIC 73, 736, NAICS 56, 561\nCompany type: Privately Held\nFounded: 1998\nSocial profiles: www.facebook.com/idrinc, www.twitter.com/idr_inc, www.crunchbase.com/organization/idr-inc, www.instagram.com/idr_inc\nPhone: 770-671-0040, 214.302.5010 [...] ## Headcount\n- Now: 523 · -19 yearly (-3.5%) · +25 quarterly · +14 monthly\n  - Northern America: 204\n  - Latin America: 3\n  - South Eastern Asia: 2\n  - Southern Asia: 2\n  - Eastern Asia: 1\n  - Eastern Europe: 0\n  - Southern Europe: 0\n  - Sub Saharan Africa: 0\n  - Central Asia: 0\n  - Australia New Zealand: 0\n  - Northern Europe: 0\n  - Polynesia: 0\n  - Northern Africa: 0\n  - Melanesia: 0\n  - Western Europe: 0\n\n## Financials\n- Annual revenue: 300.00M USD [...] ## Web traffic\n- Monthly visits: 29,248 (-13.3% change)\n- Pages per visit: 2.47\n- Average visit duration: 71 seconds\n- Bounce rate: 50%\n- Global rank: 932,689\n- Country rank: 260,734\n- Category rank: 3,337\n\n## Reputation\n- Employee review score: 4.099999904632568 from 255 reviews\n- Open roles: 122\n\n## Similar companies\n- ish\n- dip\n- few & far\n- anywr",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/accionistas/cotizacion",
+      "title": "Cotización | Indra Group",
+      "snippet": "|  |  |  |\n --- \n|  | Tooltip Narrow |  |\n|  |  |  |\n|  | Tooltip Narrow |  |\n\ncerrar\n\ncerrar\n\ncerrar\n\ncerrar\n\ncerrar\n\ncerrar\n\nCargando...\n\nCargando... [...] LogoLogo\n\n# Cotización\n\n Gráfico de cotizaciones\n Gráfico de acciones\n Rentabilidad total\n Análisis interactivo\n\ncerrar\n\n|  |  |  |  |  |\n ---  --- \n| Indicadores | Medias móviles | Gráficos Inferiores | Tipo de diagrama | Otras opciones |\n\nReferentes\n\nÍndices\n\nMATERIAS PRIMAS\n\nCompare to Currency\n\nMás opciones)\n\nAcciones propias\n\nCifras clave y estimaciones\n\nSuministrado por © Euroland.com\n\nDatos con demora de más de 15 minutos\n\nTérminos de servicio | Política de cookies",
+      "published_date": null
+     },
+     {
+      "url": "https://global.morningstar.com/es/acciones/las-acciones-espaolas-ms-y-menos-rentables-del-trimestre",
+      "title": "Mejores y peores acciones españolas del mes",
+      "snippet": "Image 1: Morningstar\n\n Para adaptar sus experiencias a las clases de acciones más relevantes disponibles para usted, seleccione su tipo de inversor. \n\n Soy un Inversor Individual  Soy un Profesional Financiero \n\n AVISO \n\nImage 2: Morningstar\n\n   Mercados\n   Acciones\n   Fondos\n   ETFs\n   Bonos\n   Economía\n   Temas   \n   Herramientas   \n\nEspaña\n\n\n   Indra Sistemas SA SHS Class -A- IDR ()\n   Bankinter SA BKT ()\n   Técnicas Reunidas, S.A. TRE ()\n   Amadeus IT Group SA AMS ()\n\n •  • \n\nImage 9 [...] © Copyright 2026 Morningstar, Inc. Todos los derechos reservados.\n\n   Términos y Condiciones\n   Política de Privacidad\n   Configuración de cookies\n   Aviso Legal\n   Correcciones [...] •  • \n\nImage 9\n\n Más información sobre nuestros ratings \n\nMorningstar Medalist Rating and Morningstar Star Rating for Funds. Para más información sobre las metodologías de Morningstar, visite Cumplimiento y Divulgación.\n\n Más información \n\nImage 10: Morningstar\n\n[](\n\nSobre Nosotros\n\n   Nuestra Historia  \n   Sitio Corporativo  \n   Metodología  \n   Empleo  \n\nContacto\n\n   Contactos Globales  \n\nAyuda\n\n    Contacto de Soporte       \n   Actualizaciones sitio",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "e2dead9def6cce826a3840a3": {
+   "op": "search",
+   "request": {
+    "query": "Indra Sistemas contrato adjudicado Ministerio de Defensa",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.defensa.com/espana/defensa-vuelve-adjudica-indra-escribano-nuevo-contrato-sistemas",
+      "title": "Defensa vuelve a adjudicar a Indra y Escribano un nuevo contrato de sistemas antidrones",
+      "snippet": "El Ministerio de Defensa ha adjudicado un nuevo contrato de sistemas antidrones a Indra y Escribano, en una decisión que vuelve a unir a ambas compañías en",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elperiodico.com/es/economia/20260821/indra-adjudica-contrato-1-65-133540633",
+      "title": "Indra se adjudica un contrato de 1,65 millones para los vehículos acorazados del Ejército",
+      "snippet": "Defensa encarga a la compañía el mantenimiento de los sistemas electrónicos, ópticos y optrónicos de estos vehículos hasta finales de noviembre.",
+      "published_date": "Mon, 07 Sep 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.20minutos.es/lainformacion/empresas/indra-adjudica-contrato-mantenimiento-sistemas-electronicos-vehiculos-blindados-ejercito-tierra_7027988_0.html",
+      "title": "Indra se adjudica el contrato de mantenimiento de los sistemas electrónicos de los vehículos blindados del Ejército de Tierra",
+      "snippet": "El presupuesto es de 1,65 millones de euros y el plazo de ejecución o fecha estimada para el inicio y la finalización del mismo es el 30 de noviembre de",
+      "published_date": "Mon, 07 Sep 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elconfidencial.com/empresas/2026-08-21/indra-se-adjudica-un-contrato-vehiculos-ejercito-tierra_4409672",
+      "title": "Indra se adjudica un contrato para los vehículos acorazados del Ejército de Tierra por 1,65 M",
+      "snippet": "Indra se ha adjudicado un contrato para el mantenimiento de los sistemas electrónicos, ópticos y optrónicos de los vehículos acorazados del Ejército de",
+      "published_date": "Mon, 07 Sep 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.lavanguardia.com/dinero/20260226/11476014/indra-gana-primera-batalla-santa-barbara-defensa-rechaza-suspender-contratos-7-200-millones-adjudicados-gobierno.html",
+      "title": "Defensa rechaza suspender los 7.200 millones en contratos a Indra pero Santa Bárbara irá a la Audiencia Nacional",
+      "snippet": "El Ministerio de Defensa ha rechazado aplicar medidas cautelares contra los contratos adjudicados por el Gobierno a Indra y Escribano (EM&E), rechazando así",
+      "published_date": "Wed, 11 Mar 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.negocios.com/articulo/empresas/santa-barbara-recurre-defensa-contratos-artilleria-adjudicados-indra-em-7200-millones/20260213120628479534.html",
+      "title": "Santa Bárbara recurre ante Defensa los contratos de artillería adjudicados a Indra y EM&E por 7.200 millones",
+      "snippet": "Santa Bárbara presenta un recurso de alzada ante Defensa para frenar contratos de artillería por 7.200 millones adjudicados a Indra y EM&E, tras recurrir",
+      "published_date": "Wed, 11 Mar 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra Sistemas",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## M&A\n- Aertec Defense & Aerial Systems (2025-07-01)\n- Hispasat S.A. (2025-01-01): 755.10M USD\n- Elecnor Deimos (2024-08-01)\n- Park Air Systems Ltd. (2023-06-01)\n- Selex ES' Air Traffic Management (2022-11-01)\n- Paradigma Digital, SL (2018-01-01)\n- Tecnocom Telecomunicaciones Energia, S.A. (2017-04-01): 329.20M USD [...] Social profiles: www.facebook.com/indracompany, www.twitter.com/indracompany, www.twitter.com/indracompany?lang=es, www.crunchbase.com/organization/indra, www.instagram.com/indracompany, www.instagram.com/indragroupglobal, www.youtube.com/@theindracompany, www.youtube.com/user/theindracompany\nEmail: indra@indracompany.com\nPhone: 34-91-480-50-00, +34 914 80 50 00\nDescription: Indra Group is a company involved in defense, air traffic, space, and mobility. They are in partnership with ATESE.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/HNVR0VElKDLD",
+      "title": "Ministerio de Defensa",
+      "snippet": "# REBIFA Red de Bibliotecas de las Fuerzas Armadas República Argentina\nID: HNVR0VElKDLD\nWebsite: www.mindef.gov.ar\nHeadquarters: CABA, CABA, Argentina\nLinkedIn: www.linkedin.com/company/rebifa · 60 followers\nIndustry: Libraries\nIndustry codes: SIC 86, 866, NAICS 81, 813\nCompany type: Nonprofit\nFounded: 1993 [...] ## Products and services\nKeywords: law_and_government/government, bibliotecologìa, acceso abierto, redes especializadas, digitalización, gestión patrimonio documental\n\n## Headcount\n- Now: 3 · +2 yearly (200%) · +1 quarterly · 0 monthly\n\n## Web traffic\n- Monthly visits: 1,975 (40.6% change)\n- Pages per visit: 7.7\n- Average visit duration: 569 seconds\n- Bounce rate: 17%\n- Global rank: 4,681,454\n- Country rank: 50,668\n- Category rank: 1,220 [...] ## Reputation\n- Employee review score: 3.5999999046325684 from 85 reviews\n- Open roles: 0",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "e9ccf7f4b506f3d7818c29a0": {
+   "op": "search",
+   "request": {
+    "query": "Santa Bárbara General Dynamics retira recurso Indra acuerdo contratos artillería ATP",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.elperiodico.com/es/economia/20260716/santa-barbara-pide-suspender-tribunal-132507192",
+      "title": "Santa Bárbara pide suspender al Tribunal Supremo su recurso por los créditos de Defensa a Indra y Escribano (EM&E)",
+      "snippet": "La filial española de General Dynamics mantiene abierta la impugnación en la Audiencia Nacional, pero el gesto coincide con el avance de las conversaciones",
+      "published_date": "Sat, 08 Aug 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elcorreo.com/economia/vasca-sapa-gran-beneficiada-posible-acuerdo-indra-20260626010106-nt.html",
+      "title": "La vasca SAPA, la gran beneficiada de un posible acuerdo entre Indra y Santa Bárbara",
+      "snippet": "El sector de la defensa en España afronta unos días decisivos para la gestión del mayor encargo realizado por el Ministerio de Defensa.",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/q8TavWWmksUa",
+      "title": "Indra",
+      "snippet": "# Indra Group\nID: q8TavWWmksUa\nWebsite: www.indragroup.com\nLegal name: Indra Sistemas, SA\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/indragroupglobal · 1,298,319 followers\nIndustry: Defense and Space Manufacturing\nCompany type: Privately Held [...] ## Funding\n- Rounds: 13\n- Total raised: 738.85M USD\n- Total raised: 542.38M EUR\n- Total raised: 5.20M NOK\n- Investors: Third Point, JP Morgan Chase, European Investment Bank, Millennium Management, Sociedad Estatal de Participaciones Industriales, Escribano Mechanical & Engineering, EUSPA, Innovation Norway\n- Last round: Secondary Market 2026-05-01\n- Secondary Market 2026-05-01\n- Post-IPO Equity 2026-02-01\n- Post-IPO Debt 2025-08-15 446.90M USD\n- Post-IPO Debt 2025-06-01 385.00M EUR [...] - Post-IPO Equity 2024-12-01\n- Post-IPO Equity 2024-09-01 30.00M EUR\n- Post-IPO Equity 2023-11-30 291.95M USD\n- Post-IPO Equity 2023-05-01 65.00M EUR\n- 2022-09-01\n- Post-IPO Equity 2022-06-01 62.30M EUR\n- Grant 2019-03-01 5.20M NOK\n- Grant 2015-06-01 80.69K EUR\n- Post-IPO Equity 2000-01-01",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/FTXNHHTe8FWi",
+      "title": "General Dynamics",
+      "snippet": "# General Dynamics\nID: FTXNHHTe8FWi\nWebsite: www.gd.com\nLegal name: General Dynamics Corporation\nHeadquarters: Reston, Virginia, United States\nLinkedIn: www.linkedin.com/company/general-dynamics · 368,663 followers\nIndustry: Defense and Space Manufacturing\nIndustry codes: SIC 37, 371, NAICS 33, 336\nCompany type: Public Company\nFounded: 1952 [...] Description: General Dynamics is a global aerospace and defense company that offers a broad portfolio of products and services including business aviation, combat vehicles, weapons systems and munitions, C4ISR and IT solutions, and shipbuilding. [...] ## Funding\n- Rounds: 5\n- Total raised: 85.74M USD\n- Investors: US Army, United States Navy, Chase Investment Counsel\n- Last round: Post-IPO Equity 2024-11-01 844.00K USD\n- Post-IPO Equity 2024-11-01 844.00K USD\n- Grant 2010-09-10 30.00M USD\n- Grant 2009-12-30 33.60M USD\n- Grant 2009-08-05 21.30M USD\n- Post-IPO Equity 1978-01-01",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "eb5c5e8e0a8429d79696150a": {
+   "op": "search",
+   "request": {
+    "query": "Indra Group certificación ENS ISO 27001 ISO 9001 certificados",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.indragroup.com/es/impacto-sostenible/impacto-etico/seguridad-informacion",
+      "title": "Seguridad de la información | Indra Group",
+      "snippet": "La Seguridad de la Información es parte esencial de la estrategia de negocio de Indra Group debido al impacto que tiene en su actividad y en la de sus clientes. Por esa razón, Indra Group ha desarrollado unSistema de Gestión de Seguridad de la Información, certificado bajo la norma ISO 27001, que se encarga de definir, implantar y mejorar los controles y los procedimientos más eficaces que permitan minimizar y gestionar los riesgos en los procesos internos de la compañía; en la operación [...] Asimismo, Indra Group es sometido a diferentes auditorías externas de verificación, como pueden ser: auditorias de la norma ISO 27001 por parte de AENOR, certificadora avalada internacionalmente, auditorías financieras y SCIIF y auditorías TIC. [...] LogoLogo\n\n# Seguridad de la información\n\nConfidencialidad, integridad y disponibilidad aseguradas bajo la norma ISO 27001.\n\nDocumentación / Normativa de la compañía\n\n### Política de Seguridad de la Información\n\n Conocer Políticas\n Información para Proveedores\n\n## Seguridad de la información",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-renueva-certificacion-gestion-calidad-global-aenor-amplia-alcance-incorporando",
+      "title": "Indra renueva su certificación de gestión de la calidad global con Aenor y amplía su alcance incorporando nuevas filiales del grupo | Actualidad | Indra Group",
+      "snippet": "Indra, una de las principales compañías globales de tecnología y consultoría, ha renovado su certificación de Sistema de Gestión de la Calidad ISO 9001, uno de los reconocimientos de calidad más extendidos del mundo.\n\nNicolás Henríquez, director de Desarrollo de Negocio de AENOR, ha hecho entrega de este certificado a Mª Teresa Atienza, Responsable de Organización y Calidad Corporativa de Indra. [...] La evaluación realizada por AENOR certifica que Indra cumple con los requisitos que establece la norma ISO 9001 y reconoce su altísimo grado de implantación dentro de la organización, y alto grado de compromiso del personal en los equipos de las diferentes filiales incluidas en el alcance de la certificación. Además, las distintas iniciativas emprendidas durante el último año hacen que los procesos sean llevados a cabo con una mayor eficiencia y permiten seguir avanzando en la mejora continua. [...] Este año, Indra ha ampliado el alcance de la certificación global ISO 9001 con la incorporación de nuevas filiales internacionales a su Sistema de Gestión de la Calidad, como Nexus Payment Systems, SpA en Chile, Consultoría Organizacional S.A.S. en Colombia e Indra Sistemas, S.A. Arabia Saudí Branch. De este modo, actualmente esta certificación engloba un total de 49 empresas del grupo Indra, en 17 países, y más de 29.000 profesionales.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/impacto-sostenible/impacto-etico/certificaciones",
+      "title": "Certificaciones | Indra Group",
+      "snippet": "UNE-ISO/IEC 20000-1  \nExcelencia en la gestión de servicios en Tecnologías de la Información. Indra evidencia con el certificado internacional ISO 20000 otorgado por Aenor, que dispone de un sistema de gestión de servicio con el objetivo de ofrecer servicios TI con calidad. Ya que al estandarizar a través de los procesos la gestión de los mismos, posibilita su medición para identificar de forma objetiva posibles mejoras.\n\nCERT-ENS-26417Esquema Nacional de Seguridad. [...] Gestión de la continuidad del negocio. Indra Group evidencia con el certificado internacional ISO 22301 otorgado por Aenor, que dispone de un sistema de gestión de continuidad de negocio con estrategias, soluciones y planes de recuperación de los servicios de negocio frente a posibles catástrofes como puedan ser desastres naturales, conflictos bélicos, incendios, pandemias o ciberataques. Dicho sistema de gestión se basa en cuatro pilares fundamentales: la protección de las personas, los [...] UNE-EN ISO 56001:2024 Sistema de gestión de la innovación\n\nUNE-EN-ISO 9001  \nSistema de gestión de la calidad. Marco común de gestión de la calidad para la compañía\n\nUNE-EN ISO 56001:2024 Sistema de gestión de la innovación\n\nPecal 2210  \nRequisitos OTAN de aseguramiento de la calidad del software, suplementarios a la PECAL 2110\n\nUNE-EN 9100 (serie aeroespacial)  \nSistemas de gestión de la calidad. Marco común para actividades aeroespaciales",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/cms-content/importacion/221220_pr_indra_renews_its_iso_22301_iso_27001_and_iso_20000_certifications.pdf",
+      "title": "INDRA RENEWS ITS ISO 22301, ISO 27001 AND ISO ...",
+      "snippet": "physical security, etc.). Indra has also renewed its UNE-ISO/IEC 27001 (Information Security) and ISO/IEC 20000-1 (Service Management) certifications. The company considers Information Security an essential part of its business strategy, due to the impact it has on its activity and that of its customers. That’s why Indra developed an Information Security Management System, certified to the ISO 27001 standard since 2007. This system is responsible for defining, implementing and improving the [...] and that of its customers. Indra developed an Information Security Management System, certified to the ISO 27001 standard since 2007. Madrid, December 20, 2022 - Indra, a leading global technology and consulting company, has renewed its ISO 22301 certification, first obtained in 2021, which is considered an international reference standard in business continuity. Indra boasts a collection of best practices for business continuity accumulated over many years of experience in various industries, [...] the organization. Delivering cost-effective, quality IT services that meet the needs of the business is a priority for Indra's systems management, as is the continuous improvement of these services. The ISO 20000-1 certification processes facilitate a holistic service management that covers the complete cycle of a service from business demand to building, providing and supporting the service, as well as continuous improvement. The processes accredited by this certification help to align the",
+      "published_date": null
+     },
+     {
+      "url": "https://www.indragroup.com/es/noticias/indra-renueva-certificado-calidad-global-amplia-cobertura-50-empresas-16-paises",
+      "title": "Indra renueva su certificado de calidad global y amplía su cobertura a 50 empresas del grupo en 16 países | Actualidad | Indra Group",
+      "snippet": "Indra ha ampliado este año el alcance de la certificación global ISO 9001 con la incorporación de nuevas filiales a su Sistema de Gestión de la Calidad, como es el caso de sus sociedades en Estados Unidos y Reino Unido, además de algunas empresas en España. Actualmente esta certificación engloba un total de 50 empresas del grupo Indra en 16 países. [...] Entre los puntos fuertes de Indra reconocidos por parte de AENOR atendiendo a la norma ISO 9001, se encuentran “la metodología y el rigor aplicados en el diseño y desarrollo de los proyectos, la sistemática implantada para el seguimiento y medición de los proyectos, y la participación de los clientes y del equipo técnico en los procesos de diseño y desarrollo”. [...] >\n> La compañía ha ampliado el alcance de la certificación global ISO 9001 con la incorporación de nuevas filiales a su Sistema de Gestión de la Calidad, como Estados Unidos y Reino Unido, además de algunas empresas en España.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "ebb9d915215eecd84fafd0db": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "64200000",
+      "64227000"
+     ],
+     "max_results": 20
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "ebe610dd74ff3ee76328b600": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "software",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[{\"cpv\":\"30000000\",\"descripcion\":\"Máquinas, equipo y artículos de oficina y de informática, excepto mobiliario y paquetes de software.\"},{\"cpv\":\"48000000\",\"descripcion\":\"Paquetes de software y sistemas de información.\"},{\"cpv\":\"51000000\",\"descripcion\":\"Servicios de instalación (excepto software).\"},{\"cpv\":\"72000000\",\"descripcion\":\"Servicios TI: consultoría, desarrollo de software, Internet y apoyo.\"},{\"cpv\":\"48100000\",\"descripcion\":\"Paquetes de software específico de un sector económico.\"},{\"cpv\":\"48200000\",\"descripcion\":\"Paquetes de software de conexión en red, Internet e intranet.\"},{\"cpv\":\"48300000\",\"descripcion\":\"Paquetes de software de creación de documentos, dibujo, tratamiento de imágenes, planificación y productividad.\"},{\"cpv\":\"48400000\",\"descripcion\":\"Paquetes de software de transacciones comerciales y personales.\"},{\"cpv\":\"48500000\",\"descripcion\":\"Paquetes de software de comunicación y multimedia.\"},{\"cpv\":\"48600000\",\"descripcion\":\"Paquetes de software de bases de datos y de funcionamiento.\"}],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  }
+ }
+}

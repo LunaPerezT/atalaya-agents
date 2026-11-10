@@ -1,0 +1,7 @@
+# Copy to %USERPROFILE%\.atalaya\cloudrun-guest.yaml, outside the project, and fill it in with the
+# values of the Environment tab of atalaya-agent-guest in Render. It must never hold owner keys
+# (SEC-06), and its secret is not the owner's. Skip PORT, which Cloud Run reserves.
+ATALAYA_ENVIRONMENT: "production"
+ATALAYA_MAX_CONCURRENT_RUNS: "1"
+ATALAYA_INTERNAL_TOKEN_SECRET: ""
+ATALAYA_DATABASE_URL: ""

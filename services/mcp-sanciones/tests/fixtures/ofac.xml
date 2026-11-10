@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<!-- Fictional entries with the real OFAC SDN XML structure. -->
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+  <publshInformation><Publish_Date>10/28/2026</Publish_Date><Record_Count>3</Record_Count></publshInformation>
+  <sdnEntry>
+    <uid>900001</uid>
+    <lastName>ENCINA PETROLEUM HOLDINGS, LTD.</lastName>
+    <sdnType>Entity</sdnType>
+    <programList><program>IRAN</program><program>SDGT</program></programList>
+    <idList><id><uid>1</uid><idType>Registration Number</idType><idNumber>B99000044</idNumber><idCountry>Spain</idCountry></id></idList>
+    <akaList><aka><uid>2</uid><type>a.k.a.</type><category>strong</category><lastName>ENCINA OIL</lastName></aka></akaList>
+    <addressList><address><uid>3</uid><city>Ficticia</city><country>Spain</country></address></addressList>
+  </sdnEntry>
+  <sdnEntry><uid>900002</uid><lastName>FICTICIO</lastName><firstName>Persona</firstName><sdnType>Individual</sdnType><programList><program>CUBA</program></programList></sdnEntry>
+  <sdnEntry><uid>900003</uid><lastName>MV ROBLE</lastName><sdnType>Vessel</sdnType><programList><program>IRAN</program></programList></sdnEntry>
+</sdnList>

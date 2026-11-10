@@ -1,0 +1,14 @@
+# Overlay for real runs (development keys): mounts the file in ATALAYA_ENV_FILE, outside the
+# project folder, as a read-only secret. pydantic-settings reads it (BOM included).
+#
+#   docker compose -f docker-compose.dev.yml -f docker-compose.keys.yml up --build
+services:
+  agent:
+    environment:
+      ATALAYA_ENV_FILE: /run/secrets/agent_env
+    secrets:
+      - agent_env
+
+secrets:
+  agent_env:
+    file: ${ATALAYA_ENV_FILE:?define ATALAYA_ENV_FILE}

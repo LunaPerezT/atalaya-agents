@@ -1,0 +1,711 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "empresas-demo",
+  "example": "ed-06",
+  "skill": "radar-licitaciones",
+  "recorded_at": "2026-11-06T01:54:17.836232+00:00"
+ },
+ "entries": {
+  "0f11a6f510f0469a67315800": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "45000000"
+     ],
+     "max_results": 20
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "0f60ca2ac610c87f08fac5da": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Sacyr",
+     "years": 2,
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "1a5ebca5858e15808987ed1c": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr acción cotización capitalización bursátil 2025 cierre ejercicio",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "2a845d083e07f1d1f943c600": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "Sacyr",
+     "years": 3,
+     "max_results": 15
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "3468152ddd8908dfd817ff63": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "45000000"
+     ],
+     "max_results": 20,
+     "min_budget": 1000000
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "37a8ab0601aef7f1c70a860d": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.eleconomista.es/infraestructuras-servicios/noticias/13998964/07/26/sacyr-da-un-golpe-en-el-ave-portugues-y-se-impone-a-mota-engil-con-una-oferta-de-2038-millones.html",
+    "query": "oferta Sacyr alta velocidad Portugal tramo socios importe adjudicación"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "4b15d68e9ea19c030901722c": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr S.A. razón social sede Madrid grupo empresarial actividades",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://es.wikipedia.org/wiki/Sacyr",
+      "title": "Sacyr - Wikipedia, la enciclopedia libre",
+      "snippet": "Sacyr, S. A. es una empresa española que cotiza en el Ibex 35. Tiene su sede en Madrid, y está especializada en infraestructuras con presencia en los segmentos de construcción (Sacyr Ingeniería e Infraestructuras), concesiones de infraestructuras (Sacyr Concesiones) y prestación de servicios (Sacyr Servicios). Fundada en 1986 como Sociedad Anónima Caminos y Regadíos en 1991 cambió su denominación a Sacyr. En 2002, compró el 24.5 % de Vallehermoso?action=edit&redlink=1 \"Vallehermoso (empresa) [...] | Sacyr, S. A. |\n| Logotipo de la empresa |\n| Antiguas oficinas centrales de Sacyr |\n| Tipo | Sociedad Anónima |\n| Símbolo bursátil | BME: SCYR |\n| ISIN | ES0182870214 |\n| Industria | Infraestructuras y servicios |\n| Forma legal | sociedad anónima |\n| Fundación | 1986 |\n| Sede central | Bandera de España C/ Condesa de Venadito, 7. 28027. Madrid, España. |\n| Presidente | Manuel Manrique Cecilia\") |\n| Presidente | Bandera de España Manuel Manrique | [...] Categorías:\n\n Empresas multinacionales con sede en España\n Constructoras de España\n Empresas de infraestructuras de España\n Empresas de servicios sanitarios\n Empresas inmobiliarias de España\n Empresas con sede en Madrid\n Empresas fundadas en 2003\n España en 2003\n IBEX Medium Cap\n Concesionarias de autopistas\n\nCategorías ocultas:",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/sacyr-vallehermoso",
+      "title": "Sacyr SA: consulte telfono, CIF y direccin | eInforma",
+      "snippet": "| RANDSTAD ESPAÑA SL | CALLE VIA DE LOS POBLADOS, 9, 28033, Madrid, MADRID |\n| Gestión del BackOffice de las empresas del grupo. |\n| TRAVEARREYTU SL. | AVENIDA ALBERTO ALCOCER, 47, 28016, Madrid, MADRID |\n| Actividad principal 7010 de actividades de las sedes centrales Actividad secundaria 7020. Otras actividades de consultoría de gestión empresarial |\n| CADMOS ENERGIAS RENOVABLES SL (EXTINGUIDA) | CALLE COVARRUBIAS, 22, 28010, Madrid, MADRID | [...] | La prestación, mediante la correspondiente contraprestación, de servicios de dirección, administración, gestión y supervisión empresarial a favor de sociedades pertenecientes al mismo grupoo de terceros, comprendiendo la planificación estratégica y organizativa, la dirección y el control operativo, |\n| IBERHOLDING SOMOR SL. | CALLE PENSAMIENTO, 27, 28020, Madrid, MADRID |\n| Actividades de las sedes centrales |\n| CASA VITRIX SL. | CALLE SANCHO DAVILA, 25, 28028, Madrid, MADRID | [...] SACYR SA. tiene su sede y Domicilio social en la provincia de Madrid, en la localidad de MADRID.\n\n### ¿Cuál es el número de teléfono de SACYR SA.?\n\nEl teléfono de contacto de SACYR SA. es 915455...\n\n### ¿Cuántos empleados tiene SACYR SA.?\n\nEl número de empleados de SACYR SA. es de 425 (año 2025) (04/11/2026) y cuenta con 79 administradores.\n\n### ¿Cuál es la facturación de SACYR SA.?",
+      "published_date": null
+     },
+     {
+      "url": "https://www.globaldata.com/company-profile/sacyr-sa",
+      "title": "Sacyr SA Company Profile - Sacyr SA Overview - GlobalData",
+      "snippet": "| Key Parameters | Sacyr SA | Actividades de Construccion y Servicios SA | Acciona SA | Fomento de Construcciones y Contratas SA | Ferrovial SE |\n ---  ---  --- |\n| Headquarters | Spain | Spain | Spain | Spain | Netherlands |\n| City | Madrid | Madrid | Alcobendas | Barcelona | Amsterdam |\n| State/Province | Madrid | Madrid | Madrid | Barcelona \n| No. of Employees | 13,897 | 152,300 | 69,658 | 73,440 | 22,359 |\n| Entity Type | Public | Public | Public | Public | Public | [...] Gain a 360-degree view of Sacyr SA and make more informed decisions for your business\n\nGain a 360-degree view of Sacyr SA and make more informed decisions for your business\nLearn more\n\nHeadquarters\nSpain\n\nAddress\nCondesa De Venadito 7, Madrid, 28027\n\nWebsite\n\nsacyr.com\n\nTelephone\n34 915 455000\n\nNo of Employees\n13,897\n\nIndustry\nConstruction\n\nTicker Symbol & Exchange\nSCYR (MCE)\n\nRevenue (2024)\n$5.3B\n\n1.9%\n(2024 vs 2023)\n\nEPS\nXYZ\n\nNet Income (2024)\nXYZ\n\n-24.3%\n(2024 vs 2023)\n\nMarket Cap\\\n$3.6B [...] Paraguay. It also provides environmental services, water services, waste treatment, energy services, municipal services and other services including facility management, catering, and social health. The company has operations in Latin America, Africa, Europe, Asia and Oceania. Sacyr is headquartered in Madrid, Spain.",
+      "published_date": null
+     },
+     {
+      "url": "https://empresite.eleconomista.es/SACYR-VALLEHERMOSO.html",
+      "title": "Sacyr Sa. - Teléfono y dirección | Empresite",
+      "snippet": "Tienes a tu disposición los siguientes datos:   \n - Teléfono: 915455...; \"Ver teléfono\")  \n - Email: info@sacyr.com  \n - Página web: www.sacyr.com\n\n### ¿Dónde está el domicilio Social de Sacyr Sa.?\n\nSe encuentra en Calle Condesa de Venadito, 7, Madrid\n, 28027\n, Madrid.\n\n### ¿A qué sector pertenece Sacyr Sa.?\n\nPertenece al sector Servicios empresariales.\n\n### ¿Qué lugar ocupa Sacyr Sa. en el ranking de facturación nacional?\n\nDentro del ranking de facturación nacional ocupa el puesto 2.443. [...] ### ¿Es su empresa?\n\nSacyr Sa. cumple los requisitos previos para obtener el reconocido Certificado de Excelencia en Gestión Empresarial. Compruebe de forma online y gratuita la probabilidad de obtenerlo y si es de su interés.\n\n## Rankings\n\nSacyr Sa. ocupa la posición 2.443 en el Ranking de Empresas Nacional,\nla 968 en el ranking de empresas de MADRID,\ny el lugar 11 en el ranking de su sector CNAE\n\"Actividades de las sedes centrales\".\n\n### Ranking de empresas españolas [...] 535 empresas, cuyas ventas en 2025 han alcanzado los 7.480 millones de euros. Como información adicional de interés, la media de antigüedad desde la constitución es de 13 años. Los empleados de media son 9.<br/><br/>A modo de conclusión, la actividad de <b>Sacyr S.A</b> es constituye su objeto social: la adquisición y construcción de fincas urbanas para su explotación en forma de arriendo o para su enajenación. la rehabilitación de edificios pasra su uterior arrendamiento o enajenación. la",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr S.A.",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] ## Products and services\nKeywords: real-estate-construction, construction-design, construction-management, energy-services, infrastructure, waste-management [...] ## Financials\n- Stock: SCYR.MC\n- Stock: BME Spanish Exchanges:SCYR\n- Annual revenue: 4.66B EUR\n- Quarterly revenue: 1.17B EUR\n- Market cap: 2.47B EUR as of 2024-07-31\n- FY, 2025: revenue 4.66B gross profit 3.49B EBITDA 1.25B EBIT 1.12B net income 233.64M EUR\n- Q3, 2025: revenue 1.17B gross profit 2.03B EBITDA 466.49M EBIT 284.05M net income 66.14M EUR\n- Q2, 2025: revenue 1.18B gross profit 509.90M EBITDA 264.63M EBIT 225.08M net income 54.98M EUR",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "5786f09a60f1e3176db61d7b": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "45000000",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[{\"cpv\":\"45000000\",\"descripcion\":\"Trabajos de construcción.\"}],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "6586e91b8ad90d7c7afde217": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr Portugal alta velocidad Mota-Engil Sacyr concesión 2026",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7c83f97ed154dc8eb2f785fc": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr Agua Sacyr Concesiones Valoriza noticias resultados 2026",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "851de892e7621108af8169c0": {
+   "op": "extract",
+   "request": {
+    "url": "https://cincodias.elpais.com/companias/2026-09-05/sacyr-se-adjudica-una-concesion-de-110-kilometros-en-chile-con-800-millones-de-euros-de-inversion.html",
+    "query": "Ruta 57 concesión Sacyr inversión kilómetros adjudicación seleccionada"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "88b45e346a0dc8b3f499017d": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr annual results 2024 revenue net profit net debt backlog",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://sacyr.com/en/-/results-presentation-2024",
+      "title": "Results presentation 2024",
+      "snippet": "Sacyr met its goal of not exceeding the ratio of 1x recourse net debt by recourse EBITDA plus concessional distributions and kept it to 0.4. In 2024 recourse net debt dropped 46% to €146 million.\n\n### \n\n### Record in contract awards [...] Logo SACYR\n\n# Sacyr achieves €1,294 million in operating cash flow (+53%) and €113 million in net profit (+7.2%)\n\n27/02/2025\n\nSacyr obtained €1,294 million in operating cash flow of in 2024, 53% more than in 2023.\n\nCash flow is the indicator that best reflects growth and value creation in a company like Sacyr, in which more than 90% of EBITDA comes from P3 assets, mostly with no demand risk or with mitigation mechanisms related to demand risk. [...] Engineering and Infrastructure. - The strategy of this business activity focuses on risk control and reduction in projects for third parties. As a result of this strategy, the weight of the work backlog for Sacyr Concesiones now stands at 71%, in line with the 2024-2027 Strategic Plan.\n\nThe overall Engineering and Infrastructure backlog stood at a record €10.6 billion by 2024 year-end, with an annual growth of 41%.\n\nEBITDA stood at €422 million and revenues reached €2,741 million.",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/en/about-us/who-we-are",
+      "title": "Who We Are • About us • Sacyr",
+      "snippet": "| € million | 2025 | 2024 | Var |\n ---  --- |\n| Revenue | 4,660 | 4,571 | +2% |\n| EBITDA | 1,358 | 1,352 \n| Net income excluding divestments | 165 | 113 | +46% |\n| Operating cash flow | 1,359 | 1,294 | +5% |\n| Backlog (Engineering and Infrastructure) | 12,470 | 10,606 | +18% |\n| Backlog (Sacyr Water) | 6,979 | 4,826 | +45% |\n\nBalance of contribution to the Sustainable Development Goals\n\nEnvironmental impact assessment of\n\nSuppliers assessed\n\nAverage headcount\n\nEmployees\n\nBacklog\n\n€ Million [...] # Our key figures\n\nWe endeavor to expand all our areas and subsidiaries internationally. Our work translates into success, and our success transforms society.\n\nTURNOVER\n4,660\n\n€ million\n\nEBITDA\n1,358\n\n€ million​\n\nOPERATING CASH FLOW\n1,359\n\nmillion euros\n\nConcessional EBITDA\n93%\n\nNET PROFIT\n165\n\n€ million​\n\nAVERAGE HEADCOUNT\n14,841\n\n## Key figures for 2025",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/en/-/resultados-sacyr-2025/press",
+      "title": "Sacyr 2025 FY Results",
+      "snippet": "Revenue reached €2,971 million (+8%), and EBITDA increased by 31% to €552 million. These increases are mainly attributable to contributions from Italy, the UK, Colombia, and Spain.\n\nThe total backlog for Engineering & Infrastructure grew by 18% from year-end 2024, reaching €12,470 million.\n\nThe construction activity's EBITDA margin remained stable at 4.8%. [...] Revenue reached €4,660 million (+2%), while EBITDA stood at €1,358 million, comparable to 2024 (€1,352 million). Net profit, excluding divestments, surged by 46% to €165 million. Attributable net profit for the period was €86 million.\n\nSacyr successfully reduced its recourse net debt to a historic low of €59 million, down from €344 million in September 2025. [...] Sacyr has already invested or committed €905 million in equity for the 2024-2027 period, nearing its target of €1 billion for this timeframe.\n\nThe company retains significant growth capacity through 2033, expecting to have €2.14 billion in available net cash by that date. This figure is derived from subtracting committed equity (€1.6 billion) from expected distributions (€3.74 billion).\n\n## Successful Bidding Activity",
+      "published_date": null
+     },
+     {
+      "url": "https://quartr.com/companies/sacyr-s-a_15255",
+      "title": "Sacyr (SCYR) Investor Relations, Earnings Summary & Outlook",
+      "snippet": "SCYR\n\n  Q3 2024\n\n  Operating cash flow up 65% to €805M, with strong P3 wins and record shareholder payout.\n Logotype for Sacyr\n\n  SCYR\n\n  H1 2024\n\n  Operating cash flow up 59% and EBITDA up 4.5%, driven by strong concession performance.\n Logotype for Sacyr\n\n  SCYR\n\n  Q1 2025\n\n  Revenue and net profit rose, driven by concessions, new projects, and robust cash flow.\n Logotype for Sacyr\n\n  SCYR\n\n  Q4 2024\n\n  Operating cash flow up 53%, net profit up 7%, and five new concessions secured. [...] SCYR\n\n  Q4 2025\n\n  Operating cash flow up 5%, five new concessions, and record-low net recourse debt drive growth.\n Logotype for Sacyr\n\n  SCYR\n\n  Q3 2025\n\n  Revenue up 5%, net profit (ex-Colombia) up 81%, and four new concessions awarded.\n Logotype for Sacyr\n\n  SCYR\n\n  Q2 2025\n\n  Net profit excluding divestments rose 85% on 6% revenue growth and major asset sales.\n Logotype for Sacyr\n\n  SCYR\n\n  Q3 2024 [...] Net profit surged 157% year-over-year to €78 million in H1 2026, driven by the Colombia divestment and strong profitability across segments.\n Revenue rose 9% to €2,437 million, with EBITDA up 9% to €708 million and a margin of 29.1%.\n Cash dividend increased 122% to €0.10 per share, with total shareholder distributions up 21% year-over-year.\n Concession assets accounted for 91% of EBITDA, with valuation up 16% to €4.6 billion and a target of €5.1 billion by 2027.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] ## Financials\n- Stock: SCYR.MC\n- Stock: BME Spanish Exchanges:SCYR\n- Annual revenue: 4.66B EUR\n- Quarterly revenue: 1.17B EUR\n- Market cap: 2.47B EUR as of 2024-07-31\n- FY, 2025: revenue 4.66B gross profit 3.49B EBITDA 1.25B EBIT 1.12B net income 233.64M EUR\n- Q3, 2025: revenue 1.17B gross profit 2.03B EBITDA 466.49M EBIT 284.05M net income 66.14M EUR\n- Q2, 2025: revenue 1.18B gross profit 509.90M EBITDA 264.63M EBIT 225.08M net income 54.98M EUR [...] - Q1, 2025: revenue 1.06B gross profit 1.13B EBITDA 307.94M EBIT 249.64M net income 59.93M EUR\n- FY, 2024: revenue 4.57B gross profit 3.34B EBITDA 1.32B EBIT 1.23B net income 257.73M EUR\n- Q3, 2024: revenue 1.14B gross profit 1.85B EBITDA 269.15M EBIT 268.42M net income 40.69M EUR",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "88c51479ce32bb7f605d9b34": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr resultados 2024 cifra de negocios beneficio neto deuda neta",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://cincodias.elpais.com/companias/2026-02-26/sacyr-deja-su-deuda-en-minimos-historicos-mientras-eleva-el-flujo-de-caja-un-5.html",
+      "title": "Sacyr deja su deuda en mínimos históricos mientras eleva el flujo de caja un 5% | Empresas | Cinco Días",
+      "snippet": "La compañía que lidera Manuel Manrique ha mejorado su cifra de negocios un 2%, hasta los 4.660 millones, mientras que obtiene un resultado bruto de explotación que prácticamente calca el de 2024, con 1.358 millones y un margen del 29%. El resultado neto atribuible es un 24% menor que el del año anterior, bajando a 86 millones por el impacto contable de la desinversión en Colombia. El beneficio neto sin desinversiones llega a los 165 millones de euros, frente a los 113 millones de euros de 2024, [...] El importe de la deuda neta, dominada por la financiación de los proyectos concesionales, es de 6.359 millones, bajando desde los 6.900 millones de 2024 una vez desconsolidada la deuda de los activos colombianos.\n\n## Aportación por negocios [...] Sacyr Agua, por su parte ha mejorado un 25% sus ingresos, hasta los 307 millones, y un 23% el ebitda que sube a 62 millones. El margen en esta área, con especialización en la desalación, crece al 21,7%, desde el 20,6% del ejercicio 2024. La cartera creció el 45% y se situó en 6.979 millones de euros, impulsada por la adjudicación de la planta de reúso de agua en Antofagasta y la desaladora de Coquimbo, ambas en Chile.\n\nMis comentariosNormas",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/-/presentacion-resultados-2024",
+      "title": "Presentacion Resultados 2024",
+      "snippet": "Sacyr cumplió con su objetivo de no superar una vez la ratio de deuda neta con recurso entre EBITDA con recurso más distribuciones concesionales, ya que se situó en 0,4. La deuda neta con recurso se redujo el 46% en el año, hasta situarse en 146 millones de euros.\n\n### Récord de adjudicaciones [...] Logo SACYR\n\n# Sacyr alcanza un flujo de caja operativo de 1.294 millones de euros (+53%) y un beneficio neto de 113 millones (+7,2%)\n\n27/02/2025\n\nSacyr obtuvo un flujo de caja operativo de 1.294 millones de euros en 2024, el 53% más que en 2023. [...] La cifra de negocios del ejercicio alcanzó los 4.571 millones de euros (-0,8%), el EBITDA se situó en 1.352 millones de euros (-10%) y el beneficio neto fue de 113 millones de euros (+7,2%), una vez eliminado en 2023 el efecto de las actividades de VSM y Facilities así como la desinversión de la N6 en Irlanda.",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] - Q1, 2025: revenue 1.06B gross profit 1.13B EBITDA 307.94M EBIT 249.64M net income 59.93M EUR\n- FY, 2024: revenue 4.57B gross profit 3.34B EBITDA 1.32B EBIT 1.23B net income 257.73M EUR\n- Q3, 2024: revenue 1.14B gross profit 1.85B EBITDA 269.15M EBIT 268.42M net income 40.69M EUR [...] ## Financials\n- Stock: SCYR.MC\n- Stock: BME Spanish Exchanges:SCYR\n- Annual revenue: 4.66B EUR\n- Quarterly revenue: 1.17B EUR\n- Market cap: 2.47B EUR as of 2024-07-31\n- FY, 2025: revenue 4.66B gross profit 3.49B EBITDA 1.25B EBIT 1.12B net income 233.64M EUR\n- Q3, 2025: revenue 1.17B gross profit 2.03B EBITDA 466.49M EBIT 284.05M net income 66.14M EUR\n- Q2, 2025: revenue 1.18B gross profit 509.90M EBITDA 264.63M EBIT 225.08M net income 54.98M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/-/resultados-1s-2024",
+      "title": "Resultados 1S 2024",
+      "snippet": "Jul 24, 2024 — La cifra de negocios se situó en 2.119 millones de euros. La deuda neta con recurso se situó en los 196 millones de euros al cierre del ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/-/sacyr-publica-resultados-primer-semestre-2026",
+      "title": "Sacyr publica resultados primer semestre 2026",
+      "snippet": "La cifra de negocios alcanzó los 2.437 millones de euros (+9%) y el EBITDA se situó en 708 millones de euros (+9%).\n\nEl 91% del EBITDA procede de activos concesionales, en su mayoría sin riesgo de demanda o con mecanismos de mitigación de ese riesgo.\n\n### Crecimiento del valor de los activos [...] Sacyr ha sido seleccionada como una de las constructoras del programa Hospital 2.0 Alliance (H2A) de Inglaterra, dentro del que desarrollará el nuevo Hospital Frimley Park.\n\nAgua.- Esta línea de actividad creció con fuerza y alcanzó una cifra de negocios de 185 millones de euros (+33%) y un EBITDA de 35 millones de euros (+8%). El beneficio neto de la división se incrementó un 45% hasta los 10,6 millones de euros. [...] El pago en metálico crece el 122% respecto a 2025, en línea con el cumplimiento del Plan Estratégico, que preveía un desembolso de, al menos, 225 millones de euros en efectivo entre 2025 y 2027.\n\nSacyr cumplió en el primer semestre su objetivo de no superar una vez la ratio de deuda neta con recurso entre EBITDA con recurso más distribuciones concesionales de los últimos 12 meses. La deuda neta con recurso se situó en 264 millones de euros a cierre de junio, frente a los 289 millones de marzo.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "8a564cc838b7aad505e4d699": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr adjudicación contrato obra pública",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://valenciaplaza.com/valenciaplaza/empresas1/sacyr-y-la-valenciana-ocide-se-adjudican-la-conservacion-de-canal-de-isabel-ii",
+      "title": "Sacyr y la valenciana Ocide se adjudican la conservación de Canal de Isabel II",
+      "snippet": "VALÈNCIA. El Canal de Isabel II ha adjudicado al consorcio formado por Sacyr Agua (60%) y Ocide Construcción (40%) el contrato para realizar los servicios",
+      "published_date": "Thu, 09 Jul 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://cincodias.elpais.com/companias/2026-09-05/sacyr-se-adjudica-una-concesion-de-110-kilometros-en-chile-con-800-millones-de-euros-de-inversion.html",
+      "title": "Sacyr se adjudica una concesión de 110 kilómetros en Chile con 800 millones de euros de inversión",
+      "snippet": "Sacyr Concesiones, la filial de la constructora española, ha resultado seleccionada para la adjudicación de la Segunda Concesión Ruta 57 Santiago-Colina-Los",
+      "published_date": "Mon, 07 Sep 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.expansion.com/empresas/construccion-servicios/2026/08/10/6a78b89fe5fdeaf4208b4587.html",
+      "title": "Chile cancela dos concesiones a Azvi y pone en alerta a Sacyr y OHLA",
+      "snippet": "El principal y más reciente damnificado del giro en la política de inversión pública chilena ha sido el grupo Azvi. Hace una semana, el Ministerio de Obras Públicas envió una carta a los directivos de la empresa española en la que le comunicaban que suspendían la adjudicación provisional de los contratos del Corredor de Transporte Público Ruta 160 y del Corredor de Transporte Público Ruta 150 más la autopista Concepción-Talcahuano. [...] Cuando en el mes de julio estaba prevista la adjudicación definitiva, el Gobierno de Kast cambió por sorpresa de opinión y decretó la cancelación de los contratos alegando, según el Ministerio de Hacienda, falta de recursos presupuestarios. \"El país enfrenta actualmente una situación fiscal ajustada, tanto en el corto como en el mediano plazo. En este contexto, la continuidad de los proyectos, que implican compromisos fiscales por varios años (tanto por concepto de subsidios a la construcción [...] Solo dos días después de que Chile anunciase la suspensión de los contratos a Azvi, se trasladó a las autoridades locales que los proyectos se iban a ejecutar a través del sistema tradicional mediante presupuesto público, una opción inviable, al menos, durante la actual legislatura. \"De optar por un Contrato de Obra Pública, el retraso acumulado realista en la finalización y puesta en marcha de las obras es de cuatro años (finales de 2035) frente a finales de 2031 comprometido en la oferta de",
+      "published_date": "Sun, 09 Aug 2026 22:00:26 GMT"
+     },
+     {
+      "url": "https://murciaplaza.com/murciaplaza/cartagena/cuatro-gigantes-de-la-obra-publica-se-disputan-los-334-millones-para-transformar-el-frente-19-de-escombreras",
+      "title": "Cuatro gigantes de la obra pública se disputan los 33,4 millones para transformar el Frente 19 de Escombreras",
+      "snippet": "Dragados-Tecopsa, FCC Construcción-CHM, Sacyr y la UTE formada por SATO y González Soto han sido admitidas en la licitación de una actuación que permitirá",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.elespanol.com/valencia/economia/20261020/acciona-torrescamara-sacyr-dragrados-firmas-pugnan-primer-gran-contrato-antirriadas/1003744425864_0.html",
+      "title": "Acciona, Torrescámara, Sacyr o Dragados, entre las 18 firmas que pugnan por el primer gran contrato antirriadas de 132 M",
+      "snippet": "Ferrovial, OHLA o FCC, también entre las 15 UTE y tres sociedades que optan a encauzar La Saleta, barranco arrasado por la dana de Valencia en 2024.",
+      "published_date": "Fri, 23 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.eleconomista.es/infraestructuras-servicios/noticias/13998964/07/26/sacyr-da-un-golpe-en-el-ave-portugues-y-se-impone-a-mota-engil-con-una-oferta-de-2038-millones.html",
+      "title": "Sacyr da un golpe en el 'AVE' portugués y se impone a Mota Engil con una oferta de 2.038 millones",
+      "snippet": "Sacyr y sus socios para la alta velocidad de Portugal han presentado la mejor oferta en el concurso para el segundo tramo de la línea,",
+      "published_date": "Sat, 08 Aug 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] Description: We work to ensure society advances toward a sustainable future through the development and management of infrastructures that have a positive social, economic, and environmental impact. #WeAreSacyr [...] ## Products and services\nKeywords: real-estate-construction, construction-design, construction-management, energy-services, infrastructure, waste-management",
+      "published_date": null
+     },
+     {
+      "url": "https://www.diario-red.com/espana/fcc-acciona-ferrovial-dragados-sacyr-ohl-empresas-pieza-no7-operacion-punica/20260121185534062380.html",
+      "title": "FCC, Acciona, Ferrovial, Dragados, Sacyr y OHL, las empresas de la pieza nº7 de la operación Púnica",
+      "snippet": "En el sumario de la causa, los investigadores sostienen que las constructoras pagaban estas facturas a Waiter Music como una forma de comisión indirecta,",
+      "published_date": "Mon, 09 Feb 2026 01:00:00 GMT"
+     }
+    ]
+   }
+  },
+  "8f9858334010b707373062c6": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr empleados plantilla 2024 informe anual",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://sacyr.com/nuestro-desempeno-sostenibilidad-2024",
+      "title": "Nuestro desempeño en 2024",
+      "snippet": "Sacyr ofrece a sus empleados una amplia gama de beneficios enfocados al bienestar físico y mental y al bienestar financiero, así como diferentes medidas de conciliación.\n\nTALENTO\n\npersonas empleadas\n\nTALENTO\n\nhoras de formación\n\nDIVERSIDAD, EQUIDAD E INCLUSIÓN\n\nmujeres en posiciones de liderazgo\n\nSEGURIDAD Y SALUD\n\nde la plantilla certificada en ISO 45001\n\nDIVERSIDAD, EQUIDAD E INCLUSIÓN\n\nprimera empresa en España en certificar su Gestión de la Diversidad e Inclusión\n\n# Prosperidad [...] Logo SACYR\n\n### Creando valor sostenible 2024\n\n### Informe de Gestión 2024\n\n\"Sacyr continuará liderando la transformación del sector de las infraestructuras, con un enfoque claro en la creación de valor a largo plazo para todos nuestros grupos de interés.\"\n\n# Sacyr, creando valor [...] AGUA\n\nSomos la primera empresa del IBEX 35 en certificar nuestra huella de agua\n\nCAPITAL NATURAL\n\nHectáreas de superficie restaurada y protegida\n\nCAPITAL NATURAL\n\npasos de fauna construidos\n\nECONOMÍA CIRCULAR\n\nmateriales de origen reciclado consumidos\n\n# Personas\n\nEn Sacyr la promoción del talento es una de las palancas principales para alcanzar nuestros logros y metas. Queremos ser un empleador de referencia y atraer a los mejores profesionales.",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/accionistas-inversores/gobierno-corporativo/informes-anuales",
+      "title": "Informes anuales Gobierno corporativo • Sacyr",
+      "snippet": "# Informe anual\n\nEl Informe anual de Gobierno Corporativo recoge la información completa y justificada de la estructura y prácticas de Gobierno Corporativo de la Sociedad, incluyendo un análisis del grado de seguimiento de las recomendaciones del Código de Buen Gobierno. En este apartado se encuentran  los Informes anuales de Gobierno Corporativo de los últimos años, conforme al modelo legalmente establecido.\n\nAÑO 2025\n\nAÑO 2024\n\nAÑO 2023\n\nAÑO 2022 [...] Nombre: \\_ga\\_<container-id>, Proveedor: Google, Propósito: Recopila datos sobre el número de veces que un usuario ha visitado el sitio web además de las fechas de la primera visita y de la más reciente. Utilizada por Google Analytics, Caducidad: 2 años Tipo: HTTP\n\nNombre: \\_ga, Proveedor: Google, Propósito: Registra una identificación única que se utiliza para generar datos estadísticos acerca de cómo utiliza el visitante el sitio web, Caducidad: 2 años Tipo: HTTP [...] Nombre: LFR\\_Sesión\\_STATE\\_\\, Proveedor: Liferay, Propósito: Administra la sesión como usuario registrado, Caducidad: Sesión, Tipo: HTTP\n\nNombre: GUEST\\_LANGUAGE\\_ID, Proveedor: Liferay, Propósito: Determina el idioma con el que accede, para mostrar el mismo en la próxima sesión, Caducidad: 1 año, Tipo: HTTP\n\nNombre: ANONYMOUS\\_USER\\_ID, Proveedor: Liferay, Propósito: Administra la sesión como usuario no registrado, Caducidad: 1 año, Tipo: HTTP",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyr.com/conocenos/quienes-somos",
+      "title": "Quiénes Somos • Conócenos • Sacyr",
+      "snippet": "1.505\n\nProveedores evaluados\n\nEmpleo\n\nPlantilla media\n\n14.841\n\nEmpleados\n\nFlujo de caja operativo\n\nTotal\n\n1.359\n\nMillones de euros\n\nInnovación\n\nInversión en I+D+I\n\n11,8\n\nMillones de euros\n\nSostenibilidad\n\nReducción de emisiones por 4º año consecutivo\n\n99%\n\nde residuos reciclados, reutilizados y valorizados en 2025\n\nContribución tributaria total\n\nSoportado + Recaudado\n\n589\n\nMillones de euros\n\nInversiones\n\nMedio ambiente\n\n+58\n\nMillones de euros\n\nFormación\n\n+317\n\nMiles de horas [...] | Millones de euros | 2025 | 2024 | Var |\n ---  --- |\n| Cifra de Negocios | 4.660 | 4.571 | +2% |\n| EBITDA | 1.358 | 1.352 \n| Beneficio Neto sin desinversiones | 165 | 113 | +46% |\n| Flujo de Caja operativo | 1.359 | 1.294 | +5% |\n| Cartera de obra (Ingeniería e Infraestructuras) | 12.470 | 10.606 | +18% |\n| Cartera (Sacyr Agua) | 6.979 | 4.826 | +45% |\n\nBalance de contribución a los Objetivos de Desarrollo Sostenible\n\nCadena de valor\n\nEvaluación del impacto ambiental de un total de\n\n1.505 [...] # Nuestras cifras\n\nPerseguimos el objetivo de la expansión internacional en todas nuestras áreas y filiales. Nuestro trabajo se convierte en éxito y nuestro éxito transforma la sociedad.\n\nCIFRA DE NEGOCIOS DEL GRUPO 4.660\n\nMillones de euros\n\nEBITDA 1.358\n\nMillones de euros\n\nFLUJO DE CAJA OPERATIVO 1.359\n\nmillones de euros\n\nEBITDA Concesional 93%\n\nBENEFICIO NETO 165\n\nMillones de euros\n\nPLANTILLA MEDIA 14.841\n\n## Principales cifras de 2025",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] ## Financials\n- Stock: SCYR.MC\n- Stock: BME Spanish Exchanges:SCYR\n- Annual revenue: 4.66B EUR\n- Quarterly revenue: 1.17B EUR\n- Market cap: 2.47B EUR as of 2024-07-31\n- FY, 2025: revenue 4.66B gross profit 3.49B EBITDA 1.25B EBIT 1.12B net income 233.64M EUR\n- Q3, 2025: revenue 1.17B gross profit 2.03B EBITDA 466.49M EBIT 284.05M net income 66.14M EUR\n- Q2, 2025: revenue 1.18B gross profit 509.90M EBITDA 264.63M EBIT 225.08M net income 54.98M EUR [...] - Q1, 2025: revenue 1.06B gross profit 1.13B EBITDA 307.94M EBIT 249.64M net income 59.93M EUR\n- FY, 2024: revenue 4.57B gross profit 3.34B EBITDA 1.32B EBIT 1.23B net income 257.73M EUR\n- Q3, 2024: revenue 1.14B gross profit 1.85B EBITDA 269.15M EBIT 268.42M net income 40.69M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://sacyrinfraestructuras.com/canal-actualidad/-/categories/166857286",
+      "title": "Canal Actualidad - Sacyr Infraestructuras",
+      "snippet": "La compañía logró en 2024 un porcentaje de conversión de EBITDA en caja del 96% frente al 56% de 2023. Esto significa que, en 2024, de los 1.352 millones de EBITDA, 1.294 millones se transformaron en flujo de caja. [...] La cifra de negocios alcanzó los 2.205 millones de euros (+12%) y el EBITDA se situó en 407 millones de euros (+42%). Estos incrementos se deben principalmente a la aportación de la A-21 (Italia) y al avance de obras en España, Chile y Reino Unido.\n\n  La cartera total de Ingeniería e Infraestructuras se situó en 12.151 millones de euros, con un crecimiento del 15% respecto de diciembre de 2024. [...] 27/02/2025\n\n  Sacyr obtuvo un flujo de caja operativo de 1.294 millones de euros en 2024, el 53% más que en 2023.\n\n  El flujo de caja es el indicador que mejor refleja el crecimiento y la generación de valor de una firma como Sacyr, en la que más del 90% del EBITDA procede de activos concesionales, en su mayoría sin riesgo de demanda o con mecanismos de mitigación del riesgo a la demanda.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "908180d67c4d7ce60142c659": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "conservación y mantenimiento de carreteras",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "9458b7e40ac8f624900955fc": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr divisiones concesiones servicios agua medio ambiente",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "951d0c8bd0a416c1bf2ba05f": {
+   "op": "extract",
+   "request": {
+    "url": "https://sacyr.com/en/about-us/who-we-are",
+    "query": "key figures 2025 2024 revenue EBITDA net income backlog average headcount employees"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "a1230adde6ed5d1fc9fb0ab7": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr consejero delegado nombramiento cambio directivo",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://forbes.es/ultima-hora/1013966/greening-ficha-a-un-exdirectivo-de-sacyr-como-responsable-de-legal-y-compliance",
+      "title": "Greening ficha a un exdirectivo de Sacyr como responsable de Legal y Compliance",
+      "snippet": "Greening ha nombrado a José Luis Lázaro Bejarano nuevo director de Legal & Compliance de la compañía y secretario no consejero de su consejo de",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] - Q1, 2025: revenue 1.06B gross profit 1.13B EBITDA 307.94M EBIT 249.64M net income 59.93M EUR\n- FY, 2024: revenue 4.57B gross profit 3.34B EBITDA 1.32B EBIT 1.23B net income 257.73M EUR\n- Q3, 2024: revenue 1.14B gross profit 1.85B EBITDA 269.15M EBIT 268.42M net income 40.69M EUR [...] ## Financials\n- Stock: SCYR.MC\n- Stock: BME Spanish Exchanges:SCYR\n- Annual revenue: 4.66B EUR\n- Quarterly revenue: 1.17B EUR\n- Market cap: 2.47B EUR as of 2024-07-31\n- FY, 2025: revenue 4.66B gross profit 3.49B EBITDA 1.25B EBIT 1.12B net income 233.64M EUR\n- Q3, 2025: revenue 1.17B gross profit 2.03B EBITDA 466.49M EBIT 284.05M net income 66.14M EUR\n- Q2, 2025: revenue 1.18B gross profit 509.90M EBITDA 264.63M EBIT 225.08M net income 54.98M EUR",
+      "published_date": null
+     },
+     {
+      "url": "https://business-people.es/nombramientos/miguel-angel-pena-toma-el-mando-de-grupo-lar",
+      "title": "Miguel Ángel Peña toma el mando de Grupo Lar",
+      "snippet": "Grupo Lar ha nombrado a Miguel Ángel Peña nuevo consejero delegado, dentro de una evolución planificada de su modelo de gobierno corporativo. El movimiento.",
+      "published_date": "Wed, 07 Oct 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://www.expansion.com/empresas/2026/04/19/69e51612468aeb42488b4574.html",
+      "title": "El 77% de las cotizadas ha cambiado de CEO en 3 años",
+      "snippet": "Las empresas nombraron 15 primeros ejecutivos el año pasado, tres menos que en 2024, pero se ha reducido el grado de permanencia en las cúpulas.",
+      "published_date": "Sun, 10 May 2026 01:00:00 GMT"
+     }
+    ]
+   }
+  },
+  "a7e4285dd5fbb6ec18a8bb0b": {
+   "op": "extract",
+   "request": {
+    "url": "https://es.wikipedia.org/wiki/Sacyr",
+    "query": "divisiones de negocio, actividades, países donde opera, certificaciones, historia, clasificación de contratistas"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "bf25f4b86319a3c3d3d4e9ee": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr líneas de negocio Concesiones Construcción Servicios Agua Industrial Sacyr Industrial presencia países",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "c7d952b957579c9cfae7f0a4": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr certificaciones ISO 9001 14001 45001 clasificación contratistas Estado grupo A",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "cad530f0f6d4ac503a8647e5": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_awards",
+    "args": {
+     "company_name": "SACYR, S.A.",
+     "years": 3,
+     "max_results": 15
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_awards: El índice de adjudicaciones no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "cc44c872023a0148b8991130": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.sacyr.com/",
+    "query": "divisiones de actividad: construcción, concesiones, servicios, medio ambiente, agua, energía; sede; mercados y países"
+   },
+   "response": {
+    "url": "https://www.sacyr.com/",
+    "text": "Logo SACYR\n\n# \n\n## Desarrollamos infraestructuras para mejorar la vida de las personas\n\nCumplimos 40 años\n\nCelebra con nosotros nuestras cuatro décadas de historia con un viaje a través de nuestros proyectos más emblemáticos.\n\nSOSTENIBILIDAD\n\nConcesiones sostenibles\n\nLa sostenibilidad ambiental y social de nuestros proyectos ocupa un lugar central en el Plan Estratégico 2024-2027.\n\nInternacional\n\nSomos un grupo global que crece contigo\n\nEstamos presentes en más de 15 países y contamos con una cartera diversificada.\n\nIngeniería\n\nCrecemos en EE.UU.\n\nSacyr desarrolla infraestructuras viarias en Florida y Texas. En este último Estado nos encargamos de la ampliación de la autopista interestatal IH35E.\n\nMedioambiente\n\nSomos la #GeneraciónRestauración [...] Medioambiente\n\nSomos la #GeneraciónRestauración\n\nEn Sacyr creemos que la conservación y el uso sostenible de la biodiversidad son clave para nuestro progreso.\n\nDeporte\n\nADN Sacyr\n\nImpulsamos los valores deportivos y los hábitos de vida saludable dentro y fuera de nuestra empresa.\n\nCorporativo\n\n### Anuncio convocatoria Resultados 9M 2026\n\nActualidad\n\nConcesiones\n\nAgua\n\nInfraestructuras\n\n### Proyectos\n\nNuestro equipo de Ingeniería e Infraestructuras construye para EFE el nuevo Puente Ferroviario sobre el río Biobío. Un proyecto que destaca por su envergadura, procesos constructivos, innovación y compromiso con el medioambiente. [...] ### Nuestras líneas de negocio\n\nInnovación\n\nImaginamos soluciones\n\nDamos forma a las ideas. Transformamos nuestro entorno con talento y energía. Fomentamos la cultura de la innovación y trabajamos con un modelo abierto para impulsar el cambio\n\nDesarrolla tu carrera en Sacyr\n\nLas personas son la clave de nuestro éxito. Conoce nuestras coordenadas y súmate a nuestro equipo.\n\nLogo SACYR\n\nEste sitio web utiliza cookies propias y de terceros para mejorar la experiencia del usuario y analizar su comportamiento con el fin de mejorar el servicio ofrecido.  \nPuede consultar información adicional sobre las cookies instaladas en nuestra Política de Cookies.\n\nDeclaración de cookies\n\n#### TÉCNICAS [...] Sostenibilidad\n\nConstruimos desde hoy un futuro mejor\n\nEn Sacyr somos conscientes del rol que tenemos como impulsor del cambio en la sociedad por lo que la sostenibilidad es un pilar fundamental de nuestras actividades.\n\nEnfocamos nuestra visión ASG  a aquellas áreas en las que la organización puede generar mayores impactos en los ámbitos ambiental (economía circular, lucha contra el cambio climático, capital natural, agua, ciudades sostenibles), social (personas y comunidades) y de gobernanza (ética y derechos humanos, transparencia, innovación, finanzas sostenibles, gestión de riesgos).\n\nhoras promedio de formación por empleado\n\nM€ en valor económico distribuido\n\nde residuos reciclados, reutilizados y valorizados\n\nde mujeres STEM en la plantilla\n\n### Nuestras líneas de negocio [...] Esta autopista urbana de 9 kilómetros ha sido una “mega obra”, uno de los proyectos de infraestructura más grandes de toda América Latina, que va a disminuir en más de 30 minutos los tiempos de desplazamiento y mejora la calidad de vida de más de 750.000 personas.\n\nEsta planta desaladora está diseñada para optimizar los recursos y reducir las emisiones\n\nEstamos a cargo del paquete 2.2 y 3 de uno de los aeropuertos más destacados de Latinoamérica.\n\nDuplicamos y ampliamos la ruta en 149 km por donde se mueve más del 60% de la actividad económica del país.\n\nDesaladora Sohar - Omán\n\nSostenibilidad\n\nConstruimos desde hoy un futuro mejor"
+   }
+  },
+  "de01b949f339fd62ad210885": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "search_open_tenders",
+    "args": {
+     "cpv_codes": [
+      "45233000",
+      "45234000"
+     ],
+     "max_results": 20
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "Error executing tool search_open_tenders: El índice de licitaciones abiertas no está disponible en este momento.",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": true
+   }
+  },
+  "e126954f907eb7247ecd49d3": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr investigación judicial imputación 2026",
+    "max_results": 6,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "e294771eb3d61cae74f38229": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.sacyr.com/quienes-somos",
+    "query": "razón social, sede, líneas de negocio, países, certificaciones ISO, clasificación de contratistas"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "e63796c055744ae702c5efeb": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.diario-red.com/espana/fcc-acciona-ferrovial-dragados-sacyr-ohl-empresas-pieza-no7-operacion-punica/20260121185534062380.html",
+    "query": "Sacyr Púnica Waiter Music facturas comisión investigación"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "ea6f9a647473722b3093e008": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "construcción de infraestructuras y obra civil",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  },
+  "edcbb09c88ee25c99ef54656": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr 2024 plantilla media empleados número de personas 2024 cifras clave",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "f01d80ec929a58946e9778e0": {
+   "op": "search",
+   "request": {
+    "query": "Sacyr alianza adquisición expansión internacional",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.iagua.es/noticias/sacyr-agua/sacyr-adquiere-sociedad-gestora-aigues-esparreguera-barcelona",
+      "title": "Sacyr adquiere la sociedad gestora de Aigües de Esparreguera (Barcelona)",
+      "snippet": "Esta operación refuerza la estrategia de Sacyr de crecer en la gestión del agua en Cataluña. Sacyr Agua distribuirá el agua a los 23.000 habitantes del mu.",
+      "published_date": "Fri, 10 Apr 2026 01:00:00 GMT"
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/0g6d9CzQ8woN",
+      "title": "Sacyr",
+      "snippet": "# SACYR\nID: 0g6d9CzQ8woN\nWebsite: www.sacyr.com\nHeadquarters: Madrid, Comunidad de Madrid, Spain\nLinkedIn: www.linkedin.com/company/sacyr · 478,382 followers\nIndustry: Civil Engineering\nIndustry codes: SIC 15, 154, NAICS 23, 236\nCompany type: Privately Held\nSocial profiles: www.facebook.com/somossacyr, www.twitter.com/somossacyr, www.instagram.com/somossacyr, www.youtube.com/user/sacyrvideos\nPhone: 34-91-545-50-00 [...] ## Funding\n- Rounds: 6\n- Total raised: 600.00M USD\n- Total raised: 222.01M EUR\n- Investors: Societe Generale, Santander Group, BBVA, Crédit Agricole, CaixaBank, UniCredit, ING Group, Nortia Capital, Manuel Manrique Cecilia, José Manuel Loureda, CAF Development bank Latin America\n- Last round: Post-IPO Debt 2026-07-01\n- Post-IPO Debt 2026-07-01\n- Post-IPO Debt 2026-04-01 600.00M USD\n- Secondary Market 2025-12-01\n- Post-IPO Debt 2025-12-01\n- Private Equity Round 2024-05-01 222.01M EUR [...] ## Headcount\n- Now: 8,945 · +301 yearly (3.5%) · +99 quarterly · +30 monthly\n  - Southern Europe: 1,607\n  - Latin America: 524\n  - Northern America: 57\n  - Northern Europe: 30\n  - Western Asia: 20\n  - Australia New Zealand: 11\n  - Northern Africa: 6\n  - Western Europe: 5\n  - Sub Saharan Africa: 2\n  - Eastern Europe: 1\n  - Southern Asia: 1\n  - Eastern Asia: 1\n  - Central Asia: 0\n  - South Eastern Asia: 0\n  - Polynesia: 0",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "f03a63a92361128b8ad6c041": {
+   "op": "mcp",
+   "request": {
+    "server": "placsp",
+    "tool": "cpv_lookup",
+    "args": {
+     "text": "obras de carreteras",
+     "max_results": 10
+    }
+   },
+   "response": {
+    "meta": null,
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"codigos\":[],\"nota\":\"Usa los códigos más generales (acabados en ceros) para búsquedas amplias.\",\"fuente\":\"Origen de los datos: Ministerio de Hacienda, Plataforma de Contratación del Sector Público (datos abiertos, Ley 37/2007).\"}",
+      "annotations": null,
+      "meta": null
+     }
+    ],
+    "structuredContent": null,
+    "isError": false
+   }
+  }
+ }
+}

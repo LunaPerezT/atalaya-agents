@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional entries with the real UK sanctions list structure. -->
+<Designations>
+  <DateGenerated>30/10/2026</DateGenerated>
+  <Designation>
+    <LastUpdated>04/08/2026</LastUpdated>
+    <DateDesignated>29/06/2023</DateDesignated>
+    <UniqueID>RUS9999</UniqueID>
+    <Names>
+      <Name><Name6>QUEJIGO TRADING LLC</Name6><NameType>Primary Name</NameType></Name>
+      <Name><Name6>Kvehigo Treiding</Name6><NameType>Alias</NameType></Name>
+    </Names>
+    <RegimeName>The Russia (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+    <SanctionsImposed>Asset freeze|Trust services sanctions</SanctionsImposed>
+    <Addresses><Address><AddressCountry>Russia</AddressCountry></Address></Addresses>
+  </Designation>
+  <Designation>
+    <DateDesignated>01/01/2024</DateDesignated>
+    <UniqueID>RUS9998</UniqueID>
+    <Names><Name><Name1>Persona</Name1><Name6>FICTICIA</Name6><NameType>Primary Name</NameType></Name></Names>
+    <RegimeName>Russia</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+  </Designation>
+  <Designation>
+    <DateDesignated>01/01/2024</DateDesignated>
+    <UniqueID>RUS9997</UniqueID>
+    <Names><Name><Name6>SHIP ALCORNOQUE</Name6><NameType>Primary Name</NameType></Name></Names>
+    <IndividualEntityShip>Ship</IndividualEntityShip>
+  </Designation>
+</Designations>

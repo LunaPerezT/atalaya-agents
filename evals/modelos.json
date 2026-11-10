@@ -1,0 +1,80 @@
+[
+  {
+    "provider": "google",
+    "model": "gemini-3.8-flash",
+    "label": "Gemini 3.8 Flash",
+    "price_in": 1.5,
+    "price_out": 7.5
+  },
+  {
+    "provider": "google",
+    "model": "gemini-3.5-flash-lite",
+    "label": "Gemini 3.5 Flash-Lite",
+    "price_in": 0.3,
+    "price_out": 2.5
+  },
+  {
+    "provider": "google",
+    "model": "gemini-3.1-flash-lite",
+    "label": "Gemini 3.1 Flash Lite",
+    "price_in": 0.25,
+    "price_out": 1.5
+  },
+  {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "label": "Claude Haiku 5.5",
+    "price_in": 0.1,
+    "price_out": 0.5,
+    "effort": "high"
+  },
+  {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "label": "Claude Sonnet 5.5",
+    "price_in": 2,
+    "price_out": 10
+  },
+  {
+    "provider": "moonshot",
+    "model": "kimi-k3.1-pro",
+    "label": "Kimi K3.1 Pro",
+    "price_in": 2,
+    "price_out": 10
+  },
+  {
+    "provider": "moonshot",
+    "model": "kimi-k3",
+    "label": "Kimi K3",
+    "price_in": 3,
+    "price_out": 15
+  },
+  {
+    "provider": "moonshot",
+    "model": "kimi-k2.6",
+    "label": "Kimi K2.6",
+    "price_in": 0.95,
+    "price_out": 4
+  },
+  {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "label": "GPT OSS 120B",
+    "price_in": 0.15,
+    "price_out": 0.6
+  },
+  {
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "label": "GPT OSS 20B",
+    "price_in": 0.075,
+    "price_out": 0.3
+  },
+  {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "label": "Qwen 3.8 27B",
+    "price_in": 0.8,
+    "price_out": 4
+  }
+]

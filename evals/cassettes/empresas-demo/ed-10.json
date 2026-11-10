@@ -1,0 +1,190 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "empresas-demo",
+  "example": "ed-10",
+  "skill": "inteligencia-comercial",
+  "recorded_at": "2026-11-06T02:05:07.329570+00:00"
+ },
+ "entries": {
+  "007bb8ba84b3717886ac2b17": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.ferrovial.com/",
+    "query": "quiénes somos, áreas de negocio, sede, mercados, empleados, cifras clave"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "02d6f19c7e1a9b23cf0e7595": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial S.A. razón social domicilio social Madrid registro mercantil",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "146c769ecdc01da496c15adf": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial noticias",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "1480f900e908d945293537ac": {
+   "op": "extract",
+   "request": {
+    "url": "https://es.wikipedia.org/wiki/Ferrovial",
+    "query": "razón social, sede, sector, actividad, países, empleados"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "3788649cc96ec4fd2959d4f8": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.ferrovial.com/es/",
+    "query": "resumen de negocios y cifras clave"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "3a2cbb92434a2f9b541bf197": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.ferrovial.com/es/sala-de-prensa/",
+    "query": "noticias, comunicados, adquisiciones, contratos, nombramientos, fechas 2026 y 2025"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "4f7e72bb5579ac16505f09f9": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial empresa infraestructuras Madrid sede áreas de negocio",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "6180d5dcd055d5c536f27ca6": {
+   "op": "search",
+   "request": {
+    "query": "\"Ferrovial\" sanción expediente",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "cnmv.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "7f53b9a5b479f726ca254d18": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial adquisición desinversión contrato 2026",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "847657685bee49cae01fac03": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.ferrovial.com/es/inversores/",
+    "query": "resultados anuales ingresos beneficio neto EBITDA cartera deuda empleados"
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "8e3bf7b663af176a93002215": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial resultados 2024 ingresos beneficio neto cartera backlog",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "96d733ad37f440317fa0daf7": {
+   "op": "search",
+   "request": {
+    "query": "\"Ferrovial\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "9c0beeb1f3bc890efea85004": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial competidores ACS Sacyr Acciona concesiones infraestructuras sector",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "a215b3c8252de5b0443710f6": {
+   "op": "search",
+   "request": {
+    "query": "\"Ferrovial\" sanción OR concurso OR inhabilitación OR prohibición de contratar",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "boe.es"
+    ]
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "cff6fc3e6b99947cc3bd7671": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial resultados 2024 autopistas aeropuertos construcción",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "e326240048e6c1b1fa8b5f1b": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial consejero delegado dirección cambios",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  },
+  "fe66ad85561edd187459af83": {
+   "op": "search",
+   "request": {
+    "query": "Ferrovial annual results 2024 toll roads airports",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "error": "límite del plan de búsqueda alcanzado (HTTP 432)"
+  }
+ }
+}

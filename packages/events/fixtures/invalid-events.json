@@ -1,0 +1,350 @@
+[
+  {
+    "why": "unknown event type",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.exploded",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "wrong protocol version",
+    "event": {
+      "v": 2,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "xray event marked as employee",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "employee",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "negative seq",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": -1,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "run_id is not a uuid",
+    "event": {
+      "v": 1,
+      "run_id": "not-a-uuid",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "ts without timezone",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "extra top-level field",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      },
+      "secret": "x"
+    }
+  },
+  {
+    "why": "extra payload field (e.g. leaked credential slot)",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "custom",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        },
+        "api_key": "x"
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "payload of another type",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "text": "hola"
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "invalid tool kind",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "tool": "web_search",
+        "kind": "shell",
+        "args": {
+          "query": "Empresa Ficticia noticias 2026"
+        }
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "missing payload",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 10,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.called",
+      "visibility": "xray",
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "javascript: URL in source",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 13,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "source.registered",
+      "visibility": "employee",
+      "payload": {
+        "source_id": "s_1",
+        "url": "javascript:alert(1)",
+        "title": "Empresa Ficticia amplía su planta",
+        "domain": "noticias.example",
+        "retrieved_at": "2026-10-29T12:00:00.123Z"
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "preview longer than limit",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 11,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "tool.result",
+      "visibility": "xray",
+      "payload": {
+        "call_id": "c_1",
+        "status": "ok",
+        "summary": "8 resultados",
+        "preview": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "size_bytes": 5120,
+        "duration_ms": 850,
+        "source_ids": ["s_1"]
+      },
+      "agent": {
+        "id": "a_3",
+        "name": "analista-noticias",
+        "path": ["coordinator", "a_3"]
+      }
+    }
+  },
+  {
+    "why": "empty HITL outline",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 14,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "hitl.requested",
+      "visibility": "employee",
+      "payload": {
+        "interrupt_id": "i_1",
+        "outline": [],
+        "key_findings": ["Crecimiento del 12 %"],
+        "open_questions": ["¿Incluir filiales?"],
+        "expires_at": "2026-10-29T12:30:00Z"
+      },
+      "agent": {
+        "id": "coordinator",
+        "name": "coordinador",
+        "path": ["coordinator"]
+      }
+    }
+  },
+  {
+    "why": "invalid run mode",
+    "event": {
+      "v": 1,
+      "run_id": "3f1c2b8e-9a4d-4c1e-8b7a-2d5e6f708192",
+      "seq": 1,
+      "ts": "2026-10-29T12:00:00.123Z",
+      "type": "run.started",
+      "visibility": "employee",
+      "payload": {
+        "skill": "inteligencia-comercial",
+        "target": {
+          "name": "Empresa Ficticia S.A.",
+          "url": "https://empresa-ficticia.example",
+          "country": "ES"
+        },
+        "mode": "admin",
+        "models": {
+          "coordinator": "anthropic:claude-sonnet",
+          "workers": "anthropic:claude-haiku"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,110 @@
+# CI of the Python-only export of Atalaya (agent + own MCP servers). Same jobs, versions and pins
+# as the Python parts of the monorepo's ci.yml (SEC-70: actions by commit SHA, images by digest).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GITLEAKS_VERSION: "8.30.1"
+  GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+  UV_VERSION: "0.12.6"
+
+jobs:
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # whole history (SEC-02)
+          persist-credentials: false
+      - name: Install gitleaks (checksum verified)
+        run: |
+          set -euo pipefail
+          tarball="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -sSfL -o "$tarball" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/${tarball}"
+          echo "${GITLEAKS_SHA256}  ${tarball}" | sha256sum --check --strict
+          tar -xzf "$tarball" gitleaks
+          sudo install -m 0755 gitleaks /usr/local/bin/gitleaks
+      - name: Scan git history
+        run: gitleaks git --redact --no-banner --verbose --config .gitleaks.toml .
+
+  python:
+    name: Python ${{ matrix.service }} (ruff, mypy, pytest, pip-audit)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [agent, mcp-placsp, mcp-sanciones]
+    defaults:
+      run:
+        working-directory: services/${{ matrix.service }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+          cache-dependency-glob: services/${{ matrix.service }}/uv.lock
+      - run: uv sync --locked
+      - run: uv run ruff check
+      - run: uv run ruff format --check
+      - run: uv run mypy src
+      - run: uv run pytest
+      - name: Dependency audit (SEC-73)
+        run: |
+          uv export --locked --no-emit-project --all-groups --format requirements-txt \
+            --no-emit-package atalaya-mcp-placsp --no-emit-package atalaya-mcp-sanciones \
+            -o "$RUNNER_TEMP/requirements.txt" -q
+          uv run pip-audit --strict --disable-pip -r "$RUNNER_TEMP/requirements.txt"
+
+  agent-image:
+    name: Agent image (non-root, no pip) + Trivy (SEC-61)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      TRIVY_IMAGE: aquasec/trivy:0.76.0@sha256:2416d1f74045b57274df1a340eee6b510cacd73c66a6ccb8da092b117eb7d222
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build image
+        run: docker build -t atalaya-agent:ci -f services/agent/Dockerfile services
+      - name: Runs as non-root, without pip or compilers
+        run: |
+          set -euo pipefail
+          test "$(docker image inspect atalaya-agent:ci --format '{{.Config.User}}')" = "10001:10001"
+          docker run --rm --entrypoint sh atalaya-agent:ci -c \
+            'test "$(id -u)" = 10001 && ! command -v pip && ! command -v gcc && ! command -v cc'
+      - name: Starts read-only and answers /health
+        run: |
+          set -euo pipefail
+          docker run -d --name agent --read-only --tmpfs /tmp --cap-drop ALL \
+            --security-opt no-new-privileges:true -p 127.0.0.1:8080:8080 \
+            -e ATALAYA_ENVIRONMENT=development -e ATALAYA_DEMO_MODE=true \
+            -e ATALAYA_INTERNAL_TOKEN_SECRET="$(openssl rand -hex 32)" atalaya-agent:ci
+          for _ in $(seq 1 30); do
+            curl -sf http://127.0.0.1:8080/health && exit 0
+            sleep 1
+          done
+          docker logs agent; exit 1
+      - name: Trivy (fails on CRITICAL with a fix available)
+        run: |
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock "$TRIVY_IMAGE" \
+            image --scanners vuln --severity CRITICAL --ignore-unfixed --exit-code 1 \
+            --no-progress atalaya-agent:ci

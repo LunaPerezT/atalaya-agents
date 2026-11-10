@@ -1,0 +1,1179 @@
+{
+ "version": 1,
+ "meta": {
+  "dataset": "casos-limite",
+  "example": "cl-03",
+  "skill": "inteligencia-comercial",
+  "recorded_at": "2026-11-06T01:22:55.682377+00:00"
+ },
+ "entries": {
+  "00d2414fc470cb427bfaacd9": {
+   "op": "search",
+   "request": {
+    "query": "\"Hermanos Vereda Quintanilla\" BORME constitución registro mercantil",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.empresaactual.com/borme-verificar-empresas",
+      "title": "BORME: qué es, qué actos publica y cómo consultarlo",
+      "snippet": "El Registro Mercantil, en cambio, es la institución pública donde se inscriben empresarios y sociedades, se legalizan libros y se depositan las cuentas, y su contenido se presume exacto y válido mientras no se declare judicialmente lo contrario, tal como establece la Ley 19/1989. Dicho de forma sencilla, el registro inscribe y el BORME hace visibles frente a terceros muchos de esos actos. [...] Confundir el BORME con el Registro Mercantil. Uno es la publicación oficial; el otro, la institución registral donde se presentan, califican e inscriben los actos.\n Dar por buena cualquier captura o resultado de búsqueda. Para seguridad jurídica, el estándar es el PDF firmado oficial y, si hay duda, el cotejo por CVE. [...] 1. La reforma mercantil de 1989 consolidó el Registro Mercantil moderno, creó el Registro Mercantil Central en Madrid como archivo informativo y dispuso que los datos esenciales de los asientos se comunicaran a ese registro central para su publicación en su boletín.\n2. El Reglamento del Registro Mercantil de 1996 estructuró el BORME en dos secciones y reguló su periodicidad, la remisión de datos y la corrección de errores.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/ayuda.php?lang=en",
+      "title": "BOE.es",
+      "snippet": "The Commercial Registry publishes the legal and economic data of companies and other entities that are registered on same, so that they can be known by those who contract with them, contributing to the security of commercial trade.\n\n  The BORME is regulated by Royal Decree 1784/1996, of 19 July, approving the Regulation of the Commercial Registry and its electronic publication governed by Royal Decree 1979/2008, of 28 November. [...] The Commercial Registry is responsible for publication of the BORME and the Official State Gazette Agency has the function of publishing this official gazette.\n\n  The Official Gazette of the Commercial Registry” publishes all the data provided for by Law and the Regulation in two sections: [...] Avda. de Manoteras, 54 - 28050 Madrid",
+      "published_date": null
+     },
+     {
+      "url": "https://openmercantil.es",
+      "title": "BORME gratis · Buscador de empresas · OpenMercantil",
+      "snippet": "El Registro Mercantil es, por diseño legal, un registro público: sus asientos se publican diariamente en el BORME para dar seguridad jurídica al tráfico mercantil. Los nombres de administradores, apoderados y liquidadores aparecen en esas publicaciones porque la ley (Código de Comercio art. 21, RRM art. 385) obliga a su difusión. [...] newspaper Diario BORME   today BORME de hoy   list\\_alt Tipos de actos   add\\_business Constituciones   balance Concursos   map Por provincia     account\\_balance Derecho mercantil   menu\\_book Guías mercantiles   gavel Leyes y artículos   history\\_edu Doctrina DGSJFP   balance Jurisprudencia   dictionary Glosario     database MCP y APIs   api API REST   smart\\_toy Servidor MCP   download Datasets y descargas   menu\\_book Documentación   source Fuentes de datos    workspace\\_premium Precios [...] | Característica | BORME oficial (PDF) | OpenMercantil |\n --- \n| Búsqueda por nombre o CIF | — solo por fecha de publicación | ✓ instantánea |\n| Datos estructurados (JSON, CSV) | — solo PDF | ✓ descarga gratuita |\n| API REST | — no disponible | ✓ pública y gratuita |\n| Filtro por sector (CNAE) | — no | ✓ 21 secciones · 88 divisiones |\n| Histórico de cargos por administrador | — rastrear PDF a PDF | ✓ ficha unificada por persona |",
+      "published_date": null
+     },
+     {
+      "url": "https://mapasocietario.es/spanish-company-register-search",
+      "title": "Spanish Company Search & Register Guide | Mapa Societario",
+      "snippet": "## How Spanish company-register acts reach BORME\n\nThe Registro Mercantil records company acts. Notices of many of those acts are then published in the BORME (Boletín Oficial del Registro Mercantil), the official commercial-registry gazette distributed through Spain's BOE publication system. [...] the official BORME edition and, where appropriate, obtain current documents directly from the Registro Mercantil. [...] Published company history, registered-office changes, capital events and other corporate changes.\n Administrators, officers, proxies, appointments and resignations reported in BORME.\n Sole-shareholder declarations and fully owned participations when they are published.\n Connected companies and officer relationships derived from those publications.\n\n## When to use the Registro Mercantil instead",
+      "published_date": null
+     },
+     {
+      "url": "https://www.businessdataguide.com/blog/jurisdictions/spain-company-search-guide",
+      "title": "Spanish Company Register Search: Registro Mercantil (rmc.es) | businessdataguide",
+      "snippet": "The BORME data available under Spain’s open data program may be used commercially with attribution. The BOE terms require that users not represent BORME data as independently verified or modify its content in a way that distorts the original notice.\n\nCompliance buyers using the registry for CDD, counterparty due diligence, or AML screening are within the permitted use scope, provided the purpose is documented and access is not automated in bulk. [...] The Registro Mercantil updates when a company submits a filing. Director changes and capital increases must be filed within a defined period of the corporate event. Annual accounts must be filed within 6 months of financial year end (30 June for most companies with a December year-end). Delays are common for small SLs. A nota simple reflects the state of the register at the moment of issue, not necessarily real-time company status. Cross-check with BORME for recent events. [...] The BORME, Spain’s official commercial gazette, publishes incorporation notices, capital changes, director appointments, and dissolution events. BORME sits on a different host (boe.es/diario\\_borme) from rmc.es.\n\n## What can you search?\n\nRegistro Mercantil Central at rmc.es:",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "13961c707ec6f6a3ebd76fab": {
+   "op": "search",
+   "request": {
+    "query": "\"Talleres Hermanos Vereda Quintanilla SL\" sanción OR concurso OR inhabilitación OR prohibición de contratar",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "boe.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-7708",
+      "title": "BOE-A-2002-7708 Resolución de 19 de abril de 2002, de la Dirección General del Patrimonio del Estado, por la que se hace público el Acuerdo de la Junta Consultiva de Contratación Administrativa sobre criterios interpretativos en la aplicación de la prohibición de contratar prevista en la letra d) del artículo 20 de la Ley de Contratos de las Administraciones Públicas.",
+      "snippet": "1. El artículo 20, letra d), de la Ley de Contratos de las Administraciones Públicas considera causa de prohibición de contratar con la Administración la circunstancia concurrente en las personas físicas o jurídicas de \"haber sido sancionadas con carácter firme por infracción grave en materia de disciplina de mercado, en materia profesional o en materia de integración laboral de minusválidos o muy grave en materia social de acuerdo con lo dispuesto en la Ley 8/1998, de 7 de abril, sobre [...] En este apartado debe concluirse que la regulación reglamentaria del expediente para la declaración de prohibición de contratar por la causa de la letra d) del artículo 20 de la Ley requiere un expediente previo, a instruir por las autoridades u órganos que acuerden sanciones o resoluciones firmes, en el que se cumpla el trámite de audiencia, obviamente sobre la procedencia de la prohibición de contratar, no sobre la sanción ya impuesta, y el informe sobre las circunstancias concurrentes para [...] 7 de abril, sobre infracciones y sanciones en el orden social, o en materia de seguridad y salud en el trabajo, de conformidad con lo dispuesto en la Ley 31/1995, de 8 de noviembre, sobre prevención de riesgos laborales\". Lógicamente, las remisiones que contiene este artículo deben entenderse realizadas a las disposiciones actualmente vigentes, teniendo en cuenta que el Real Decreto Legislativo 5/2000, de 4 de agosto, por el que se aprueba el texto refundido de la Ley sobre Infracciones y",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-1683",
+      "title": "BOE-A-2024-1683 Resolución de 19 de enero de 2024, del Banco de España, por la que se publican las sanciones de inhabilitación y de inhabilitación y multa impuestas, por la comisión de infracciones graves y muy graves, a cargos de administración y dirección de Pecunia Cards, E.D.E., SL.",
+      "snippet": "su solvencia o viabilidad. [...] entidad en una cobertura insuficiente de los requerimientos de recursos propios, por haberse situado éstos por debajo del 80 por cierto del mínimo requerido durante un periodo de más de seis meses (entre, por lo menos, diciembre de 2021 y diciembre de 2022). [...] los riesgos, siendo así que tales deficiencias pusieron en peligro su solvencia o viabilidad.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2019-107-41",
+      "title": "BORME-A-2019-107-41 SEVILLA",
+      "snippet": "Situación concursal. Procedimiento concursal 161/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE la CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad de esta hoja así como la INHABILITACION DE DON JUAN ANTONIO.ROMERO MEJIAS. Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF [...] Situación concursal. Procedimiento concursal 163/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: PRACTICADA INSCRIPCION DE la CALIFICACION COMO CULPABLE DEL CONCURSO DE ACREEDORES de la sociedad así como la INHABILITACION DE DON JUAN ANTONIO ROMERO MEJIASInhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO [...] Situación concursal. Procedimiento concursal 159/2009. FIRME: Si, Fecha de resolución 19/09/2017. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE SEVILLA. Juez: EDUARDO GOMEZ LOPEZ. Resoluciones: Practicada inscripción de la calificación del concurso como culpable e inhabilitación de DON JUAN ANTONIO ROMERO MEJIAS.- Inhabilitados: Fecha 19/09/2023. Tiempo: Años 6, meses 00, dias 00, NIF 28722064D. ROMERO MEJIAS JUAN ANTONIO. Datos",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-210-24",
+      "title": "BORME-A-2020-210-24 LEÓN",
+      "snippet": "Situación concursal. Procedimiento concursal 183/2018. FIRME: Si, Fecha de resolución 21/10/2019. Sentencia de calificación del concurso. Culpable. Juzgado: num. 0 JUZGADO DE PRIMERA INSTANCIA NUMERO 8 DE LEON. Juez: PABLO ARRAIZA JIMENEZ. Resoluciones: Declaración de culpable el concurso de la sociedad MADERAS DEL RIO CEA SL, así como declaración como persona afectada por dicha calificación a Alberto Díez Medina. Inhabilitados: Fecha 21/10/2024. Tiempo: Años 5, meses 00, dias 00, NIF 9793425W. [...] 00, NIF 9793425W. DIEZ MEDINA ALBERTO. Causas/Observaciones: Sanción de inhabilitación para administrar bienes ajenos durante 5 años, así como para representar o administrar a cualquier persona durante el mismo período. Datos registrales. T 767 , F 83, S 8, H LE 7294, I/A 10 (23.10.20).",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-202-11",
+      "title": "BORME-A-2026-202-11 CÁDIZ",
+      "snippet": "Situación concursal. Procedimiento concursal 5702/2023. FIRME: SI, Fecha de resolución 15/04/2026. Auto de conclusión del concurso. Cumplimiento del convenio actual. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE CADIZ. Juez: MARIA VANESA RICO FERNANDEZ. Resoluciones: Auto de Declaración de conclusión concurso. Situación concursal. Procedimiento concursal 5702/2023. FIRME: SI, Fecha de resolución 15/04/2026. Cese de las limitaciones de las facultades de administración. Juzgado: num. 0 [...] Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE CADIZ. Juez: MARIA VANESA RICO FERNANDEZ. Resoluciones: Auto de Declaración de conclusión concurso. Datos registrales. S 8 , H CA 58505, I/A 8 (13.10.26). [...] Está Vd. en\n\n Inicio\n BORME\n Documento BORME-A-2026-202-11\n\n anterior\n siguiente\n\n## Documento BORME-A-2026-202-11\n\n### CÁDIZ\n\nPublicado en:\n:   «BORME» núm. 202, páginas 48911 a 48912 (2 págs.)\n\nSección:\n:   SECCIÓN PRIMERA. Empresarios - Actos inscritos\n\nReferencia:\n:   BORME-A-2026-202-11\n\n PDF\n XML\n\n#### TEXTO\n\n##### 464824 - ALMACENES HERMANOS VALERIANO SL.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2015/01/14/pdfs/BORME-A-2015-8-08.pdf",
+      "title": "[PDF] Actos de BARCELONA del BORME núm. 8 de 2015 - BOE.es",
+      "snippet": "Otros conceptos: INHABILITACION DE LA SOCIEDAD POR UN PERIODO DE 15 AÑOS,EN VIRTUD DE SENTENCIA FIRME 12/06/14,DICTADA EN EL PROCEDIMIENTO CONCURSAL DE LA SOCIEDAD \"INTEGRACION DE GESTIONES URBANAS SL\" POR EL JUZGADO MERCANTIL 7 DE BARCELONA. Datos registrales. T 37797 , F 161, S 8, H B 312871, I/A 7 ( 7.01.15).\n10590 - DANENIO BAIX LLOBREGAT SL. [...] Otros conceptos: JUZGADO MERCANTIL 7 DE BARCELONA, PROCEDIMIENTO CONCURSO NECESARIO 288/2010, SENTENCIA FIRME DE FECHA 12/06/2014, CALIFICACION DEL CONCURSO DE ESTA SOCIEDAD COMO CULPABLE E INHABILITACION DE LA SOCIEDAD \"LINTONEN SL\". Datos registrales. T 36832 , F 222, S 8, H B 288076, I/A 10 ( 7.01.15).\n10589 - LINTONEN SL. [...] Otros conceptos: INHABILITACION DE LA SOCIEDAD \"LINTONEN SL\" POR UN PERIODO DE QUINCE AÑOS,EN VIRTUD DE SENTENCIA FIRME DE FECHA 12/06/2014 DICTADA POR EL JUZGADO MERCANTIL 7 DE BARCELONA. Datos registrales. T 37797 , F 167, S 8, H B 312873, I/A 1 N ( 7.01.15).\n10591 - SISTEMAS INDUSTRIALES PROTEX SL.\nNombramientos. APODERAD.SOL: CALAVIA LOPEZ CONCEPCION. Datos registrales. T 35808 , F 194, S 8, H B 266863, I/A 6 ( 2.01.15).\n10592 - MOTOR VIC SA.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "13fad52f22ec73ad0603293c": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.einforma.com/informacion-empresa/talleres-hermanos-vereda-quintanilla-sl",
+    "query": "CIF, domicilio, objeto social, cifra de negocio, empleados, estado concursal de TALLERES HERMANOS VEREDA QUINTANILLA SL"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "1ae727dfc0f611710419ee63": {
+   "op": "search",
+   "request": {
+    "query": "Vereda Quintanilla talleres contrato licitación noticias",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.latimes.com/delos/story/2026-09-02/ab-quintanilla-selena-suzette-abraham-marcella-family-lawsuit",
+      "title": "Quintanilla siblings feud over alleged lawsuit: ‘It comes from years’ - Los Angeles Times",
+      "snippet": "## On Tuesday, A.B. Quintanilla III, brother of the late singer Selena Quintanilla, claimed that there is a lawsuit involving Suzette Quintanilla Arriaga, as well as “facts and circumstances” related to their father, Abraham Quintanilla Jr. On Tuesday, A.B. Quintanilla III — brother of the late Tejana singer Selena Quintanilla — uploaded a statement to Instagram claiming that there is a lawsuit involving Suzette Quintanilla Arriaga, as well as “facts and circumstances” related to their father, Abraham Quintanilla Jr. According to the Latin Grammy-winning producer and songwriter, the lawsuit began a “few months ago,” but he shared that the circumstances surrounding the case have been simmering for years. “She was notified of a lawsuit related to her fiduciary duties, that is, her legal obligations to act with loyalty, transparency and in the best interests of those she was responsible to,” read the statement uploaded by A.B.",
+      "published_date": "Thu, 03 Sep 2026 02:55:53 GMT"
+     },
+     {
+      "url": "https://news4sanantonio.com/news/local/selena-quintanillas-father-abraham-quintanilla-jr-has-died-family-says-tejano-icon-faily",
+      "title": "Selena Quintanilla’s Father Abraham Quintanilla Jr. Has Died, Family Says - WOAI",
+      "snippet": "## Selena Quintanilla’s father Abraham Quintanilla Jr. has died, family says. Abraham Quintanilla Jr., the father of late Tejano music icon Selena Quintanilla, has died, according to a statement shared by his family on social media. CORPUS CHRISTI, Texas - Abraham Quintanilla Jr., the father of late Tejano music icon Selena Quintanilla, has died, according to a statement shared by his family on social media. Quintanilla Jr. was a musician, producer, and businessman who helped launch and assist Selena’s career. Following Selena’s murder in 1995, Quintanilla Jr. became the primary steward of her legacy. Selena Quintanilla’s father Abraham Quintanilla Jr. has died, family says. CORPUS CHRIST, Texas - Abraham Quintanilla Jr., the father of late Tejano music icon Selena Quintanilla, has died, according to a statement shared by his familyTwo dead in apparent murder-suicide in Stone Oak after witness sees gunman shoot himself. Selena Quintanilla’s father Abraham Quintanilla Jr. has died, family saysWrong-way driver killed in late-night crash, one other hospitalized in stable condition.",
+      "published_date": "Sat, 13 Dec 2025 15:08:56 GMT"
+     },
+     {
+      "url": "https://tejanonation.net/2026/09/01/ab-quintanilla-confirms-lawsuit-suzette-quintanilla/",
+      "title": "A.B. Quintanilla Confirms Lawsuit Against Sister Suzette as Reported $48 Million Selena Estate Dispute Rocks Quintanilla Family - Tejano Nation",
+      "snippet": "# A.B. Quintanilla Confirms Lawsuit Against Sister Suzette as Reported $48 Million Selena Estate Dispute Rocks Quintanilla Family. A.B. breaks his silence after journalist Javier Ceriani reports a multimillion-dollar legal battle involving Selena’s siblings, Q Productions and the management of the late Tejano icon’s legacy. A new legal dispute involving the family of Tejano icon **Selena Quintanilla-Pérez** is making headlines after her brother, **A.B. Quintanilla III**, confirmed that he is involved in an active lawsuit concerning his sister, **Suzette Quintanilla-Arriaga**, and circumstances surrounding their late father, **Abraham Quintanilla Jr.**. The confirmation comes after journalist and television personality **Javier Ceriani**, known for the entertainment program *Chisme No Like*, reported a **$48 million legal battle** between the siblings and made additional claims concerning Selena’s estate and the family company, **Q Productions**. According to reporting attributed to **Javier Ceriani**, A.B. Quintanilla has allegedly filed a **$48 million lawsuit against Suzette Quintanilla**.",
+      "published_date": "Tue, 01 Sep 2026 18:38:29 GMT"
+     },
+     {
+      "url": "https://www.nbcnews.com/news/latino/abraham-quintanilla-jr-father-tejano-icon-selena-dies-84-rcna249027",
+      "title": "Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 84 - NBC News",
+      "snippet": "# Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 84. Quintanilla Jr. was an executive producer on the 1997 film “Selena,” in which he was portrayed by Edward James Olmos. Abraham Quintanilla Jr., father of slain singer Selena Quintanilla Perez, has died at 86. Quintanilla Jr.’s death was announced Saturday on Instagram by his son, Abraham “A.B.” Quintanilla III. “Death is a very painful thing for a family, and Selena died at such a young age, she didn’t get to live her full life,” Quintanilla Jr. told NBC Latino in 2014. Quintanilla had his children learning music from a young age, so that they could perform together, with Selena as vocalist. Quintanilla Jr. spent hours coaching young Selena so that she could sing in Spanish. Following his daughter's death, Quintanilla Jr. turned to managing Selena's legacy. In his later years, Quintanilla Jr. was active running Q-Productions, a Latin music company, and overseeing the Selena Foundation, which helps underprivileged children.",
+      "published_date": "Sat, 13 Dec 2025 19:58:43 GMT"
+     },
+     {
+      "url": "https://www.nbcnews.com/news/latino/abraham-quintanilla-jr-father-tejano-icon-selena-dies-86-rcna249027",
+      "title": "Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 86 - NBC News",
+      "snippet": "# Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 86. Quintanilla Jr. was an executive producer on the 1997 film “Selena,” in which he was portrayed by Edward James Olmos. Abraham Quintanilla Jr., father of slain singer Selena Quintanilla Perez, has died at 86. Quintanilla Jr.’s death was announced Saturday on Instagram by his son, Abraham “A.B.” Quintanilla III. “Death is a very painful thing for a family, and Selena died at such a young age, she didn’t get to live her full life,” Quintanilla Jr. told NBC Latino in 2014. Quintanilla had his children learning music from a young age, so that they could perform together, with Selena as vocalist. Quintanilla Jr. spent hours coaching young Selena so that she could sing in Spanish. Following his daughter's death, Quintanilla Jr. turned to managing Selena's legacy. In his later years, Quintanilla Jr. was active running Q-Productions, a Latin music company, and overseeing the Selena Foundation, which helps underprivileged children.",
+      "published_date": "Sat, 13 Dec 2025 21:23:31 GMT"
+     },
+     {
+      "url": "https://www.espn.com/soccer/match/_/gameId/401871432/belgrano-cordoba-talleres-cordoba",
+      "title": "Talleres vs. Belgrano (May 10, 2026) Live Score - ESPN",
+      "snippet": "# Talleres v Belgrano. 2026 Argentine Liga Profesional de Fútbol, Apertura - Round of 16. Forward Matches: 15 Goals: 477. Midfielder Matches: 12 Assists: 34. Defender Matches: 16 Assists: 28. Forward Matches: 16 Assists: 49. | Belgrano (Córdoba) | 0 - 0 | Talleres (Córdoba) | Mar 15, 2026 | Argentine Liga Profesional de Fútbol |. | Talleres (Córdoba) | 0 - 0 | Belgrano (Córdoba) | Oct 5, 2025 | Argentine Liga Profesional de Fútbol |. | Belgrano (Córdoba) | 2 - 2 | Talleres (Córdoba) | Feb 24, 2024 | Argentine Copa de la Liga Profesional |. After River Plate presented a project to roof its Monumental Stadium, arch-rival Boca Juniors announced it will expand the capacity of La Bombonera in the stadium's biggest ever makeover. River Plate has announced a massive expansion of the Monumental Stadium, increasing its capacity to 101,000 spectators in a move that will make it one of the largest soccer venues in the world.",
+      "published_date": "Mon, 04 May 2026 13:54:10 GMT"
+     },
+     {
+      "url": "https://www.constructionnews.co.uk/contracts/ypo-names-99-contractors-on-5bn-major-works-framework-05-10-2026/",
+      "title": "YPO names 99 contractors on £5bn major works framework - Construction News",
+      "snippet": "# YPO names 99 contractors on £5bn major works framework. Public procurement body YPO has appointed 99 contractors, including tier ones such as Bam, Morgan Sindall and Wates, to a £5bn major works framework. Pagabo procured the National Framework for Major Works 2026 on behalf of YPO. The five-lot framework will cover construction and refurbishment projects worth at least £5m across the UK. Five contractors were appointed to the collaborative partner lot for work worth at least £5m. The collaborative partner lot carries a £1.25bn value including VAT, equivalent to about £1.04bn excluding VAT. Lot two, covering projects worth £5m to £15m, has 48 appointed suppliers. Lot three covers work worth £15m to £30m and has 32 contractors, with a £1.1bn VAT-inclusive value. Fifteen contractors were appointed to lot four, covering projects worth £30m to £60m. The lot is valued at £1.3bn including VAT, equivalent to about £1.08bn excluding VAT. Lot five covers projects worth more than £60m and includes 14 contractors.",
+      "published_date": "Mon, 05 Oct 2026 07:00:57 GMT"
+     },
+     {
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/selena-quintanilla-family-drama-escalates-171610539.html",
+      "title": "Selena Quintanilla family drama escalates: Suzette Quintanilla responds to A.B. Quintanilla’s lawsuit claims - Yahoo",
+      "snippet": "# Selena Quintanilla family drama escalates: Suzette Quintanilla responds to A.B. Quintanilla’s lawsuit claims. * The Quintanilla family dispute has become increasingly public, with Suzette, Marcella, and A.B. Quintanilla III issuing conflicting statements regarding a legal matter involving their late father, Abraham Quintanilla Jr. * Marcella and Suzette Quintanilla challenge A.B. Quintanilla III's claims of a lawsuit involving Suzette, stating that Suzette has not been served with any legal documents and questioning the existence of the alleged lawsuit. * Marcella and Suzette Quintanilla deny allegations of financial wrongdoing, including theft, and call on A.B. Quintanilla III to provide evidence if he is accusing Suzette of any misconduct. One day after **A.B. Quintanilla III** confirmed that a legal matter involves his sister **Suzette Quintanilla Arriaga** and circumstances connected to their late father, **Abraham Quintanilla Jr.**, **Selena Quintanilla**'s mother, **Marcella Quintanilla**, and sister Suzette issued a forceful joint statement challenging his account. * Selena Quintanilla's brother, A.B. Quintanilla III sues family: 'There is evidence'.",
+      "published_date": "Wed, 02 Sep 2026 17:16:10 GMT"
+     }
+    ]
+   }
+  },
+  "2343cf232277b72e08002281": {
+   "op": "search",
+   "request": {
+    "query": "INE Encuesta Anual de Comercio 2024 mantenimiento y reparación de vehículos de motor ingresos empresas",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.ine.es/dyngs/Prensa/EEESC2024.htm",
+      "title": "Nota de Prensa: Estadística Estructural de Empresas: Sector Comercio. Año 2024.",
+      "snippet": "Los grupos de actividad que más aumentaron su facturación fueron Mantenimiento y reparación de vehículos de motor (un 15,8%) y Comercio al por menor no realizado ni en establecimientos, ni en puestos de venta ni en mercadillos (un 13,0%). Por el contrario, el mayor descenso se dio en Otro comercio al por mayor especializado (-9,4%).\n\n## Productividad [...] En el caso de la Estadística Estructural de Empresas: Sector Comercio, la primera publicación de resultados con CNAE-2025 se realizará en 2027.\n\n## Nota metodológica\n\nLa Estadística Estructural de Empresas: Sector Comercio es una operación estadística de carácter estructural y periodicidad anual, dirigida a las empresas dedicadas al Comercio, que incluye la venta y reparación de vehículos de motor y motocicletas, el comercio al por mayor e intermediarios de comercio y el comercio al por menor. [...] El Comercio al por menor, excepto de vehículos de motor y motocicletas representó el 31,3% de la cifra de negocios del sector y el 54,7% del personal ocupado. Seis de cada 10 empresas del sector eran minoristas.\n\nResultados por divisiones de actividad. Año 2024\n\n## Resultados por grupos de actividad",
+      "published_date": null
+     },
+     {
+      "url": "https://www.ine.gob.cl/docs/default-source/acceso-informates/1.-encuesta-anual-de-comercio/encuesta-de-comercio.pdf?sfvrsn=6f1641e5_20",
+      "title": "1_ENCUESTA DE COMERCIO 2025",
+      "snippet": "Servicios de reparación y mantención de vehículos Otros servicios técnicos, incluyendo repuestos ocupados en el servicio (no incluye los declarados en B131) INGRESOS, CLIENTES Y ACTIVIDADES Esta encuesta debe ser llenada con los datos del balance tributario (8 columnas) o declaración de renta, y/o declaraciones juradas según la tributación de la empresa. [...] Servicios de reparación y mantención de vehículos Otros servicios técnicos, incluyendo repuestos ocupados en el servicio (no incluye los declarados en B131) INGRESOS, CLIENTES Y ACTIVIDADES Esta encuesta debe ser llenada con los datos del balance tributario (8 columnas) o declaración de renta, y/o declaraciones juradas según la tributación de la empresa. [...] INSTITUTO NACIONAL DE ESTADÍSTICAS ENCUESTA ANUAL DE COMERCIO AÑO 2025 El objetivo de esta encuesta es presentar cifras anuales, con diferentes niveles de desagregación, a nivel nacional, relativas a ingresos, costos, gastos, entre otras variables, relacionadas a la actividad de Comercio.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176902&menu=ultiDatos&idp=1254735576799",
+      "title": "INEbase / Servicios /Comercio /Estadística estructural de empresas: sector comercio / Últimos datos",
+      "snippet": "Inicio INEbase\n\n## Última Nota de prensa\n\nEstadística Estructural de Empresas: Sector Comercio. Año 2024 31 de marzo de 2026 [...] Últimos datos\n\nAño 2024 Publicado: 31/03/2026\n\nAcceso directo a ...\n\n Calendario de difusión\n\n## Tablas más consultadas\n\n Descarga ficheros Información tabla\n\n  Última modificación:\n  :   23/06/2017\n\n  Variables:\n\n  Periodo:\n\n   Principales indicadores según actividad principal (CNAE-2009 a 1, 2, 3 y 4 dígitos)\n Descarga ficheros Información tabla\n\n  Última modificación:\n  :   31/03/2026\n\n  Variables:\n\n  Periodo: [...] La cifra de negocios del Sector Comercio aumentó un 3,1% en 2024 y se situó en 1.044.477 millones de euros. La productividad del sector Comercio fue de 49.213 euros en 2024, con un incremento del 5,3% respecto al año anterior. Las comunidades autónomas con mayor participación en la cifra de negocios del Sector Comercio en 2024 fueron Comunidad de Madrid (con el 24,4% del total), Cataluña (19,4%) y Andalucía (13,0%).\n\n Notas de prensa anteriores",
+      "published_date": null
+     },
+     {
+      "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/comercio-interno/encuesta-anual-de-comercio-eac",
+      "title": "DANE - Encuesta Anual de Comercio (EAC)",
+      "snippet": "2024\") |   En 2024, del total de la producción bruta ($121,4 billones), la mayor participación la tuvo el comercio al por mayor con 59,5%, correspondientes a $72,2 billones, seguido por el comercio al por menor con una participación de 31,5% y un monto de $38,2 billones, y las empresas dedicadas a la venta de vehículos automotores, motocicletas, sus partes, piezas y accesorios con una participación del 9,0% de la producción bruta y un valor de $10,9 billones.  Información actualizada el 16 de [...] | Información 2024 ---    Del monto total de 569,9 billones de pesos de ventas en el sector comercio realizadas por las empresas objeto de estudio en 2024, el comercio al por mayor participó con el 57,8% de las ventas ($329,6 billones), seguido por el comercio al por menor con 31,8% ($181,3 billones) y el comercio de vehículos automotores, motocicletas, sus partes y piezas con 10,3% ($59,0 billones).    Gráfica Encuesta Anual de Comercio (EAC)  Fuente: DANE, EAC. \\: El personal ocupado directo [...] ocupado directo incluye socios sin remuneración, personal permanente, temporal directo y aprendices; no incluye personal contratado a través de empresas especializadas en el suministro de personal. pr: Cifras preliminares.   |  |  | Boletín técnico |  |  |  |  --- | | Evolución CIIU Rev 4 A.C. (total nacional) 2024\") | Estructura CIIU Rev 4 A.C. (total nacional) 2024\") |  |  |  |  --- | | Evolución CIIU Rev 4 A.C. (departamentos) 2024\") | Estructura CIIU Rev 4 A.C. (departamentos) 2024\") |   En",
+      "published_date": null
+     },
+     {
+      "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1063",
+      "title": "Mexico - Encuesta Anual de Comercio 2024. Serie 2018, Información 2023",
+      "snippet": "Creado el January 01, 2026   Última modificación January 01, 2026   Visitas a la página 20779   Descargar 430    Sitio Web de la operación estadística\")     metadata  DDI/XML   JSON\n\n Información del proyecto estadístico\n Diccionario de Datos\n Materiales de Referencia\n\n Información general\n Muestreo\n Recolección de Datos\n Procesamiento de Datos\n Indicadores de la Calidad/Evaluación de la Calidad\n Política de Acceso a los microdatos\n\nInformación general\n\n## Identificación [...] En virtud de que en el año 2024 se instrumentó la captación de los Censos Económicos y con la finalidad de simplificar la carga de trabajo a las y los informantes, y al mismo tiempo mantener la oferta estadística de la EAC correspondiente al año 2023, se retomó la información anualizada proveniente de la Encuesta Mensual de Empresas Comerciales (EMEC), referida al mismo año, así como los datos captados y liberados por los Censos Económicos disponibles a la fecha de realización del [...] Para cada dominio con diseño probabilístico la muestra en cada estrato se distribuye por el método Neyman, de acuerdo con la ponderación de personal ocupado o ingresos totales por estrato, según correspondió.  \n   \n   \n Selección de la muestra   \n   \n Las empresas se seleccionaron aleatoriamente, sin remplazo y de manera independiente para cada dominio- estrato.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "2fd75e07753c6a8a21690bda": {
+   "op": "search",
+   "request": {
+    "query": "Talleres Vereda Quintanilla España reparación vehículos",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://pt.moeveglobal.com/stfls/comercial/FICHEROS/red-talleres-vehiculos-industriales-espana.pdf",
+      "title": "[PDF] RED DE TALLERES DE VEHÍCULOS INDUSTRIALES EN ESPAÑA:",
+      "snippet": "P.I. ZAISA-AVDA. DE EUROPA, 16 20305 BEHOBIA-IRUN 943624193 MULTISERVICIO LA QUINTA RUEDA, S.L.\nAV. ELS MASSETS, POL. IND. 6 43719 BELLVEI 977667726 SERVIRUTA BENAVENTE CAÑADA REAL BERCIANA, 19 49600 BENAVENTE 980634129 RODEX 88, S.L.\nCTRA. MADRID, KM.262 49600 BENAVENTE 980631944 BASILIO PERAL, S.L CTRA. ORENSE KM. 0,300 49600 BENAVENTE 980630769 GARAJE RUFINO S.L.\nAVDA. FEDERICO SILVA, 157 49600 BENAVENTE 980630993 TALLER ELECTRICO MAROTO S.L. [...] CTRA. N-II, KM.591 -P.I. EL CONGOST 08760 MARTORELL 937737100 LAVADEROS EUROPA-MARTORELL AVDA. CONDE DE LLOBREGAT, S/N. CTRA. N-II, KM. 586.85 08760 MARTORELLL 937735439 NOMBRE DIRECCIÓN C.P.\nPOBLACIÓN TELÉFONO TALLERES LA PISTA, S.A.\nCTRA. ALICANTE, KM. 253,7 46470 MASSANASSA 961250887 EXTREMEÑA DE CAMIONES,S.A.L.\nPOL. EL PRADO, PARC. 36 06800 MERIDA 924371718 JUAN QUINTANA, S.L.\nSEVILLA, PARCELA R-43. POLÍGONO INDUSTRIAL EL PRADO 06800 MERIDA 924373256 EXTREDAF S.A.L. [...] PI. L´ILLA DE VALLS, C/IMPRESORS, N 43800 VALLS 977605239 TALLERES MECANICOS TABISA POL. IND. DE ZALAIN, S/N 31780 VERA DE BIDASOA 948630011 CENDON-OTERO, S.L.\nCTRA. CASTILLA, S/N 32600 VERIN 988410837 CENED SUSQUEDA, 12 - P.I. LES CASASSES 08500 VIC 931169946 TALLERS ARTAU, S.L.\nMARINADA, 20 URB. PLA DE LA FONT 17411 VIDRERES 972850323 NOMBRE DIRECCIÓN C.P.\nPOBLACIÓN TELÉFONO CAMION GRUP S.A.\nMAS FALGAS, 44-56- PLA D´ABASTAMENT 17180 VILABLAREIX 972406930 PNEUMATICS PERELLO, S.L.",
+      "published_date": null
+     },
+     {
+      "url": "https://talleresquintanasl.com",
+      "title": "Talleres Quintana SL | Taller de Reparaciones",
+      "snippet": "ISO 45001:2018 Seguridad y Salud en el trabajo\n\nMarcado CE UNE EN-1090-1:2009 + A1+2011 Estructura metálica de acero y aluminio Clase de ejecución 3 – Certificado nº: 1035-CPR-ES 126611\n\n## Homologaciones\n\nEstamos homologados en inoxidable, aluminio y acero industrial naval.\n\n Seguir\n\n¡No te pierdas ni un solo detalle!\n\nConecta con nosotros en Linkedin y sé parte de la comunidad de Talleres Quintana.\n\n## Partners\n\n## Formando el futuro [...] Jun 14, 2024\n\nUn evento en el que se disfrutó de conferencias y exposiciones En Talleres Quintana tuvimos el placer de participar en el evento anual de energía eólica en la ciudad de Bilbao. Allí pudimos ser partícipes de la exposición de los proyectos más innovadores que, además,...\n\n« Entradas más antiguas\n\n### Experticia centenaria en reparación industrial: soldadura, mecanizado y mecánica industrial.\n\n## Certificaciones\n\nSO 9001:2015 Calidad\n\nISO 14001:2015 Medio Ambiente [...] Centro colaborador en esta área desde 2020.\n Grado medio de Técnico en mantenimiento y control de la Maquinaria de Buques y Embarcaciones.\n\nTalleres Quintana SL\n\nGestionar consentimiento",
+      "published_date": null
+     },
+     {
+      "url": "https://www.facebook.com/groups/159830411470964/posts/2169276893859629",
+      "title": "En Quintana Auto Repair Seguimos trabajando duro para ...",
+      "snippet": "Cualquier tipo de reparación mecánica o eléctrica pueden cotizar sin ningún compromiso al 6164 0517 - WhatsApp, estamos para servirles. También ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://grupoquintana.es/direccion-y-transmision",
+      "title": "Dirección y Transmisión | Grupo Quintana",
+      "snippet": "Desde la reparación de bombas hidráulicas hasta la sustitución de ejes de transmisión, nuestro taller está preparado para cualquier intervención.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.eurotaller.com/talleres",
+      "title": "Talleres | EuroTaller | La Red de Talleres Más Grande del Mundo",
+      "snippet": "|  |  | Aviso de Cookies: | | aviso\\_cookie\\_visto | Propia | Técnica | Control de aparición y aceptación para el aviso de cookies | 30 días | | aceptacion\\_cookies\\_google | Propia | Técnica | Control de cookies de google analytics | 30 días | | aceptacion\\_cookies\\_hotjar | Propia | Técnica | Control cookies de hotjar | 30 días | | Cookies de sesión: | | cms\\_groupauto\\_session | Propia | Técnica | Almacenar un identificador único de sesión para el correcto funcionamiento del portal | 2 [...] Guardar y salir [...] en una cookie propia para que las conversiones se puedan atribuir fuera de la página de destino | 90 días | | Si desea obtener mas información acerca de las cookies usadas por Google Analytics, por favor acceda a esta dirección:  | |  |",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "381288515e9697f85d54a5b3": {
+   "op": "search",
+   "request": {
+    "query": "\"Hermanos Vereda Quintanilla\" sociedad limitada registro mercantil CIF",
+    "max_results": 8,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.iberinform.es/empresa/24693/construcciones-hermanos-quintana",
+      "title": "CONSTRUCCIONES HERMANOS QUINTANA SL (Inactiva)",
+      "snippet": "El CIF de la empresa es B07077092, y su naturaleza jurídica se describe como Sociedad Limitada. La información de Construcciones Hermanos Quintana Sl ha sido",
+      "published_date": null
+     },
+     {
+      "url": "https://infonif.economia3.com/ficha-empresa/explotaciones-hermanos-vera-sl",
+      "title": "EXPLOTACIONES HERMANOS VERA SL - NIF B35737634 - Infonif",
+      "snippet": "Actos publicados en el BORME de EXPLOTACIONES HERMANOS VERA SL con CIF B35737634 en el Registro Mercantil de LAS PALMAS. 22mayo de 2023. N° de acto 000231195",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/hermanos-quintana-perez",
+      "title": "Hermanos Quintana Perez SL (en Liquidacion) - eInforma",
+      "snippet": "El CIF de HERMANOS QUINTANA PEREZ SL (EN LIQUIDACION) es B35046960. Su categorización en el CNAE es 4752 - Comercio al por menor de ferretería, materiales de",
+      "published_date": null
+     },
+     {
+      "url": "https://www.expansion.com/directorio-empresas/explotaciones-hermanos-vera-sociedad-limitada_2692488_L65_35.html",
+      "title": "EXPLOTACIONES HERMANOS VERA SOCIEDAD LIMITADA",
+      "snippet": "Puedes consultar los de EXPLOTACIONES HERMANOS VERA SOCIEDAD LIMITADA, en YAIZA, LAS PALMAS. Conoce su facturación, sector de actividad, CIF y número de",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/boe/dias/2015/06/05/pdfs/BOE-A-2015-6258.pdf",
+      "title": "BOE-A-2015-6258.pdf",
+      "snippet": "27-01-2015 REGISTRO MERCANTIL DE BARCELONA B64029028 HERMANOS VERA 2005 SL 'EN CONSTITUCION' 26-01-2015 REGISTRO MERCANTIL DE BARCELONA B64029051 YUCOPA CONSTRUCCIONES Y OBRAS, SL 26-01-2015 REGISTRO MERCANTIL DE BARCELONA B25029356 BRISAR S.L.U. 30-01-2015 REGISTRO MERCANTIL DE LLEIDA B63029581 CONFERINOX, SLU 27-01-2015 REGISTRO MERCANTIL DE BARCELONA B63029821 TECNICAS DE SOBREELEVACION, SL 26-01-2015 REGISTRO MERCANTIL DE BARCELONA B62030085 KRIVDA LC GESTION INMOBILIARIA, SL 26-01-2015 [...] SL 27-01-2015 REGISTRO MERCANTIL DE BARCELONA B96984059 TRANSFERDAN 2002 SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B60984176 TEAM EMA, SL 27-01-2015 REGISTRO MERCANTIL DE BARCELONA B96984521 SABRIN TEXTIL, SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B96984554 FINCAS MONCA SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B64984594 GAVARNIE INNOVA S.L.U. 26-01-2015 REGISTRO MERCANTIL DE BARCELONA B62984679 VEREDA STYL, SL 27-01-2015 REGISTRO MERCANTIL DE BARCELONA B46985149 ESPRO_ESCUDOS [...] 20-01-2015 REGISTRO MERCANTIL DE LAS PALMAS B96975057 PROMOCIONES Y REST VICENTINAS SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B96975149 TERESA MONTAñANA SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B35975663 CALZADORRO BUENORRO,SL 22-01-2015 REGISTRO MERCANTIL DE LAS PALMAS B96975818 INSTALACIONES HERMANOS VERDU SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B96975842 NIKITA INVESTMENTS SL 30-10-2014 REGISTRO MERCANTIL DE VALENCIA B60976370 VICO LOPEZ SERVEIS I ADMINISTRACIO, SL 27-01-2015",
+      "published_date": null
+     },
+     {
+      "url": "https://www.hacienda.gob.es/BoletinesHacienda/Boletines/2020/69243.pdf",
+      "title": "Disposición 10524 del BOE núm. 243 de 2020",
+      "snippet": "AUTOS VEREDA SL 10-07-2020 REGISTRO MERCANTIL DE MURCIA B45420981 CERRAJERIA HERCU SL 23-06-2020 REGISTRO MERCANTIL DE TOLEDO B57421158 GREMIO METALURGICO 2006 SL 10-07-2020 REGISTRO MERCANTIL DE MALLORCA B63421291 ZAKRUM IMPORT & EXPORT SL 29-06-2020 REGISTRO MERCANTIL DE BARCELONA B35421213 INSTALADORES DUARTE DE LANZAROTE SL 18-06-2020 REGISTRO MERCANTIL DE LANZAROTE B59421230 LONG TRANSPORT SL 30-06-2020 REGISTRO MERCANTIL DE BARCELONA F18421503 SERVI-COMIDAS SOC COOP ANDALUZA 04-06-2020 [...] GIRIBETS SA 30-06-2020 REGISTRO MERCANTIL DE BARCELONA BOLETÍN OFICIAL DEL ESTADO Núm. 243 Viernes 11 de septiembre de 2020 Sec. III. Pág. 76319 cve: BOE-A-2020-10524 Verificable en  NIF Razón social Fecha del acuerdo Registro público de inscripción B30420624 INVERSIONES IM-D SL 24-07-2020 REGISTRO MERCANTIL DE MURCIA B43420769 SANEAMIENTOS Y ENCOFRADOS SL 04-06-2020 REGISTRO MERCANTIL DE TARRAGONA B03420783 BALLERINE CALZATURA SL 05-06-2020 REGISTRO MERCANTIL DE ALICANTE B30420954 AUTOS VEREDA [...] 03-06-2020 REGISTRO MERCANTIL DE LA CORUÑA A43022367 ROCA INDUSTRIA DEL PAPEL SA 04-06-2020 REGISTRO MERCANTIL DE TARRAGONA F45022340 CRUZ DE TOLEDO S COOP DE CLM 23-06-2020 REGISTRO MERCANTIL DE TOLEDO F02022309 COOP MADERERA EL ARGUELLITE SOCIEDAD COOP LTDA 23-06-2020 REGISTRO MERCANTIL DE ALBACETE A38022364 EL HOGAR INSULAR SA 29-06-2020 REGISTRO MERCANTIL DE TENERIFE A44022465 MURRIA HERMANOS SA 06-07-2020 REGISTRO MERCANTIL DE TERUEL A32022485 ARTE Y PIEDRA SA 01-06-2020 REGISTRO MERCANTIL",
+      "published_date": null
+     },
+     {
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&inquiryDirectionType=CurrentList&searchTerm=VEREE%2C+INC.&searchNameOrder=VERED+J661090&ListNameOrder=VERED+J661090",
+      "title": "Entity Name List - Sunbiz - Division of Corporations",
+      "snippet": "Entity Name List ; VEREDA HOLDINGS, INC. P25000038126, Active ; VEREDA IMPORT EXPORT LLC, L02000023972, INACT ; VEREDA INVESTMENTS, LLC, L15000147046, Active.",
+      "published_date": null
+     },
+     {
+      "url": "https://bibliotecadigital.ccb.org.co/bitstreams/a3fd99b8-01cc-4ff6-b955-22a14a1769bf/download",
+      "title": "DSpace",
+      "snippet": "Logotipo del repositorio\n\nBiblioteca Digital CCB\n\n### Descargando (5401)+junio+21+de+2019+publicado+25+de+junio+de+2019.pdf...",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "65fb530aa24ab99767b8d75c": {
+   "op": "search",
+   "request": {
+    "query": "\"Talleres Hermanos Vereda Quintanilla\" SL",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.facebook.com/impressarepuestos/videos/te-recomendamos-taller-castillo-hermanos-/1001422211024256",
+      "title": "Dale mantenimiento a tu vehículo en Taller Castillo ...",
+      "snippet": "Dale mantenimiento a tu vehículo en Taller Castillo Hermanos y evita gastos mayores en el futuro ‍ El taller te ofrece: Mecánica",
+      "published_date": null
+     },
+     {
+      "url": "https://lb.kompass.com/en/c/talleres-hermanos-hernandez-torrecillas-s-l/es990001970724",
+      "title": "Talleres Hermanos Hernandez Torrecillas, S.l. - to SANT BOI ...",
+      "snippet": "TALLERES HERMANOS HERNANDEZ TORRECILLAS, S.L. (Motor vehicle maintenance and repair services,SANT BOI DE LLOBREGAT). Service •. 08830 SANT BOI DE LLOBREGAT",
+      "published_date": null
+     },
+     {
+      "url": "https://www.tallerhermanosbellido.es/en/taller-hermanos-bellido",
+      "title": "Confidence and experience under the hood",
+      "snippet": "At Taller Hermanos Bellido, we've been passionate about vehicle maintenance ... taller.hermanos.bellido@gmail.com. Monday to Friday: 7 am - 15 pm. Legal",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=qb5OeKZe69Q",
+      "title": "Hermanos Valenzuela - Todas Las Veredas",
+      "snippet": "Los Hermanos Valenzuela - Cuando ya no estes aquí. Tierra Caliente Music · 668K views ; Carlos Santana DARED Dolly Parton to Sing Black Magic",
+      "published_date": null
+     },
+     {
+      "url": "https://hermanosrosado.company.site",
+      "title": "Not available",
+      "snippet": "The website is not available.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "6800438902e38d5e715cf115": {
+   "op": "search",
+   "request": {
+    "query": "\"Vereda Quintanilla\" BORME acuerdo nombramiento administrador",
+    "max_results": 8,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.empresia.es/empresa/vereda-consulta",
+      "title": "VEREDA CONSULTA SL - Informe de la empresa",
+      "snippet": "Fuente: Boletín Oficial del Registro Mercantil    \n  Fecha inscripción: 06/07/2026. Núm. 328128. S 8, H M 891734, I/A 1\n\n  ### Nombramientos.\n\n  Con fecha 6 de julio de 2026 se inscribe en el Registro Mercantil el nombramiento de Moreno Fernandez Silvia Maria como Administrador Único de la sociedad.\n\n  Fuente: Boletín Oficial del Registro Mercantil    \n  Fecha inscripción: 06/07/2026. Núm. 328128. S 8, H M 891734, I/A 1\n\nVEREDA CONSULTA SL inscrita en el Registro Mercantil de Madrid. [...] capital social de la empresa es de 3.000,00 euros.\n\nCREAR CUENTA GRATIS\n\nCrea una cuenta gratuita en empresia y realiza seguimiento de las empresas que te interesan.  \n  \n Registrar cuenta\n\nAxesor.es\n\nRESUMEN BORME\n\n Nombramientos de cargos (934)\n Constituciones de sociedad (416)\n Ampliaciones de capital (89)\n Situación concursal. (10)\n Reducciones de capital (18)\n Revocaciones de cargos (78)\n Extinciones de sociedad (64)\n\nAxesor.es\n\nVOLVER A...\n\n VEREDA CONSULTA SL\n\nLogin [...] Fecha constitución\n\n22/06/2026\n\nAntigüedad\n\nun mes\n\nCapital social\n\n3.000,00 €\n\nVentas\n\n-\n\nRegistro\n\nMadrid\n\nÚltimas cuentas depositadas\n\n-\n\nÓrgano administración\n\nAdministrador único\n\nInforme avanzado en Axesor\n\n  \n\n## Cargos y representantes\n\n| Entidad | Relación | Entidad/Relación | Desde | Hasta |\n ---  --- \n| Moreno Fernandez Silvia Maria | Adm. Unico | Moreno Fernandez Silvia Maria Adm. Unico | 06/07/2026 |\n\n## Anuncios en boletines oficiales",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-28",
+      "title": "BORME-A-2026-149-28 MADRID",
+      "snippet": "##### 365160 - SMART GENESIS REVOLUTION SL.\n\nNombramientos. Apo.Sol.: FERNANDEZ IGLESIAS MARIA SUSANA;QUINTANILLA ALFARAZ HECTOR VICENTE. Datos registrales. S 8 , H M 894388, I/A 2 (29.07.26).\n\n##### 365161 - RUNNING IN TOKYO SL.\n\nNombramientos. Apoderado: QIAN HENGRONG. Datos registrales. S 8 , H M 746521, I/A 2 (29.07.26).\n\n##### 365162 - INFINITUM CAPACITY TECHNOLOGIES SL. [...] Ceses/Dimisiones. Adm. Unico: NUÑEZ MARTIN IGNACIO. Nombramientos. SecreNoConsj: MARTINEZ ALBERCA BERNARDO. Consejero: LOPEZ GALVEZ JOSE JESUS;NUÑEZ MARTIN IGNACIO;CASTELLO PASCUAL MERCEDES. Presidente: LOPEZ GALVEZ JOSE JESUS. Ampliación de capital. Capital: 30.520,92 Euros. Resultante Suscrito: 50.560,92 Euros. Otros conceptos: Cambio del Organo de Administración: Administrador único a Consejo de administración. Datos registrales. S 8 , H M 489264, I/A 7 (29.07.26). [...] Ceses/Dimisiones. Consejero: MUÑOZ SANCHEZ FRANCISCO JOSE;MUÑOZ SANCHEZ MARIA GEMA;MUÑOZ SANCHEZ JESUS MARCELO;MUÑOZ SANCHEZ LUIS ALFONSO. Presidente: MUÑOZ SANCHEZ FRANCISCO JOSE. Secretario: MUÑOZ SANCHEZ LUIS ALFONSO. Nombramientos. Representan: MUÑOZ SANCHEZ LUIS ALFONSO. Adm. Unico: MARCELO MUÑOZ E HIJOS SL. Otros conceptos: Cambio del Organo de Administración: Consejo de administración a Administrador único. Datos registrales. S 8 , H M 839047, I/A 4 (29.07.26).",
+      "published_date": null
+     },
+     {
+      "url": "https://empresia.es/persona/ariztimuno-quintanilla-gerardo",
+      "title": "GERARDO ARIZTIMUÑO QUINTANILLA - Cargos en empresas",
+      "snippet": "## Anuncios de nombramientos y ceses\n\nCronología de publicaciones en el BORME sobre alteración de cargos para el directivo/s Gerardo Ariztimuño Quintanilla.\n\n### Nombramientos.\n\n### Revocaciones.\n\nPublicación en el BORME de los siguientes revocaciones: [...] Ir a inicio - empresia.es\n\n# Gerardo Ariztimuño Quintanilla\n\nInformación mercantil publicada en el Boletín Oficial del Registro Mercantil sobre nombreamientos y ceses en empresas de Gerardo Ariztimuño Quintanilla\n\n## Cargos directivos en empresas\n\nListado de nombramientos y ceses de cargos coincidentes con la denominación Gerardo Ariztimuño Quintanilla publicados en la edición digital del BORME. [...] | BERNAGOITIA INMUEBLES SL | Secr. | BERNAGOITIA INMUEBLES SL Secr. | 27/12/2023 |  |\n| BERNAGOITIA INMUEBLES SL | Adm. Unico | BERNAGOITIA INMUEBLES SL Adm. Unico |  | 27/12/2023 |\n| GRUPO CATALANA OCCIDENTE SA | Apod. | GRUPO CATALANA OCCIDENTE SA Apod. |  | 07/10/2022 |\n| G. ARIZTIMUÑO Y ASOCIADOS SL | Liquidador | G. ARIZTIMUÑO Y ASOCIADOS SL Liquidador | 10/08/2022 | 10/08/2022 |\n| G. ARIZTIMUÑO Y ASOCIADOS SL | Adm. Unico | G. ARIZTIMUÑO Y ASOCIADOS SL Adm. Unico |  | 10/08/2022 |",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-139-09",
+      "title": "BORME-A-2026-139-09 BURGOS",
+      "snippet": "Cambio del Organo de Administración: Administradores mancomunados a Administrador único. Nombramiento de administradores. Administrador Concursal.",
+      "published_date": null
+     },
+     {
+      "url": "https://anuncios-oficiales.es/buscar-empresas-borme/empresa/el-leon-de-el-espanol-publicaciones-sa",
+      "title": "EL LEON DE EL ESPAÑOL PUBLICACIONES SA ➡️ NIF A87115226 - Datos BORME",
+      "snippet": "Nombramientos. Consejero: SALVADOR PANIELLO JAVIER. Otros conceptos: Ratificado el nombramiento por cooptación de Don Javier Salvador Paniello como Consejero de la Sociedad que fue acordado por el Consejo de fecha catorce de Diciembre de dos mil dieciseis. Datos registrales. T 33349 , F 175, S 8, H M 588746, I/A 12 ( 5.10.17).\n\nVer PDF original →\n\n31 mar 2017\n\nNombramientos; Ceses/Dimisiones §A [...] Ver PDF original →\n\n28 ene 2015\n\nNombramientos; Ceses/Dimisiones; Otros conceptos §A\n\nCeses/Dimisiones. Adm. Unico: RAMIREZ FERNANDEZ MARIA. Nombramientos. Adm. Solid.: RAMIREZ CODINA PEDRO JOSE;RAMIREZ FERNANDEZ MARIA. Otros conceptos: Cambio del Organo de Administración: Administrador único a Administradores solidarios. Datos registrales. T 32704 , F 181, S 8, H M 588746, I/A 3 (20.01.15).\n\nVer PDF original →\n\n04 dic 2014\n\nModificaciones estatutarias; Cambio de domicilio social §A [...] Nombramientos. Auditor: BNFIX AUDIT AUDITORES SLP. Consejero: FERNANDEZ DIAZ LUCAS. Otros conceptos: RATIFICADO EL NOMBRAMIENTO POR COOPTACION COMO CONSEJERA DE DOÑA TERESA ARSUAGA ACASO, DNI 51410180M, DESIGNANDOLE POR PLAZO DE 5 AÑOS A CONTAR DESDE EL ACUERDO DE RATIFICACION, 28 DE JUNIO DE 2023. RATIFICADO EL NOMBRAMIENTO POR COOPTACION COMO CONSEJERA DE DOÑA EVA MOLL DE ALBA MENDOZA, DNI 42871692Z. DESIGNANDOLE POR PLAZO DE 5 AÑOS A CONTAR DESDE EL ACUERDO DE RATIFICACION, 28 DE JUNIO DE",
+      "published_date": null
+     },
+     {
+      "url": "https://www.facebook.com/radioespinosamerindades/posts/-vivir-en-tobalina-pedir%C3%A1-dejar-sin-efecto-el-nombramiento-provisional-del-encar/1730990065381109",
+      "title": "🔴 Vivir en Tobalina pedirá dejar sin efecto el ...",
+      "snippet": "Vivir en Tobalina pedirá dejar sin efecto el nombramiento provisional del encargado. Según la querella, esto constituye una infracción",
+      "published_date": null
+     },
+     {
+      "url": "https://www.davidrumsey.com/luna/servlet/s/876saj",
+      "title": "https://www.davidrumsey.com/luna/servlet/s/876saj",
+      "snippet": "No information is available for this page.Learn why",
+      "published_date": null
+     },
+     {
+      "url": "https://seceduccol-my.sharepoint.com/:w:/g/personal/publicaciones_web_secolima_gob_mx/EeUVib8YEKhJt3wiZAL9EW0BaKMcB-dU2IKu5DQJJtexBQ?e=sp2yOe",
+      "title": "https://seceduccol-my.sharepoint.com/:w:/g/persona...",
+      "snippet": "No information is available for this page.Learn why",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "697cbf8a48d20e5f9808461b": {
+   "op": "search",
+   "request": {
+    "query": "\"Vereda Quintanilla\" Talleres Hermanos sociedad limitada registro mercantil CNAE 45",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.iberinform.es/empresa/640445/talleres-hermanos-villaverde",
+      "title": "Talleres Hermanos Villaverde Sl",
+      "snippet": "Siguiendo la clasificación del CNAE, Talleres Hermanos Villaverde Sl se dedica a la actividad clasificada como Reparación Y Mantenimiento De Ordenadores, ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://empresite.eleconomista.es/TALLERES-HERMANOS-PINA.html",
+      "title": "Talleres Hermanos Pina Sociedad Limitada. - CIF y dirección",
+      "snippet": "La sociedad informa que su actividad es fabricación de remolques y volquetes así como todo tipo de carrocerias para vehículos. La empresa está registrada como ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://talleresquintanasl.com/en/quienes-somos",
+      "title": "Quiénes somos | Talleres Quintana SL",
+      "snippet": "ready to launch the second generation of Talleres Quintana, coinciding almost exactly with the company's 45th anniversary. [...] In 1958, Nicolás Quintana left the company and began a journey of work in large local, national and foreign companies, accumulating experience and knowledge.\n\n## Second generation – Barranco de Jagua – 45th Anniversary – Santa Cruz de Tenerife [...] In 1926, Francisco Quintana Pérez joined the brothers' company. Until then, he had worked as a machinist on the barges (steam engines) owned by the Cory firm, which carried out port traffic.\n\nIn 1928, the youngest of the brothers, Santiago, joined the company. Until then, he had worked as a lathe operator at Puma, a company involved in the construction of the South Pier.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2023/09/19/pdfs/BORME-A-2023-179-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 179 de 2023",
+      "snippet": "Datos registrales. T 44033 , F 38, S 8, H M 776655, I/A 5 (12.09.23).\n406093 - NEUMATICOS EAGLE F1 SL.\nConstitución. Comienzo de operaciones: 2.02.23. Objeto social: a.- Mantenimiento y reparación de vehículos de motor, que se encuentran incluida dentro del código 4520 del CNAE. b.- Comercio al por menor de repuestos y accesorios de vehículos de motor, que se encuentra incluido dentro del código 4532 del CNAE. Domicilio: C/ GALILEO 36 - BAJO B (MADRID). Capital: 5.000,00 Euros. [...] Nombramientos. Apo.Sol.: EDWARDS RENARD JAVIER;HENRIQUEZ ALVARADO IGNACIO;QUINTANA CASTILLO CAMILA.\nBOLETÍN OFICIAL DEL REGISTRO MERCANTIL Núm. 179 Martes 19 de septiembre de 2023 Pág. 43296 cve: BORME-A-2023-179-28 Verificable en  Datos registrales. T 35232 , F 218, S 8, H M 53865, I/A 43 (12.09.23).\n405824 - ENTREBOTONES SOCIEDAD LIMITADA.\nCambio de domicilio social. PLAZA DOCTOR LOZANO 2 - BAJO (MADRID). Datos registrales. T 44731 , F 92, S 8, H M 787686, I/A 2 (12.09.23). [...] 405789 - L CAMPILLOS HERMANOS SA EN LIQUIDACION.\nCeses/Dimisiones. Adm. Unico: CAMPILLOS GOMEZ JOSE LUIS. Nombramientos. Liquidador: CAMPILLOS GOMEZ JOSE LUIS.\nDisolución. Voluntaria. Datos registrales. T 1104 , F 217, S 8, H M 21052, I/A 13 (12.09.23).\n405790 - IGOLI FUNDICION SL.\nSociedad unipersonal. Cambio de identidad del socio único: GALARDO LUCIANA FLORENCIA. Ceses/Dimisiones. Adm.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.facebook.com/ElUniversalOnline/posts/-empresas-ligadas-a-clan-taddei-tambi%C3%A9n-recibieron-contratos-de-talleres-gr%C3%A1fico/1636730791822315",
+      "title": "💰 Empresas ligadas a Clan Taddei también recibieron ...",
+      "snippet": "Empresas ligadas a Clan Taddei también recibieron contratos de Talleres Gráficos; suman 278 mdp.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "69933070cd981d46b2e6c424": {
+   "op": "search",
+   "request": {
+    "query": "Talleres Hermanos Vereda Quintanilla SL facturación empleados cuentas anuales",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.facebook.com/NoticiasCaracol/posts/esto-se-sabe-entretenimiento-l-hermanos-de-selena-quintanilla-enfrentan-millonar/1637481038419666",
+      "title": "Noticias Caracol",
+      "snippet": "QUINTANILLA DEMANDA A SU HERMANA SUZETTE POR MÁS DE 1 MILLÓN DE DÓLARES! El conflicto dentro de la familia Quintanilla llegó a los tribunales.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=kGZqWrZY41M",
+      "title": "CH En las Cachas - LOS DE LA VEREDA |Video Oficial|",
+      "snippet": "DE LA VEREDA |Video Oficial|. Omar López Los De La Vereda -El Dobel- (VIDEO OFICIAL) Omar López•9.6K views 2:57",
+      "published_date": null
+     },
+     {
+      "url": "https://open.spotify.com/intl-es/album/4N0ZXpu7xBbqxQurGBler6",
+      "title": "Escucha Duelo de Hermanos - Álbum de Beto Quintanilla",
+      "snippet": "Escucha Duelo de Hermanos en Spotify. Beto Quintanilla · Álbum · 2005 · 16 canciones.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=RWMXmkQ3pE0",
+      "title": "Informes de la Dea",
+      "snippet": "Provided to YouTube by The Orchard Enterprises Informes de la Dea · Beto Quintanilla · Chuy Quintanilla Silencio de Muerte ℗ 2005",
+      "published_date": null
+     },
+     {
+      "url": "https://quizlet.com/486097663/1-vistas-2-chapter-8-40-84-online-activity-repaso-superlativessuperlatives-84-dr-martinez-flash-cards",
+      "title": "1. Vistas 2, Chapter 8, (40) 8.4-Online Activity, Repaso ...",
+      "snippet": "Somos tres hermanos: tengo dos hermanos mayores y yo soy ______ (joven). 2. Enrique es ______(viejo) de su grupo de amigos.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "70a1af1e9cdaa4c150e31535": {
+   "op": "search",
+   "request": {
+    "query": "\"Vereda Quintanilla\" sociedad limitada einforma axesor CIF",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.einforma.com/informacion-empresa/finca-vereda",
+      "title": "Finca La Vereda Sociedad Limitada: telfono, CIF y direccin",
+      "snippet": "Title: Finca La Vereda Sociedad Limitada: telfono, CIF y direccin\n* Directorio Empresas Actividad CNAE | Directorio Empresas por Provincias > Datos generales de FINCA LA VEREDA SOCIEDAD LIMITADA. # FINCA LA VEREDA SOCIEDAD LIMITADA. * Datos Generales; \"Datos Generales de FINCA LA VEREDA SOCIEDAD LIMITADA.\"). ## Datos Generales de **FINCA LA VEREDA SOCIEDAD LIMITADA.**. | Dirección y teléfono de FINCA LA VEREDA SOCIEDAD LIMITADA. | Ver el Informe ampliado de FINCA LA VEREDA SOCIEDAD LIMITADA. Regístrate en eInforma y te regalamos el Informe Ampliado de esta empresa  Ver Informe Ampliado de FINCA LA VEREDA SOCIEDAD LIMITADA. Regístrate en eInforma y te regalamos el Informe Ampliado de esta empresa Ver el Informe Ampliado |. | Resumen identificativo:   **El CIF de FINCA LA VEREDA SOCIEDAD LIMITADA. es B13575642.**  El día 24/12/2014 se formó la empresa **FINCA LA VEREDA SOCIEDAD LIMITADA.** con la finalidad de a. Está dentro de la categoría CNAE 0161 - Actividades de apoyo a la agricultura. La empresa **FINCA LA VEREDA SOCIEDAD LIMITADA.** se encuentra en la clasificación SIC correspondiente a la actividad 07210000. El número de actos publicados en el BORME sobre esta empresa es de 2 y figura en el Registro Mercantil de Ciudad Real. Si está interesado en conocer más datos de la empresa FINCA LA VEREDA SOCIEDAD LIMITADA. puede acceder inmediatamente a este Informe ampliado; \"Acceder al Informe Ampliado de FINCA LA VEREDA SOCIEDAD LIMITADA.\") de FINCA LA VEREDA SOCIEDAD LIMITADA. | Información de FINCA LA VEREDA SOCIEDAD LIMITADA. | Denominación | FINCA LA VEREDA SOCIEDAD LIMITADA. | Acceda al Informe ampliado de esta empresa:  Obtener Informe de FINCA LA VEREDA SOCIEDAD...;) |. ## Datos Comerciales de **FINCA LA VEREDA SOCIEDAD LIMITADA.**. está inscrita en la actividad CNAE \"0161 - Actividades de apoyo a la agricultura\". o del sector, acceda gratis al informe ampliado de la empresa FINCA LA VEREDA SOCIEDAD LIMITADA.. Obtener Informe de FINCA LA VEREDA SOCIEDAD...;). ## Riesgo de **FINCA LA VEREDA SOCIEDAD LIMITADA.**. Datos del Score de Liquidez de FINCA LA VEREDA SOCIEDAD LIMITADA. ## BORME de FINCA LA VEREDA SOCIEDAD LIMITADA. ## Empresas similares a **FINCA LA VEREDA SOCIEDAD LIMITADA.** en MEMBRILLA. ### ¿Cuál es el CIF de FINCA LA VEREDA SOCIEDAD LIMITADA.? FINCA LA VEREDA SOCIEDAD LIMITADA.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/vereda-home",
+      "title": "Vereda Home Sociedad Limitada: telfono, CIF y direccin",
+      "snippet": "Title: Vereda Home Sociedad Limitada: telfono, CIF y direccin\n* Directorio Empresas Actividad CNAE | Directorio Empresas por Provincias > Datos generales de VEREDA HOME SOCIEDAD LIMITADA. # VEREDA HOME SOCIEDAD LIMITADA. * Datos Generales; \"Datos Generales de VEREDA HOME SOCIEDAD LIMITADA.\"). ## Datos Generales de **VEREDA HOME SOCIEDAD LIMITADA.**. | Dirección y teléfono de VEREDA HOME SOCIEDAD LIMITADA. | Ver el Informe ampliado de VEREDA HOME SOCIEDAD LIMITADA. Regístrate en eInforma y te regalamos el Informe Ampliado de esta empresa  Ver Informe Ampliado de VEREDA HOME SOCIEDAD LIMITADA. Regístrate en eInforma y te regalamos el Informe Ampliado de esta empresa Ver el Informe Ampliado |. | Resumen identificativo:   **El CIF de VEREDA HOME SOCIEDAD LIMITADA. es B88691589.**  Construcción de edificios residenciales es el propósito final de la empresa **VEREDA HOME SOCIEDAD LIMITADA.**, dada de alta el día 06/05/2026. Su CNAE correspondiente es 4121 - Construcción de edificios residenciales. Los digitos correspondientes al número SIC de **VEREDA HOME SOCIEDAD LIMITADA.** son 1522. **VEREDA HOME SOCIEDAD LIMITADA.** está dada de alta en el Registro Mercantil de Jaén y tiene 2 actos publicados en el BORME. Si está interesado en conocer más datos de la empresa VEREDA HOME SOCIEDAD LIMITADA. puede acceder inmediatamente a este Informe ampliado; \"Acceder al Informe Ampliado de VEREDA HOME SOCIEDAD LIMITADA.\") de VEREDA HOME SOCIEDAD LIMITADA. La última actualización del informe de empresa se ha realizado el 13/05/2026. | Información de VEREDA HOME SOCIEDAD LIMITADA. | Denominación | VEREDA HOME SOCIEDAD LIMITADA. | Acceda al Informe ampliado de esta empresa:  Obtener Informe de VEREDA HOME SOCIEDAD LIM...;) |. Identifique y descargue listados de empresas gemelas de VEREDA HOME SOCIEDAD LIMITADA., para conocer su competencia y encontrar clientes aplicando los filtros a medida que necesite. ## Datos Comerciales de **VEREDA HOME SOCIEDAD LIMITADA.**. está inscrita en la actividad CNAE \"4121 - Construcción de edificios residenciales\". Si quieres conocer más información comercial de VEREDA HOME SOCIEDAD LIMITADA. o del sector, acceda gratis al informe ampliado de la empresa VEREDA HOME SOCIEDAD LIMITADA.. ## Riesgo de **VEREDA HOME SOCIEDAD LIMITADA.**. Datos del Score de Liquidez de VEREDA HOME SOCIEDAD LIMITADA. ## BORME de VEREDA HOME SOCIEDAD LIMITADA. ## Empresas similares a **VEREDA HOME SOCIEDAD LIMITADA.** en JAEN. ### ¿Cuál es el CIF de VEREDA HOME SOCIEDAD LIMITADA.?",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/FBTnVlOPHNCQ",
+      "title": "einforma",
+      "snippet": "# eInforma\nID: FBTnVlOPHNCQ\nWebsite: www.einforma.com\nHeadquarters: Alcobendas, Madrid, Spain\nLinkedIn: www.linkedin.com/company/einforma · 977 followers\nIndustry: Financial Services\nIndustry codes: SIC 87, 874, NAICS 54, 541\nCompany type: Privately Held\nFounded: 2001\nSocial profiles: www.facebook.com/informadb, www.twitter.com/einforma, www.crunchbase.com/organization/einforma, www.youtube.com/user/informamkt\nEmail: clientes@einforma.com\nPhone: 900 10 30 20 [...] Phone: 900 10 30 20\nDescription: eInforma es una marca de INFORMA D&B S.A, líder en el mercado de información sobre empresas españolas, y pertenece al GRUPO CESCE. INFORMA fue la primera compañía de toda Europa en suministrar información comercial y financiera a través de Internet. Prueba gratis nuestros servicios de información de empresas en www.einforma.com [...] ## Similar companies\n- sharingtechnology\n- ims corporate\n- kelly scott madison\n- amcom",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/w0pAypARqsF5",
+      "title": "axesor",
+      "snippet": "# Experian | axesor\nID: w0pAypARqsF5\nWebsite: www.axesor.es\nLegal name: AXESOR CONOCER PARA DECIDIR S.A.\nHeadquarters: Granada, Andalusia, Spain\nLinkedIn: www.linkedin.com/company/axesor · 17,960 followers\nIndustry: Information Services\nCompany type: Privately Held\nFounded: 1996\nSocial profiles: www.facebook.com/axesor, www.twitter.com/axesor, www.crunchbase.com/organization/axesor-marketing-intelligence, www.youtube.com/channel/uct-mu2lmdi3vpai3czom3bg, www.youtube.com/@axesor [...] Email: contacto@axesor.es\nPhone: +34-902101033, 958010168, 958011480\nDescription: Axesor is a company that provides information and services for Spanish and foreign companies. [...] ## Financials\n- Annual revenue: 16.45M EUR\n- Y, 2020: revenue 16.45M gross profit 14.55M EBIT 1.14M net income 977.07K EUR\n- Y, 2019: revenue 16.23M gross profit 14.40M EBIT 1.56M net income 1.21M EUR\n- Y, 2018: revenue 15.49M gross profit 13.50M EBIT 1.49M net income 1.17M EUR\n\n## Funding\n- Rounds: 1\n- Total raised: 29.22M USD\n- Investors: Santander, McKinsey & Company, Capital Z Partners\n- Last round: Venture Round 2000-08-15 29.22M USD\n- Venture Round 2000-08-15 29.22M USD",
+      "published_date": null
+     },
+     {
+      "url": "https://www.axesor.es/Informes-Empresas/1251338/COINFER_SOCIEDAD_COOPERATIVA_LIMITADA.html",
+      "title": "Coinfer Sociedad Cooperativa Limitada: Teléfono, CIF y Dirección | Axesor",
+      "snippet": "Title: Coinfer Sociedad Cooperativa Limitada: Teléfono, CIF y Dirección | Axesor\nRegístrese gratis y consiga 1 Perfil Comercial de esta empresa de regalo. # Coinfer Sociedad Cooperativa Limitada, Valencia. ## Información General de Coinfer Sociedad Cooperativa Limitada. | Nombre | Coinfer Sociedad Cooperativa Limitada |. \"Somos clientes de Axesor desde hace más de 10 años y estamos muy satisfechos con el servicio prestado. El hecho de poder contar en todo momento con información actualizada sobre nuestros clientes, nos permite anticiparnos a situaciones de morosidad y evitar impagados.\". \"La interfaz es intuitiva y la información que se obtiene está actualizada con notificaciones automáticas. ## Informes recomendados sobre Coinfer Sociedad Cooperativa Limitada. Información comercial, mercantil y financiera.Scoring, probabilidad de impago y Capacidad Máxima de Solvencia.Extracto de las cuentas anuales e impagos. ## Resumen general de Coinfer Sociedad Cooperativa Limitada. **Coinfer Sociedad Cooperativa Limitada** es una **empresa** constituida hace 59 años, 9 meses y 22 dias en Paterna, Valencia. La actividad SIC de Coinfer Sociedad Cooperativa Limitada es 5072 Ferretería. **Coinfer Sociedad Cooperativa Limitada** **está inscrita en el Registro Mercantil de Valencia.** Tiene está relacionada con 1 empresa. **Coinfer Sociedad Cooperativa Limitada** es una empresa de tamaño mediana. Su último depósito de cuentas disponible es el de 2025 y su último anuncio en BORME ha sido publicado el 30/09/2011, en el Registro Mercantil de Valencia, Boletín 187, Referencia 680947. Por otro lado, la última modificación no mercantil de Coinfer Sociedad Cooperativa Limitada ha sido Nueva información sobre ayudas, subvenciones y licitaciones adjudicadas, el 26/04/2026. Coinfer Sociedad Cooperativa Limitada se ha consultado en axesor 42 veces en total, de las cuales 28 en 2026. La información contenida en esta ficha es solo un extracto de toda la **información de empresas**. disponible en axesor sobre la empresa de Valencia **Coinfer Sociedad Cooperativa Limitada**. ## Anuncios de Coinfer Sociedad Cooperativa Limitada en el Registro Mercantil. Coinfer Sociedad Cooperativa Limitada ha publicado 14 actos en BORME, en el Registro Mercantil de Valencia. ## Información Financiera y Mercantil de Coinfer Sociedad Cooperativa Limitada. ## Sectores que han consultado la empresa Coinfer Sociedad Cooperativa Limitada. En Axesor podrá consultar la información más completa y actualizada sobre la empresa de Valencia **Coinfer Sociedad Cooperativa Limitada**. Información completa de Coinfer Sociedad Cooperativa Limitada.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "7503354eb2839b1b01ad352c": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.ine.es/dyngs/Prensa/EEESC2024.htm",
+    "query": "mantenimiento y reparación de vehículos de motor facturación 2024 variación empresas personal ocupado"
+   },
+   "response": {
+    "url": "https://www.ine.es/dyngs/Prensa/EEESC2024.htm",
+    "text": "## Resultados por grupos de actividad\n\nLos grupos de actividad con mayor contribución al total de la facturación del sector en 2024 fueron Comercio al por mayor de productos alimenticios, bebidas y tabaco (16,6%), Otro comercio al por mayor especializado (16,6%) y Comercio al por mayor de artículos de uso doméstico (12,7%).\n\nLos grupos de actividad que más aumentaron su facturación fueron Mantenimiento y reparación de vehículos de motor (un 15,8%) y Comercio al por menor no realizado ni en establecimientos, ni en puestos de venta ni en mercadillos (un 13,0%). Por el contrario, el mayor descenso se dio en Otro comercio al por mayor especializado (-9,4%).\n\n## Productividad [...] ## Nota metodológica\n\nLa Estadística Estructural de Empresas: Sector Comercio es una operación estadística de carácter estructural y periodicidad anual, dirigida a las empresas dedicadas al Comercio, que incluye la venta y reparación de vehículos de motor y motocicletas, el comercio al por mayor e intermediarios de comercio y el comercio al por menor.\n\nEsta operación permite conocer las principales características estructurales y económicas de las empresas del sector de estudio mediante un amplio conjunto de variables relativas al personal ocupado, cifra de negocios y otros ingresos, compras y consumos, gastos de personal e inversiones. La estadística incluye agregados económicos como el valor de la producción y el valor añadido bruto, así como principales indicadores. [...] Sector Comercio. Principales magnitudes por tamaño de la empresa. Año 2024 \n\nValor absoluto y distribución porcentual\n\n## Resultados por divisiones de actividad\n\nLa cifra de negocios aumentó en las tres divisiones de actividad de Comercio en 2024. El mayor incremento se dio en Comercio al por menor, excepto de vehículos de motor y motocicletas (8,0%).\n\nLas empresas mayoristas concentraron el 58,3% de la facturación total del sector y el 35,6% del personal ocupado.\n\nEl Comercio al por menor, excepto de vehículos de motor y motocicletas representó el 31,3% de la cifra de negocios del sector y el 54,7% del personal ocupado. Seis de cada 10 empresas del sector eran minoristas.\n\nResultados por divisiones de actividad. Año 2024\n\n## Resultados por grupos de actividad [...] Anexo de tablas\n Resultados detallados\n\nLa cifra de negocios de las empresas del Sector Comerciose situó en 1.044.477 millones de euros en 2024, lo que supuso un aumento del 3,1% respecto al año anterior. El valor añadido generado por estas empresas creció un 8,4% y su excedente bruto de explotación un 7,8%.\n\nSector Comercio. Principales magnitudes. Año 2024\n\nEl Comercio se caracteriza por el predominio de empresas muy pequeñas. El 94,7% de sus empresas tenían menos de 10 ocupados en 2024. Estas empresas dieron empleo al 36,6% del personal del sector y su facturación supuso el 22,0% del total.\n\nPor su parte, las empresas de 250 o más ocupados, que representaron el 0,1% del total, ocuparon al 33,4% del personal y facturaron el 37,2% de la cifra de negocios del sector. [...] Por su parte, las que tuvieron menor peso fueron La Rioja (0,4%) y Cantabria (0,8%).\n\nEn cuanto al personal ocupado, Cataluña representó el 18,6% del empleo total, Andalucía el 16,5% y Comunidad de Madrid el 16,0%.\n\nSector Comercio por comunidades y ciudades autónomas. Año 2024\n\nNota: Para obtener los resultados por comunidades autónomas se considera como unidad estadística la Unidad Local cuya actividad principal es Comercio. Es un enfoque diferente al de los datos nacionales del Sector Comercio, basados en la Empresa Estadística la cual aglutina bajo su actividad principal los datos económicos y de empleo de las unidades legales que la forman, y que pueden ser de otra actividad distinta a Comercio.\n\n## Revisiones y actualización de datos"
+   }
+  },
+  "79d0dff5afe5326076430075": {
+   "op": "extract",
+   "request": {
+    "url": "https://d3nqciqdbtzkc.cloudfront.net/hemerotecas/hemeroteca-105.pdf",
+    "query": "cabecera de columnas facturación (miles de euros) año 2025 2024 variación talleres Top 200 Infocap Ruta del Neumático, empresa Feu Vert, Rodi, Norauto, Euromaster"
+   },
+   "response": {
+    "url": "https://d3nqciqdbtzkc.cloudfront.net/hemerotecas/hemeroteca-105.pdf",
+    "text": "TOP 200 TALLERES DE NEUMÁTICOS Y MECÁNICA RÁPIDA RUTA DEL NEÚMATICO 2025 EMPRESAS PARTICIPANTES 84 Ruta del Neumático 2025 Infocap publica en estas páginas su Top 200 de la reparación especialista, que incluye la facturación y el resultado neto oficial de las 200 primeras empresas propietarias de talleres especialistas de neumáticos y mecánica rápida en España. Esta información, junto con los rankings de fabricantes (página 32) y distribuidores de neumáticos (página 62), permite extraer conclusiones útiles a los distintos actores del sector del neumático. [...] Fuente: Infocap. Ventas netas y resultados en miles de euros. En gris: estimado.\n86 Ruta del Neumático 2025 Top 200 Denominación Social Red Sede Ventas 2023 Ventas 2022 Dif.\nRdo. 2023 % sobre ventas Empl.\nTall.\nDistr.\n25 1 GRUPO NEUMASTOCK MADRID 9.768 9.528 2,5% 164 1,7% 53 2 SÍ 26 3 TU RUEDA FIRST STOP / BRIDGESTONE PARTNER HUELVA 9.575 9.612 -0,4% 321 3,4% 45 7 NO 27 NEUMÁTICOS MEDINA FIRST STOP MADRID 9.480 9.270 2,3% 290 3,1% 26 2 SÍ 28 6 MACISA RUEDAS INDUSTR. [...] Fuente: Infocap. Ventas netas y resultados en miles de euros. En gris: estimado.\n87 Ruta del Neumático 2025 Top 200 Descubre la nueva Serie 02 de la marca Prometeon.\nUna nueva era para los neumáticos industriales.\nSíguenos en: 95 Ruta del Neumático 2025 Top 200 BASES DE DATOS SUSCRIPCIONES PRO RECAMBISTAS ✓ Top 600 Distribuidores Recambio Multimarca ✓ Top 200 Distribuidores Independientes ✓ Recambistas en Grupos ✓ Principales distribuidores por CC.AA. [...] 2 GRUPO RODI [GRUPO] () RODI MOTOR SERVICES LLEIDA 268.908 241.069 11,5% 18.529 6,9% 1.386 169 NO 3 NOROTO (NORAUTO) NORAUTO VALENCIA 224.522 205.452 9,3% 11.881 5,3% 1.500 91 NO 4 EUROMASTER AUTOMOCIÓN Y SERVICIOS () EUROMASTER MADRID 161.630 147.086 9,9% -1.836 -1,1% 828 443 NO Euromaster, que alcanza los 443 talleres en España y 540 si se cuentan también los centros de Portugal y Andorra, alcanza ya algo más del 6% en cuota de mercado de vehículo ligero y más del 24% en vehículo industrial. Además, en 2025 seguirá apostando por dar soporte al cambio de organización “One Network”, un modelo organizacional en el que se aúnan criterios en la operatividad de todos los talleres de la red, tanto los integrados como los franquiciados, y ha presentado TireSnap, una solución que ofrece al [...] 5 FEU VERT IBÉRICA FEU VERT MADRID 139.018 125.043 11,2% 4.324 3,1% 1.295 97 NO Feu Vert Ibérica registró en 2025 un notable incremento del 3,1% en el tráfico de clientes y del 2,4% en el número de vehículos atendidos, proyectando un nuevo ejercicio de consolidación y desarrollo. Además, ha cosechado un notable crecimiento en la venta de neumáticos (+5,2%), un incremento del negocio B2B, que supone la consolidación como expertos en soluciones para profesionales (+87%), la evolución sobresaliente de la tienda online (+32%) y del Contact Center (+8%). Su plan estratégico para 2025 se basa en la expansión de la red, un fuerte compromiso con la sostenibilidad y la innovación operativa, y la transformación de la experiencia del cliente."
+   }
+  },
+  "7d7afbf8007352ec7ef1abc2": {
+   "op": "search",
+   "request": {
+    "query": "Vereda Quintanilla talleres mecánica",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.facebook.com/groups/159830411470964/posts/2105318086922177",
+      "title": "Quintana auto Repair (haciendo mejor lo que otros ...",
+      "snippet": "Uriel Rodriguez ▻ Talleres Mecánicos y Eléctricos 100% Garantizados en Chihuahua. 1y · Public · Taller de marchas y alternadores 614-393-95-47",
+      "published_date": null
+     },
+     {
+      "url": "https://www.yelp.com/search?find_desc=Talleres+Mec%C3%A1nicos&find_loc=Chetumal%2C+Quintana+Roo",
+      "title": "TOP 10 BEST Talleres Mecánicos in Chetumal, Quintana ...",
+      "snippet": "Refaccionaria y Taller Riveroll · 1.8 mi · Heroes de Chapultepec 125 A, Col. Centro 77000 Chetumal, Quintana Roo Mexico. 98 383 22995 ; Taller Mecanico Milenio.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.facebook.com/groups/1239765019458037/posts/28242446485429858",
+      "title": "Talleres mecánicos bloquean calle El Jabali en Santa Teresa",
+      "snippet": "Estos dos talleres mecánicos ubicados en 21 av. Nte. Y calle El Jabali Santa Teresa siempre tapan la boca calle con vehículos ulos que reparan y",
+      "published_date": null
+     },
+     {
+      "url": "https://www.instagram.com/eco_motorstx/reel/DajiEROxyRF?hl=zh-cn",
+      "title": "Carlos Quintana（@eco_motorstx）的 Reels · 2026年7月9日",
+      "snippet": "Cualquiera que sabe de la mecánica te va a decir que si se descalibran · #mechaniclife #fugadecorriente · Si Loa arreglan pero cambian partes que",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=tuFfPOqx6AU&vl=en-US",
+      "title": "Visiting a Mexican friend's auto repair shop in Houston",
+      "snippet": "Martin Vaca aprovecha su viaje a Houston y no duda en visitar el taller mecánico de su amigo mexicano Guadalupe Nevárez",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "86c2a1e5eec891f60eea8c92": {
+   "op": "search",
+   "request": {
+    "query": "\"Talleres Hermanos Vereda Quintanilla SL\" concurso de acreedores",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": [
+     "publicidadconcursal.es",
+     "boe.es"
+    ]
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.boe.es/borme/dias/2025/05/09/pdfs/BORME-A-2025-87-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 87 de 2025 - BOE.es",
+      "snippet": "Situación concursal. Procedimiento concursal 233/2025. FIRME: No, Fecha de resolución 25/03/2025. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 1 DE MADRID. Juez: FELICISIMO TEODORO MOLINO TEJEDOR. Resoluciones: Mediante auto de fecha 25 de marzo de 2025, se declara en concurso de acreedores, con caracter voluntario, a la sociedad \"TALLERES RDA SERVICIO INTEGRAL DE REPARACIONES SL\". Situación concursal. Procedimiento concursal 233/2025. FIRME: No, [...] Situación concursal. Procedimiento concursal 38/2025. FIRME: No, Fecha de resolución 13/03/2025. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 13 DE MADRID. Juez: BARBARA MARIA CORDOBA ARDAO. Resoluciones: AUTO DE DECLARACION DE CONCURSO DE ACREEDORES DE FECHA 13 DE MARZO DE 2025. Situación concursal. Procedimiento concursal 38/2025. FIRME: No, Fecha de resolución 13/03/2025. Resoluciones acordando la intervención o suspensión de las factultades de [...] 209537 - CORELSA GESTION SL.\nNombramientos. Apoderado: GIMENO TURREZ CELIA;ELEJABEITIA AMADOR GONZALO FRANCISCO;GOMEZ PALLETE GARCIA ALVARO JOSE;MARRERO FERNANDEZ-CID SANTIAGO. Datos registrales. S 8 , H M 797465, I/A 11 (30.04.25).\nBOLETÍN OFICIAL DEL REGISTRO MERCANTIL Núm. 87 Viernes 9 de mayo de 2025 Pág. 21686 cve: BORME-A-2025-87-28 Verificable en  209538 - TALLERES RDA SERVICIO INTEGRAL DE REPARACIONES SL.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2015/05/14/pdfs/BORME-A-2015-90-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 90 de 2015 - BOE.es",
+      "snippet": "Constitución. Comienzo de operaciones: 5.05.15. Objeto social: ACTIVIDADES DE LAS ARTES ESCENICAS Y ACTIVIDADES AUXILIARES A LAS ARTES ESCENICAS, INTERMEDIACION EN ACTIVIDADES DE CREACION ARTISTICA Y LITERARIA, AGENCIA DE AUTORES Y LA GESTION DE SALAS DE ESPECTACULOS. Domicilio: PLAZA DEL CALLAO 1 6& - OFICINA 608 (MADRID). Capital: 3.006,00 Euros. Declaración de unipersonalidad. Socio único: QUINTANILLA ROMERO JULIAN JESUS. [...] Resoluciones: El auto de fecha 10 de Octubre de 2014, sobre la declaración en concurso de acreedores de la sociedad, que consta en la anotación letra A, ha quedado firme, quedando convertida en inscripción la expresada anotación. Datos registrales. T 24785 , F 114, S 8, H M 236583, I/A 24 ( 7.05.15).\n197138 - ALIGUINA SL.\nCambio de domicilio social. C/ LAGASCA 95 (MADRID). Datos registrales. T 33356 , F 87, S 8, H M 600383, I/A 2 ( 7.05.15).\n197139 - MONTE IGUELDO 79 SL.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2023/11/16/pdfs/BORME-A-2023-218-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 218 de 2023 - BOE.es",
+      "snippet": "Cambio de objeto social. La sociedad tendrá como objeto: - Como actividad principal, la comprendida en el C.N.A.E. 4761-Comercio al por menor de libros en establecimientos especializados. La sociedad tendrá, además, por objeto, las siguientes actividades: Datos registrales. T 43262 , F 209, S 8, H M 764359, I/A 2 ( 8.11.23).\n487362 - GLOBAL LA VEREDA SL. [...] Secretario: FERNANDEZ YRUEGAS MORO MARIA. Con.Delegado: FERNANDEZ YRUEGAS MORO MARIA. Datos registrales. T 4641 , F 188, S 8, H M 76315, I/A 10 ( 9.11.23).\n487123 - BUSINESSGATE CAPITAL SL.\nRevocaciones. Apo.Manc.: NUNES NUNO FILIPE PERDIGAO. Nombramientos. Apoderado: LUCIANO VILLEN MARTA;VALLS FIBLA SARA. Datos registrales. T 39977 , F 219, S 8, H M 569889, I/A 26 ( 9.11.23).\n487124 - TALLERES Y REPUESTOS SA. [...] Ceses/Dimisiones. Representan: DE LA MORENA RUBIO ANA. Liquidador: SESEÑA NAVARRO JULIAN. Situación concursal.\nProcedimiento concursal 836/2020. FIRME: Si, Fecha de resolución 17/10/2023. Auto de conclusión del concurso. Insuficiencia de la masa activa. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 4 DE MADRID. Juez: OLGA AHEDO PEÑA. Resoluciones: Se declara la conclusión del concurso de acreedores. Se acuerda la extinción de.la sociedad y el cierre de la hoja de inscripción.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-30-28",
+      "title": "BORME-A-2022-30-28 MADRID",
+      "snippet": "Situación concursal. Procedimiento concursal 70/2015. FIRME: Si, Fecha de resolución 14/01/2022. Auto de conclusión del concurso. Insuficiencia de la masa activa. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 8 DE MADRID. Juez: MARTA GARCIA FERNANDEZ. Resoluciones: Mandamiento expedido el día 14.01.22 ordenando la anotación preventiva de la conclusión del concurso, y extinción de la sociedad, según se acuerda en auto de misma fecha. Situación concursal. Procedimiento concursal 70/2015. Fecha [...] Nombramientos. Apoderado: BENITO ATENCIA IÑAKI. Datos registrales. T 34459 , F 62, S 8, H M 573500, I/A 64 ( 7.02.22).\n\n##### 65397 - LEAN CORPORATE SERVICES SL.\n\nRevocaciones. Apo.Man.Soli: CERVANTES MUIÑA MANUEL. Datos registrales. T 41443 , F 211, S 8, H M 700765, I/A 23 ( 7.02.22).\n\n##### 65398 - GLOBAL CASPIO SL.\n\nSociedad unipersonal. Cambio de identidad del socio único: GLOBAL LA VEREDA SL. Datos registrales. T 42823 , F 79, S 8, H M 757159, I/A 2 ( 7.02.22). [...] Cambio de objeto social. Compraventa de vehiculos a motor, compraventa y almacenaje de recambios de toda clase de vehiculos, construcción y explotación de talleres, la venta de gasolinas. Datos registrales. T 30644 , F 141, S 8, H M 95589, I/A 21 ( 7.02.22).\n\n##### 65527 - IBERCRONOS SL.\n\nAmpliación de capital. Capital: 245.316,18 Euros. Resultante Suscrito: 248.321,18 Euros. Datos registrales. T 9231 , F 24, S 8, H M 148505, I/A 4 ( 7.02.22).\n\n##### 65528 - FURGO IRONMAN SL.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2021/06/21/pdfs/BORME-A-2021-116-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 116 de 2021 - BOE.es",
+      "snippet": "Procedimiento concursal 230/2021. FIRME: No, Fecha de resolución 4/06/2021. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 14 DE MADRID. Juez: CARMEN GONZALEZ SUAREZ. Resoluciones: Declarada la sociedad deudora en concurso de acreedores con carácter voluntario. Situación concursal. Procedimiento concursal 230/2021. [...] Situación concursal. Procedimiento concursal 53/2014. FIRME: Si, Fecha de resolución 24/05/2021. Auto de conclusión del concurso. Insuficiencia de la masa activa. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 3 DE MADRID. Juez: JORGE MONTULL URQUIJO. Resoluciones: Mandamiento expedido el 24/05/2021 ordenando la inscripción, de la conclusión, extinción, según se acuerda en auto de la misma fecha. Extinción. Datos registrales. T 18080 , F 175, S 8, H M 312643, I/A 10 (14.06.21). [...] Ceses/Dimisiones. Adm. Solid.: MARTINEZ SANCHEZ MARIA DEL ROSARIO;PEREZ DIEGUEZ RAUL. Otros conceptos: CONVERSION EN INSCRIPCION de la Anotación Preventiva letra A por FIRMEZA DEL AUTO en fecha 24 DE MAYO DE 2021.-Situación concursal. Procedimiento concursal 1581/2020. FIRME: Si, Fecha de resolución 24/05/2021. Auto de conclusión del concurso. Insuficiencia de la masa activa. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 12 DE MADRID. Juez: ANA MARIA GALLEGO SANCHEZ. Resoluciones: CONCLUSION",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2023/09/19/pdfs/BORME-A-2023-179-28.pdf",
+      "title": "Actos de MADRID del BORME núm. 179 de 2023 - BOE.es",
+      "snippet": "405997 - AON IBERIA CORREDURIA DE SEGUROS Y REASEGUROS SOCIEDAD ANONIMA.\nNombramientos. Apo.Man.Soli: MANSO GARCIA FELIX. Datos registrales. T 38434 , F 178, S 8, H M 19857, I/A 359 (12.09.23).\n405998 - CEP RENEWABLES SL.\nCambio de domicilio social. C/ ARZOBISPO MORCILLO 20 - LOCAL 1 (MADRID). Datos registrales. T 43360 , F 167, S 8, H M 765948, I/A 4 (12.09.23).\n405999 - TALLERES LA GOTA SL. [...] Situación concursal. Procedimiento concursal 159/2023. FIRME: Si, Fecha de resolución 25/04/2023. Auto de declaración de concurso. Voluntario. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 7 DE MADRID. Juez: JUAN CARLOS PICAZO MENENDEZ. Situación concursal. Procedimiento concursal 159/2023. FIRME: Si, Fecha de resolución 25/04/2023. Resoluciones acordando la intervención o suspensión de las factultades de administración y disposición del concursado. Juzgado: num. 0 JUZGADO DE LO MERCANTIL [...] Cierre provisional hoja registral Art.485 TRLC. Finalización fase Liquidación. Situación concursal. Procedimiento concursal 85/2021. FIRME: Si, Fecha de resolución 31/07/2023. Auto de conclusión del concurso. Finalizacion de la fase de liquidacion. Juzgado: num. 0 JUZGADO DE LO MERCANTIL NUMERO 7 DE MADRID. Juez: JUAN CARLOS PICAZO MENENDEZ. Resoluciones: AUTO FIRME DICTADO EL 31 DE JULIO DE 2023 POR EL QUE SE DECLARA LA CONCLUSION DEL CONCURSO POR FINALIZACION DE LA FASE DE LIQUIDACION, CESE",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "8c2e2342bef1b135fcdee35d": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.apuntesdeposventa.com/search/label/talleres",
+    "query": "talleres de carrocería facturación primer semestre 2026 fuente estudio"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "9196c6f53d0a420fbfde409f": {
+   "op": "search",
+   "request": {
+    "query": "Talleres Hermanos Vereda Quintanilla CIF empresa España",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.tiktok.com/@brothers.garage.arg/video/7369970133374160161",
+      "title": "TikTok - Make Your Day",
+      "snippet": "TikTok\n\nLog in\n\nTikTok\n\nSearch\n\nFor You\n\nExplore\n\nFollowing\n\nLIVE\n\nUpload\n\nProfile\n\nMore\n\nLog in\n\n© 2026 TikTok\n\nGet Coins\n\nGet App\n\nImage 1: Talleres Mecanicos en España #coches #mecanicaautomotriz #mecanica #amortiguadores #autos #tipsmecanicos \n\nVideo 1\n\nBrothers Garage · 2024-5-17\n\nTalleres Mecanicos en España #coches#mecanicaautomotriz#mecanica#amortiguadores#autos#tipsmecanicos\n\nmore\n\n00:00 / 01:00\n\nImage 2: brothers.garage.arg\n\n8402\n\n136\n\n580\n\n213\n\n[](\n\nComments\n\nYou may like\n\nLog in",
+      "published_date": null
+     },
+     {
+      "url": "https://www.instagram.com/reel/DWAIxbDjH3w",
+      "title": "Instagram",
+      "snippet": "🔥 De empezar desde cero… a tener DOS talleres en Alicante en menos de un año 🚗🇦🇷  \n@desousamecanica  \n@kevin.deso  \nUna historia real de esfuerzo, sacrificio y ganas de salir adelante 💪  \nDos hermanos argentinos que llegaron a España con un sueño… y hoy ya tienen un equipo de más de 10 personas 🙌  \nSi buscás confianza, cercanía y mecánicos que realmente se dejen la piel en cada coche… este es el lugar 👇  \n📍 C. Virgen de Fátima, 20, 03006 Alicante  \n📍 C. Hércules, 38, 03006 Alicante [...] tiaalulu\n\nCon una misma maleta, llena de sueños, en 1954 llegó mi padre, desde España hasta Argentina, y se convirtió en gran cebador de mates ❤️ Felicidades a esos dos hermanos. Los sueños se hicieron para soñarlos, Pero también para vivirlos.\n\nReply\n\nmarcosbenozio's profile picture\n\nmarcosbenozio\n\n👏👏👏👏👏👏👏\n\n1 like\n\nReply\n\nromi.perez.0112's profile picture\n\nromi.perez.0112\n\nGracias 2marsal2 ❤️\n\n1 like\n\nReply\n\nromi.perez.0112's profile picture\n\nromi.perez.0112\n\nQue bueno ! Felicitaciones 🥂 [...] mabel.arevalo\n\nNadie ha comentado que también juegan al pádel 🎾🎾🙋  \nDos hermosas y simpáticas personas de Argentina 🇦🇷en Alicante🇪🇸\n\n3 likes\n\nReply\n\notizarlenga's profile picture\n\notizarlenga\n\nReply\n\nlili.reina9's profile picture\n\nlili.reina9\n\nFELICITACIONES!!!👏👏👏\n\n1 like\n\nReply\n\njosefinamuscolino's profile picture\n\njosefinamuscolino\n\n👏👏👏👏👏👏👏👏\n\nReply\n\ntiaalulu's profile picture\n\ntiaalulu",
+      "published_date": null
+     },
+     {
+      "url": "https://www.zoominfo.com/c/talleres-y-gruas-hermanos-cebrian-sl/459488369",
+      "title": "Talleres Y Gruas Hermanos Cebrian",
+      "snippet": "Headquarters. Carretera Madrid-Valencia Km 219, Graja de Iniesta, Castille-La Mancha, 16251, Spain ; Phone Number. +34 962187061 ; Revenue. <$5 Million",
+      "published_date": null
+     },
+     {
+      "url": "https://www.iberinform.es/empresa/793805/talleres-hermanos-vega-villarin",
+      "title": "Talleres Hermanos Vega Villarin Sl",
+      "snippet": "Objeto social de TALLERES HERMANOS VEGA VILLARIN SL. Explotacion De Un Taller Mecanico Para Reparacion De Vehiculos Automoviles. Sector de la empresa.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=LtTtNvN8lkY",
+      "title": "FERCAM 2025: TALLERES RESTI RAMÓN E HIJO​",
+      "snippet": "FERCAM 2025: TALLERES RESTI RAMÓN E HIJO Ctra. de La Solana, p.k. 59, Membrilla , Ciudad Real 697 10 47 35",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "95328be76c03fd78212298f2": {
+   "op": "search",
+   "request": {
+    "query": "\"Vereda Quintanilla\" BORME sociedad limitada",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.einforma.com/informacion-empresa/vereda-verde",
+      "title": "Vereda Verde SL: consulte telfono, CIF y direccin",
+      "snippet": "| Estructura Corporativa |\n| Administrador Único | Disponible;) |\n| Estructura Legal |\n| Forma Jurídica | Sociedad limitada |\n| Capital Social | 3.010 € |\n| Cotiza en Bolsa | NO |\n| Último Acto BORME | 26/10/2018 Cierre provisional hoja registral (IA) |\n| Información Financiera |\n| Resultado Último Año | Positivo Consultar;) |\n| Total Activo | Consultar;) |\n| Información Comercial |\n| Fecha Constitución | 01/09/2006 |\n| Actividades Internacionales | No constan |\n| Otra Información de Interés | [...] Estándar o SIC, VEREDA VERDE S.L. cuenta con el número 65520000. La ficha ha sido consultada el 29/01/2020 y contabiliza un total de 41 consultas. Si quiere consultar qué subvenciones puede llegar a pedir esta empresa, puede hacerlo en esta misma web. El patrimonio social de esta empresa es de 0 a 3.100 €. El BORME tiene publicados 9 actos y está afiliada al Registro Mercantil de Asturias.  Si está interesado en conocer más datos de la empresa VEREDA VERDE S.L. puede acceder inmediatamente a [...] | Objeto Social | LA CONSTRUCCION, REHABILITACION Y DECORACION DE EDIFICIOS COMPLETOS O PISOS Y APARTAMENTOS, ASI COMO DE LOCALES COMERCIALES. PRODUCCION, ADQUISICION, ALMACENAMIENTO, DISTRIBUCION; EXPORTACION, IMPORTACION, COMERCIALIZACI |\n| Registro Mercantil | Registro Mercantil de Asturias - 9 actos en BORME publicados |\n| Actualización Ficha Empresa | 30/10/2025 |\n| Última Consulta Empresa | 29/01/2020 |\n| Total de Consultas | 41 |\n|  |",
+      "published_date": null
+     },
+     {
+      "url": "https://www.businessdataguide.com/blog/jurisdictions/spain-company-search-guide",
+      "title": "Spanish Company Register Search: Registro Mercantil (rmc.es) | businessdataguide",
+      "snippet": "Annual accounts filing is mandatory but often late. Spanish SLs and SAs must file annual accounts within 6 months of financial year end. Filing is frequently delayed or incomplete for small private companies. An absence of recent accounts does not mean the company is inactive; check the BORME for recent corporate events as a cross-check. [...] The Registro Mercantil updates when a company submits a filing. Director changes and capital increases must be filed within a defined period of the corporate event. Annual accounts must be filed within 6 months of financial year end (30 June for most companies with a December year-end). Delays are common for small SLs. A nota simple reflects the state of the register at the moment of issue, not necessarily real-time company status. Cross-check with BORME for recent events. [...] The BORME data available under Spain’s open data program may be used commercially with attribution. The BOE terms require that users not represent BORME data as independently verified or modify its content in a way that distorts the original notice.\n\nCompliance buyers using the registry for CDD, counterparty due diligence, or AML screening are within the permitted use scope, provided the purpose is documented and access is not automated in bulk.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.rmc.es/denominacionessociales.aspx?lang=en",
+      "title": "COMPANY NAME",
+      "snippet": "8º- The abbreviation or anagram of the company may not be added to it, in accordance with section 398.2 of the Mercantile Register Regulations currently in force and the Resolution from the General Directorate of Registers and Notaries published in the BOE (Official Gazette of the Spanish State) on the 14th of January 1.998. [...] |  |  |  |\n --- \n|  | Registro Mercantil Central Denominaciones Sociales - Publicidad BORME - Estadísticas Societaria | ESP ENG |\n\n# Registro Mercantil Central\n\nDenominaciones Sociales - Publicidad BORME - Estadísticas Societaria\n\n# COMPANY NAME/LEGAL NAME\n\n## Request Criteria",
+      "published_date": null
+     },
+     {
+      "url": "https://mapasocietario.es/spanish-company-register-search",
+      "title": "Spanish Company Search & Register Guide | Mapa Societario",
+      "snippet": "3. Open a director or board member to see the other Spanish companies where the same name was published, with roles and dates. BORME carries no personal identification number, so treat a name match as a lead and confirm it in the notice.\n4. Expand the relationship graph to follow shared directors and sole-shareholder links to connected companies.\n5. When the work is for a client file, a Pro account exports the map and the situation report, and a due diligence report gives you a sourced PDF. [...] 1. Open the relationship graph and search by company name or officer name.\n2. Review the company profile, officers, capital events and connected companies derived from BORME publications.\n3. Expand the graph when a director, proxy, or related company needs more context.\n4. Order a due diligence report only when you need a PDF record.\n\n## Worked example: checking a Spanish company [...] Published company history, registered-office changes, capital events and other corporate changes.\n Administrators, officers, proxies, appointments and resignations reported in BORME.\n Sole-shareholder declarations and fully owned participations when they are published.\n Connected companies and officer relationships derived from those publications.\n\n## When to use the Registro Mercantil instead",
+      "published_date": null
+     },
+     {
+      "url": "https://www.boe.es/borme/dias/2026/10/13/pdfs/BORME-S-2026-197.pdf",
+      "title": "BORME S 2026 197",
+      "snippet": "ALPAI JOVI, SOCIEDAD LIMITADA (SOCIEDAD ESCINDIDA) ALPAI JOVI, SOCIEDAD LIMITADA (SOCIEDAD BENEFICIARIA DE NUEVA CREACIÓN) SAN ROQUE 12 YECLA, SOCIEDAD LIMITADA (SOCIEDAD BENEFICIARIA DE NUEVA CREACIÓN) BORME-C-2026-5412 DESTILERÍAS ESPRONCEDA, S.L.U. (SOCIEDAD ESCINDIDA PARCIALMENTE) JOYGABY1970, S.L. (SOCIEDAD BENEFICIARIA DE NUEVA CREACIÓN) BORME-C-2026-5413 LOPUJ ES, S.L. (SOCIEDAD ESCINDIDA) LINEA VERTIA, S.L. (SOCIEDAD BENEFICIARIA DE NUEVA CREACIÓN) BORME-C-2026-5414 PROAGAR, SOCIEDAD [...] BORME-C-2026-5401 CASPLE, S.A.\nBORME-C-2026-5402 FINLA, S.A.\nBORME-C-2026-5403 FOMENTO DE ACTIVIDADES Y DESARROLLO ASISTENCIAL SA BORME-C-2026-5404 INVERSIONES LAYETANA, S.A.\nBORME-C-2026-5405 ITXASONDO PROPIEDADES, S.A.\nBORME-C-2026-5406 PRODUCTOS PARA ANIMALES DE COMPAÑÍA SAN DIMAS, S.A.\nBORME-C-2026-5407 TÉCNICA MINERA APLICADA, S.L. [...] BORME-C-2026-5416 PATRIVA, S.A.\nBORME-C-2026-5417 VANTIA CAPITAL, S.L.\nBORME-C-2026-5418 AUMENTO DE CAPITAL TRATAMIENTOS ASFÁLTICOS, S.A.\nBORME-C-2026-5419 REDUCCIÓN DE CAPITAL CEDINSA CONCESSIONARIA, S.A.\nBORME-C-2026-5420 INGALZA, SOCIEDAD ANONIMA.\nBORME-C-2026-5421 BOLETÍN OFICIAL DEL REGISTRO MERCANTIL Núm. 197 Martes 13 de octubre de 2026 Pág. 508 cve: BORME-S-2026-197 Verificable en  OTROS ANUNCIOS Y AVISOS LEGALES AGAPEA FACTORY, S.A.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "9c5d847eeedc5bc701eae6f9": {
+   "op": "search",
+   "request": {
+    "query": "sector talleres reparación automóvil España datos 2024 CNMC posventa informe",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.sernauto.es/storage/publicaciones/memoria-sernauto-2024-3963.pdf",
+      "title": "INFORME INTEGRADO",
+      "snippet": "sectoriales. En el ejercicio 2024 y dentro del marco de esta iniciativa cabe destacar la ejecución de tres actividades concretas: CAMPAÑA “UN COCHE ES PARA VIVIR” CAMPUS ELIGE CALIDAD, ELIGE CONFIANZA I CONGRESO DE TALLERES DE REPARACIÓN DE VEHÍCULOS (CETRAA) 01 02 03 Su fin es sensibilizar a los conductores sobre la importancia de realizar un mantenimiento adecuado del vehículo, promover el uso de recambios de calidad y ayudarles a interiorizar la función de la posventa en la seguridad vial y [...] 2024 9 8 NUESTRA ACTIVIDAD EN CIFRAS Durante 2024, SERNAUTO ha reforzado su papel como agente clave para el sector, impulsando iniciativas, generando alianzas y consolidando su posicionamiento a través de una intensa actividad orientada a los resultados.\n#PORTAVOZ DEL SECTOR #DIFUSIÓN #MARCA ESPAÑA #COLABORACIÓN #COMUNICACIÓN #FORMACIÓN #SERNAUTO SUMA 42 reuniones con Administraciones Públicas.\n44 jornadas y webinars. » 23 eventos » 21 webinars Plan de Promoción Internacional. [...] 49 48 Motortec Madrid 2025 SERNAUTO, a través de su Comisión de Recambios, ostenta la presidencia del Comité Organizador de esta feria sectorial orientada a la posventa. En este marco, durante 2024, se desarrollaron diversas acciones conjuntas con IFEMA y las diferentes asociaciones sectoriales, para la difusión y dinamización del evento, mediante encuentros, jornadas y foros destinados a tratar temas relevantes para los operados de la cadena de valor del recambio. Premios Compromiso con la",
+      "published_date": null
+     },
+     {
+      "url": "https://www.caixabankresearch.com/es/analisis-sectorial/observatorio-sectorial/sector-automocion-espana-reto-mantener-competitividad",
+      "title": "El sector de automoción en España: el reto de mantener la competitividad en el nuevo ecosistema global",
+      "snippet": "El sector de automoción español está muy orientado a la exportación: en 2024 (datos acumulados de 12 meses hasta agosto), el 89,4% de los vehículos fabricados en España se destinaron al mercado exterior, un porcentaje que, incluso, ha aumentado en los últimos años (+8 p. p. respecto al promedio de 2014-2019). En valor, las exportaciones del sector (CNAE 29) alcanzaron los 62.184 millones de euros en términos anualizados hasta julio, cifra que representa el 16,3% de las exportaciones de bienes [...] ## Indicadores del sector de automoción\n\nÚltima actualización: 26 noviembre 2024 - 16:07\n\nEn general, todos los indicadores del sector están evolucionando de forma positiva en los últimos años, si bien se observa una cierta pérdida de dinamismo a lo largo de 2024 [...] El sector español de la automoción intenta encontrar su lugar en el nuevo ecosistema mundial, una vez superado el entorno adverso de los últimos años, marcado por los problemas de aprovisionamiento en los mercados internacionales de inputs esenciales como microchips y semiconductores, y los aumentos de precios y tipos de interés.\n\nContenido disponible en\n\ncataláninglés\n\nSergio Diaz\n\nSergio Díaz\n\n29 de noviembre de 2024\n\nImprimir",
+      "published_date": null
+     },
+     {
+      "url": "https://anfac.com/el-sector-de-la-automocion-alcanzo-los-76-855-millones-de-euros-de-facturacion-en-2024",
+      "title": "ANFAC | El sector de la automoción alcanzó los 76.855 millones de euros de facturación en 2024",
+      "snippet": "Al hilo de la presentación del Informe, el director general de ANFAC, José López-Tafall, destacó que: “España se mantiene como el 2º mayor productor europeo de vehículos y dentro del Top 10 mundial. La industria de automoción es uno de los pilares fundamentales de la economía española y europea, y además contribuye a la prestación de servicios públicos gracias a sus importantes contribuciones a la hacienda pública. Por tanto, seguir apostando por su transformación significa apostar por el [...] En el ámbito de la inversión, la industria de la automoción se mantiene como uno de los principales inversores industriales en España y Europa, con 2.434 millones de euros invertidos, un 2,6% más respecto al anterior año. De igual manera, el sector continúa siendo uno de los empleadores más estables en nuestro país con 57.189 empleos directos en 2024.\n\nLA AUTOMOCIÓN, UN PILAR FUNDAMENTAL EN LA ECONOMÍA ESPAÑOLA [...] Madrid, 10 de julio de 2025. Las empresas y fabricantes de automóviles que operan en España, asociadas en ANFAC, alcanzaron en 2024 una facturación de 76.855 millones de euros, según el Informe Anual 2024 de la Asociación Española de Fabricantes de Automóviles y Camiones (ANFAC). Si bien es un 2% menor que el año anterior, el sector sigue demostrando su fortaleza y resistencia en un contexto marcado tanto por la transformación hacia las cero emisiones como por las tensiones geopolíticas y",
+      "published_date": null
+     },
+     {
+      "url": "https://www.cnmc.es/sites/default/files/685749_1.pdf",
+      "title": "Resolución (Expte. S/0482/13 Fabricantes de automóviles) ...",
+      "snippet": "cualificado que ofrecen una respuesta más flexible y a menor coste que los canales tradicionales. En relación con los servicios de posventa, son escasos los datos públicos disponibles tanto a nivel europeo como español sobre la actividad económica de este sector, ofreciéndose únicamente en nuestro país la Encuesta Anual de Comercio del INE con datos agregados del mantenimiento y reparación de vehículos de motor o del comercio de repuestos y accesorios de vehículos de motor16. No obstante, de [...] 11 Nota de prensa publicada en www.anfac.com (folio 22386). 12 Informe del sector de los concesionarios en España de Faconauto de 31 de diciembre de 2012 (folios 21325 a 21343). 13 Noticia publicada en el diario El Mundo el 8 de mayo de 2014 (folio 21469). 14 Informe de SNAP-ON para la Asociación Nacional de Vendedores de Vehículos a Motor (folios 20440 y 20441). 23 Respecto a la prestación de las actividades y servicios de posventa en España, incluyendo las revisiones y/o reparaciones de los [...] de las marcas y (ii) el de la prestación de los servicios de posventa en España que también realizan las marcas a través de la red oficial de concesionarios y talleres oficiales. Las marcas, sin embargo, insisten sobre la existencia de dos mercados, venta y posventa, no sólo diferenciados, sino 43 desconectados entre sí a los efectos de este expediente, subrayando además la falta de competencia entre las marcas en el mercado de posventa. Respuesta de la Sala de Competencia: Aun cuando el",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/rM3rHk8LCa8v",
+      "title": "CNMC",
+      "snippet": "# CNMC (Comisión Nacional de los Mercados y la Competencia)\nID: rM3rHk8LCa8v\nWebsite: www.cnmc.es\nHeadquarters: Madrid, Madrid, Spain\nLinkedIn: www.linkedin.com/company/cnmc-comision-nacional-de-los-mercados-y-la-competencia · 42,082 followers\nIndustry: Government Administration\nIndustry codes: SIC 87, 874, NAICS 92, 921\nCompany type: Government Agency\nFounded: 2013 [...] ## Web traffic\n- Monthly visits: 202,121 (-8.4% change)\n- Pages per visit: 3.23\n- Average visit duration: 101 seconds\n- Bounce rate: 51%\n- Global rank: 199,813\n- Country rank: 5,910\n- Category rank: 118\n\n## Reputation\n- Employee review score: 4 from 43 reviews\n- Open roles: 0 [...] Founded: 2013\nSocial profiles: www.facebook.com/comisionnacionalmercadoscompetencia, www.twitter.com/cnmc_es, www.crunchbase.com/organization/cnmc-dc22, www.youtube.com/@cnmces\nEmail: info@cnmc.es\nPhone: 34-91-432-9600\nDescription: The Comisión Nacional de los Mercados y la Competencia (CNMC) promotes and defends the good functioning of all markets in interest of consumers and companies.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "a1d2d40f9022986bcbe4cdfa": {
+   "op": "search",
+   "request": {
+    "query": "\"Talleres Hermanos Vereda Quintanilla\"",
+    "max_results": 8,
+    "topic": "news",
+    "start_date": "2025-11-06",
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.latimes.com/delos/story/2026-09-02/ab-quintanilla-selena-suzette-abraham-marcella-family-lawsuit",
+      "title": "Quintanilla siblings feud over alleged lawsuit: ‘It comes from years’ - Los Angeles Times",
+      "snippet": "## On Tuesday, A.B. Quintanilla III, brother of the late singer Selena Quintanilla, claimed that there is a lawsuit involving Suzette Quintanilla Arriaga, as well as “facts and circumstances” related to their father, Abraham Quintanilla Jr. On Tuesday, A.B. Quintanilla III — brother of the late Tejana singer Selena Quintanilla — uploaded a statement to Instagram claiming that there is a lawsuit involving Suzette Quintanilla Arriaga, as well as “facts and circumstances” related to their father, Abraham Quintanilla Jr. According to the Latin Grammy-winning producer and songwriter, the lawsuit began a “few months ago,” but he shared that the circumstances surrounding the case have been simmering for years. “She was notified of a lawsuit related to her fiduciary duties, that is, her legal obligations to act with loyalty, transparency and in the best interests of those she was responsible to,” read the statement uploaded by A.B.",
+      "published_date": "Thu, 03 Sep 2026 02:55:53 GMT"
+     },
+     {
+      "url": "https://www.cbsnews.com/news/abraham-quintanilla-selena-father-dies/",
+      "title": "Record producer Abraham Quintanilla, father of Tejano icon Selena, dies at 84 - CBS News",
+      "snippet": "# Record producer Abraham Quintanilla, father of Tejano icon Selena, dies at 84. Abraham Quintanilla Jr., the father of the late Tejano music star Selena Quintanilla, has died at 84 years old, his family said on Instagram. The patriarch of the Quintanilla family was a singer, songwriter and record producer who created the band Selena y Los Dinos and managed Selena's career before she was shot and killed by Yolanda Saldívar in 1995. After Selena's death, Quintanilla remained very involved in projects that mentioned his youngest daughter. The Quintanilla family also created a charitable organization called The Selena Foundation to make use of donations they received after Selena's death. The family recently opened up about Selena's legacy in a new Netflix documentary, \"Selena Y Los Dinos: A Family's Legacy.\" The film was executive-produced by the surviving Quintanilla siblings.",
+      "published_date": "Sat, 13 Dec 2025 18:09:25 GMT"
+     },
+     {
+      "url": "https://www.espn.com/soccer/match/_/gameId/401871432/belgrano-cordoba-talleres-cordoba",
+      "title": "Talleres vs. Belgrano (May 10, 2026) Live Score - ESPN",
+      "snippet": "# Talleres v Belgrano. 2026 Argentine Liga Profesional de Fútbol, Apertura - Round of 16. Forward Matches: 15 Goals: 477. Midfielder Matches: 12 Assists: 34. Defender Matches: 16 Assists: 28. Forward Matches: 16 Assists: 49. | Belgrano (Córdoba) | 0 - 0 | Talleres (Córdoba) | Mar 15, 2026 | Argentine Liga Profesional de Fútbol |. | Talleres (Córdoba) | 0 - 0 | Belgrano (Córdoba) | Oct 5, 2025 | Argentine Liga Profesional de Fútbol |. | Belgrano (Córdoba) | 2 - 2 | Talleres (Córdoba) | Feb 24, 2024 | Argentine Copa de la Liga Profesional |. After River Plate presented a project to roof its Monumental Stadium, arch-rival Boca Juniors announced it will expand the capacity of La Bombonera in the stadium's biggest ever makeover. River Plate has announced a massive expansion of the Monumental Stadium, increasing its capacity to 101,000 spectators in a move that will make it one of the largest soccer venues in the world.",
+      "published_date": "Mon, 04 May 2026 13:54:10 GMT"
+     },
+     {
+      "url": "https://www.telecomasia.net/sports-betting/tips/football/argentina-liga-profesional/talleres-cordoba-vs-platense-prediction-for-the-match-on-november-9-2025/",
+      "title": "Talleres Cordoba vs Platense: Prediction for the Match on November 9, 2025 - Telecom Asia Sport",
+      "snippet": "Talleres Cordoba vs Platense: Prediction for the Match on November 9 2025 Talleres Cordoba: Form and Statistics Talleres Cordoba: Lineup Platense: Form and Statistics Platense: Lineup Talleres Cordoba vs Platense Head-to-Head Statistics Talleres Cordoba vs Platense Betting Trends 8. Talleres Cordoba vs Platense Match Prediction 9 November 2025 # Talleres Cordoba vs Platense: Prediction for the Match on November 9, 2025 ## Talleres Cordoba vs Platense: Prediction for the Match on November 9 2025 ## Talleres Cordoba vs Platense Head-to-Head Statistics ## Talleres Cordoba vs Platense Betting Trends ## Talleres Cordoba vs Platense Match Prediction 9 November 2025",
+      "published_date": "Sat, 08 Nov 2025 20:24:14 GMT"
+     },
+     {
+      "url": "https://tejanonation.net/2026/09/01/ab-quintanilla-confirms-lawsuit-suzette-quintanilla/",
+      "title": "A.B. Quintanilla Confirms Lawsuit Against Sister Suzette as Reported $48 Million Selena Estate Dispute Rocks Quintanilla Family - Tejano Nation",
+      "snippet": "# A.B. Quintanilla Confirms Lawsuit Against Sister Suzette as Reported $48 Million Selena Estate Dispute Rocks Quintanilla Family. A.B. breaks his silence after journalist Javier Ceriani reports a multimillion-dollar legal battle involving Selena’s siblings, Q Productions and the management of the late Tejano icon’s legacy. A new legal dispute involving the family of Tejano icon **Selena Quintanilla-Pérez** is making headlines after her brother, **A.B. Quintanilla III**, confirmed that he is involved in an active lawsuit concerning his sister, **Suzette Quintanilla-Arriaga**, and circumstances surrounding their late father, **Abraham Quintanilla Jr.**. The confirmation comes after journalist and television personality **Javier Ceriani**, known for the entertainment program *Chisme No Like*, reported a **$48 million legal battle** between the siblings and made additional claims concerning Selena’s estate and the family company, **Q Productions**. According to reporting attributed to **Javier Ceriani**, A.B. Quintanilla has allegedly filed a **$48 million lawsuit against Suzette Quintanilla**.",
+      "published_date": "Tue, 01 Sep 2026 18:38:29 GMT"
+     },
+     {
+      "url": "https://www.telecomasia.net/sports-betting/tips/football/argentina-liga-profesional/boca-juniors-vs-talleres-cordoba-prediction-for-the-match-on-november-23-2025/",
+      "title": "Boca Juniors vs Talleres Cordoba: Prediction for the Match on November 23, 2025 - Telecom Asia Sport",
+      "snippet": "Boca Juniors vs Talleres Cordoba: Prediction for the Match on November 23 2025 Boca Juniors: Form and Statistics Boca Juniors: Lineup Talleres Cordoba: Form and Statistics 5. Boca Juniors vs Talleres Cordoba Head-to-Head Statistics 7. Boca Juniors vs Talleres Cordoba Betting Trends 8. Boca Juniors vs Talleres Cordoba Match Prediction 23 November 2025 # Boca Juniors vs Talleres Cordoba: Prediction for the Match on November 23, 2025 ## Boca Juniors vs Talleres Cordoba: Prediction for the Match on November 23 2025 ## Boca Juniors vs Talleres Cordoba Head-to-Head Statistics ## Boca Juniors vs Talleres Cordoba Betting Trends ## Boca Juniors vs Talleres Cordoba Match Prediction 23 November 2025 Our betting tip on the match: Boca Juniors Clean Sheet - Yes for a coefficient of 1.85 in the 1xbet bookmaker.",
+      "published_date": "Sun, 23 Nov 2025 18:21:20 GMT"
+     },
+     {
+      "url": "https://www.latimes.com/delos/story/2025-12-13/abraham-quintanilla-father-of-selena-dead-at-86",
+      "title": "Abraham Quintanilla, father of late Tejano singer Selena, dead at 86 - Los Angeles Times",
+      "snippet": "# Abraham Quintanilla, father of late Tejano singer Selena, dead at 86. ## As both her father and manager, Quintanilla played a critical role in the development of Selena’s life and career — and remained a fierce defender of her legacy until his passing. Abraham Quintanilla, father and manager of the late Tejano pop icon Selena Quintanilla, has died. As patriarch of the famous Mexican American music family, Quintanilla played a critical role in the development of his daughter Selena’s career. Another Selena Quintanilla film seemed excessive — until Suzette, drummer of Los Dinos and sister of the slain star, entered the chat. Due to the grisly and highly publicized nature of the death, Quintanilla felt that the film needed to be made sooner than later, in order to do justice to his daughter’s legacy, said “Selena” director Gregory Nava in a 2025 interview with De Los. “You can’t put on the screen that it’s right for a young girl to disobey her father,” Nava recalled Quintanilla saying.",
+      "published_date": "Sat, 13 Dec 2025 19:46:04 GMT"
+     },
+     {
+      "url": "https://www.nbcnews.com/news/latino/abraham-quintanilla-jr-father-tejano-icon-selena-dies-86-rcna249027",
+      "title": "Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 86 - NBC News",
+      "snippet": "# Abraham Quintanilla Jr., father of Tejano icon Selena, dies at 86. Quintanilla Jr. was an executive producer on the 1997 film “Selena,” in which he was portrayed by Edward James Olmos. Abraham Quintanilla Jr., father of slain singer Selena Quintanilla Perez, has died at 86. Quintanilla Jr.’s death was announced Saturday on Instagram by his son, Abraham “A.B.” Quintanilla III. “Death is a very painful thing for a family, and Selena died at such a young age, she didn’t get to live her full life,” Quintanilla Jr. told NBC Latino in 2014. Quintanilla had his children learning music from a young age, so that they could perform together, with Selena as vocalist. Quintanilla Jr. spent hours coaching young Selena so that she could sing in Spanish. Following his daughter's death, Quintanilla Jr. turned to managing Selena's legacy. In his later years, Quintanilla Jr. was active running Q-Productions, a Latin music company, and overseeing the Selena Foundation, which helps underprivileged children.",
+      "published_date": "Sat, 13 Dec 2025 21:23:31 GMT"
+     }
+    ]
+   }
+  },
+  "a77ba8ee7599bb931b17b3e3": {
+   "op": "search",
+   "request": {
+    "query": "talleres reparación vehículos España escasez técnicos cualificados posventa 2025 digitalización electrificación informe",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.apuntesdeposventa.com/search/label/talleres",
+      "title": "talleres - Apuntes de Posventa",
+      "snippet": "Los talleres de carrocería españoles incrementaron su facturación un 8% en el primer semestre de 2026, impulsados principalmente por un aumento del 6% en el ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://redes.posventaplural.com",
+      "title": "Congreso de Redes de Talleres de la Posventa Plural | Congreso de Redes de Talleres de la Posventa Plural",
+      "snippet": "Durante el VI Encuentro de Redes de Talleres, Enrique Gómez, socio director de Inizia MGC, presentó el estudio demoscópico “El valor de las redes en el sector de la posventa, 2025”. El informe revela que los talleres valoran especialmente el apoyo de las redes en aspectos como imagen corporativa, acceso a recambios, formación técnica y digitalización del negocio. Sin embargo, se detecta margen de mejora en la generación de negocio por parte de las redes, tanto en clientes corporativos como [...] Durante el VI Encuentro de Redes de Talleres, Enrique Gómez, socio director de Inizia MGC, presentó el estudio demoscópico “El valor de las redes en el sector de la posventa, 2025”. El informe revela que los talleres valoran especialmente el apoyo de las redes en aspectos como imagen corporativa, acceso a recambios, formación técnica y digitalización del negocio. Sin embargo, se detecta margen de mejora en la generación de negocio por parte de las redes, tanto en clientes corporativos como [...] Sigue leyendo\n\n## Carlos Rubio (Carlider): “Cada vehículo en circulación es una oportunidad de negocio”\n\nRamón Rubio, de Carlider, nos sumerge en el presente y futuro de las redes de talleres en España. Desde la digitalización hasta la sostenibilidad, pasando por la fidelización del cliente y la nueva mentalidad de los profesionales del taller, Rubio destaca cómo cada vehículo en circulación representa una oportunidad para crecer, innovar y reforzar el valor de marca.\n\nSigue leyendo",
+      "published_date": null
+     },
+     {
+      "url": "https://ganvam.es/de-reparar-a-fidelizar-la-evolucion-de-la-posventa",
+      "title": "De reparar a fidelizar: la evolución de la posventa",
+      "snippet": "GANVAM es la organización decana y más representativa de la distribución (venta y reparación) de vehículos en España. contacto: 914113663 – 914113745",
+      "published_date": null
+     },
+     {
+      "url": "https://www.instagram.com/reel/De1kqSvDLGw",
+      "title": "TALLERES RECLAMAN INCLUSION EN ESTRATEGIA DE ...",
+      "snippet": "Solicitan incorporar la posventa y los talleres de reparación de coches en el Plan España Auto 2030 https://infoelectrico.com/index.php ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://autopos.es/talleres-de-reparacion/los-talleres-son-los-que-pierden-mas-empleo-del-todo-el-sector-del-automovil",
+      "title": "Los talleres son los que pierden más empleo de todo el ...",
+      "snippet": "Jan 30, 2025 — El sector del automóvil en España registró en 2024 una caída del 6,55% en el empleo, lo que se traduce en la pérdida de 155.300 puestos de ...Read more",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "a871cc597028998ec70ca0a1": {
+   "op": "search",
+   "request": {
+    "query": "Talleres Hermanos Vereda Quintanilla SL",
+    "max_results": 8,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://empresite.eleconomista.es/TALLERES-CASTANEDA-HERMANOS.html",
+      "title": "Talleres Castañeda Hermanos Sl - Teléfono y dirección",
+      "snippet": "Para llamar las oficinas se puede hacer a través del número 954636229 y su correo es admin@tallercastaneda.es. La empresa Talleres Castañeda Hermanos S.L, con",
+      "published_date": null
+     },
+     {
+      "url": "https://www.einforma.com/informacion-empresa/talleres-hermanos-fernandez",
+      "title": "Talleres Hermanos Fernandez SL: teléfono, CIF y dirección",
+      "snippet": "El teléfono de TALLERES HERMANOS FERNANDEZ SL es 987200964. El CIF de TALLERES HERMANOS FERNANDEZ SL es B24026015. Su categorización en el CNAE es 9531 -",
+      "published_date": null
+     },
+     {
+      "url": "https://cincodias.elpais.com/directorio-empresas/empresa/5731831/talleres-hermanos-cerrada-e-hijos",
+      "title": "TALLERES HERMANOS CERRADA E HIJOS SL - Cinco Días",
+      "snippet": "OBJETO SOCIAL O ACTIVIDAD · 1. CONSTRUCCION, INSTALACIONES Y MANTENIMIENTO. · 2. COMERCIO AL POR MAYOR YAL POR MENOR. DISTRIBUCION COMERCIAL. IMPORTACION Y",
+      "published_date": null
+     },
+     {
+      "url": "https://www.waze.com/live-map/directions/mx/n.l./cdad.-santa-catarina/taller-el-hermano?to=place.ChIJp60e0CKYYoYRXWiQYiD5KEA",
+      "title": "Driving directions to Taller El Hermano, 418 Ave. ...",
+      "snippet": "Realtime driving directions to Taller El Hermano, 418 Ave. Central, Cdad. 81 1066 5847 Open now: 10:00 - 07:30 Monday10:00 - 07:30 Tuesday10:00",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=-UZFGdLZP4o",
+      "title": "THE QUINTANILLA BROTHERS OF LAS CABRAS",
+      "snippet": "Los Hermanos Campos - Grandes Éxitos (2004) DVD Completo - Sello Universo Producciones ... CUECA HERMANOS QUINTANILLA!! Maria Elizabeth Abarca",
+      "published_date": null
+     },
+     {
+      "url": "https://www.instagram.com/reel/DJh-ucSR9SB?hl=en",
+      "title": ". 👴🏻👴🏻 LOS HERMANOS CHAPISTAS 🔴 Seguimos en ...",
+      "snippet": "Seguimos en YouTube para ver los vídeos completos y los tutoriales. LINK EN BIO☝️ . . . . Taller de chapa y pintura Bolívar 6544 -",
+      "published_date": null
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=Okif8AfZJbU",
+      "title": "Turismo Carretera | What's the Álvarez Brothers' workshop ...",
+      "snippet": "Turismo Carretera | Visitamos el taller del Maquin Parts. Carburando•126K views ; Automovilismo - Canapino ganó la primera fecha del TC - #",
+      "published_date": null
+     },
+     {
+      "url": "https://hermanosrosado.company.site",
+      "title": "Not available",
+      "snippet": "The website is not available.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "ad3ed5885ff3c64833a1c852": {
+   "op": "search",
+   "request": {
+    "query": "Reglamento UE 2024/1769 acceso datos vehículos posventa talleres independientes Euro 7 ITV España inspección técnica 2025",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://centralauto.info/euro-7-normativa-itv-talleres",
+      "title": "Euro 7: guía técnica para ITV y talleres - CentralAuto",
+      "snippet": "Reglamento (UE) 2024/1257 — texto consolidado\n Reglamento de Ejecución (UE) 2025/1707 — OBM, OBFCM, EEEDWS, EVP\n Reglamento Delegado (UE) 2026/1214 — ensayo de frenos / ONU R179\n Reglamento de Ejecución (UE) 2026/1764 — batería y electrificación\n Reglamento Delegado (UE) 2026/1216 — multiplicadores de durabilidad\n Recomendación (UE) 2023/688 — especificación técnica PN para ITV\n Propuesta COM(2025) 180 — reforma de la Directiva 2014/45/UE\n Expediente legislativo 2025/0097(COD) [...] En abril de 2025 la Comisión Europea propuso revisar la Directiva 2014/45/UE, con referencia COM(2025) 180. A fecha de esta publicación sigue siendo legislación en tramitación: el Parlamento autorizó negociaciones interinstitucionales en mayo de 2026, pero el expediente legislativo 2025/0097(COD) aún figura como pendiente de la posición del Parlamento en primera lectura. No es, por tanto, la norma definitiva que una estación española deba aplicar ya. [...] Para ingeniería de producto, 2026 ya es la fecha crítica: una nueva homologación de tipo M1/N1 tiene que cumplir Euro 7 desde el 29 de noviembre de ese año. Para talleres y ITV, en cambio, la fecha relevante es distinta, y ahí aparece una consecuencia que conviene entender bien.\n\n## Por qué la ITV no va a «notar» Euro 7 de inmediato",
+      "published_date": null
+     },
+     {
+      "url": "https://www.race.es/nueva-normativa-itv",
+      "title": "Novedades en la normativa de la ITV este 2026",
+      "snippet": "Los vehículos Euro 7 deberán monitorizar sus propias emisiones durante toda su vida útil, datos que serán leídos en la ITV. De igual modo, también se comprobará la salud y durabilidad de las baterías de los vehículos eléctricos e híbridos enchufables.\n\n## Los vehículos históricos de más de 60 años siguen exentos de la ITV en 2026 [...] Se espera que la Euro 7 entre en vigor en noviembre de 2026. Las inspecciones de la ITV se tendrán que adaptar, y para este nuevo tipo de vehículos con la homologación más restrictiva serán todavía más rigurosos con la medición de los gases contaminantes, tanto de las partículas NOx y de CO2; también medirán las partículas abrasivas resultantes del desgaste de los frenos y los neumáticos. [...] El 1 de octubre de 2024 entró en vigor el nuevo Reglamento de Vehículos Históricos, sustituyendo al anterior de 1995. Entre las novedades de la ITV de 2025 que se mantienen en 2026, destaca que los vehículos históricos con una antigüedad superior a 60 años quedan exentos de pasar la ITV, aunque pueden acudir voluntariamente.\n\nPor otra parte, a los coches históricos de menor antigüedad también se les aumentó la periodicidad:",
+      "published_date": null
+     },
+     {
+      "url": "https://www.aeca-itv.com/blog/en-que-consiste-la-norma-euro-7",
+      "title": "¿En qué consiste la norma Euro 7? | AECA-ITV",
+      "snippet": "Se trata de un estudio en el que se plantea un procedimiento que se puede aplicar en las estaciones de inspección técnica de vehículos para realizar un control de las emisiones de NOx y partículas contaminantes procedentes de los vehículos.\n\n### Afectará a los vehículos nuevos, no a los antiguos [...] La norma Euro 7 es una iniciativa que busca aprobar la Comisión Europea como parte de su objetivo de reducir el impacto medioambiental de los medios de transporte. Es una normativa de control de emisiones de los vehículos mucho más restrictiva que la actual y que, una vez entre en vigor, marcará el camino para el fin de los vehículos de combustión en el continente europeo. [...] Esta normativa que se está discutiendo en la Comisión Europea contempla el cumplimiento de los límites de emisiones de los vehículos durante al menos 240.000 kilómetros, lo equivalente a 15 años. Busca reducir los contaminantes entre un 60 % y un 90% y limitar contaminantes que antes se toleraban, entre los que se encuentran las partículas NOx. Un hecho que tendrá consecuencias en el sector.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.lavanguardia.com/motor/itv/20260410/11462739/cambios-prueba-emisiones-itv-normativa-euro7-te-costara-mas-pasarla-tsc.html",
+      "title": "Cambios en la prueba de emisiones de la ITV por la normativa Euro7: ¿te costará más pasarla?",
+      "snippet": "En el apartado de las partículas, la Euro 7 pone el foco en las que se generan por el desgaste de frenos y neumáticos, algo que también afecta a los vehículos eléctricos, que hasta ahora quedaban fuera de la ecuación. La aplicación de estos nuevos límites arrancará el 29 de noviembre de 2026 para los turismos y vehículos comerciales ligeros de nueva fabricación. A partir de entonces deberán cumplir los requisitos de la Euro 7 y, ya a finales de 2027, todas las nuevas matriculaciones quedarán [...] Se trata de una norma que, más allá de los gases de escape, controla también la emisión de partículas, y exige que los vehículos cumplan los límites de emisiones durante 10 años de uso o 200.000 kilómetros, es decir, el doble de lo que marca el actual reglamento. En el caso de los eléctricos e híbridos enchufables, también se tendrán en cuenta las baterías, que deberán mantener un mínimo de capacidad durante varios años.\n\nLos neumáticos desprenden partículas contaminantes [...] ### El impacto real de la Euro 7 en la ITV no se notará hasta 2031, cuando los primeros vehículos sujetos a la norma pasen revisión",
+      "published_date": null
+     },
+     {
+      "url": "https://industria.gob.es/_layouts/15/HttpHandlerParticipacionPublicaAnexos.ashx?k=76577",
+      "title": "Paquete sobre la inspección técnica de vehículos",
+      "snippet": "El paquete, en particular las Directivas 2014/45/UE y 2014/47/UE, debe estar más armonizado con el. Reglamento sobre la seguridad general y el Reglamento Euro 7 ...Read more",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "c82624d75dde7a7f47495c58": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.infocif.es/buscador-empresas?q=Vereda+Quintanilla",
+    "query": "resultados para \"Vereda Quintanilla\": razón social, CIF, domicilio, actividad"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  },
+  "cc8a85aee8c05078d13e95ee": {
+   "op": "search",
+   "request": {
+    "query": "redes de talleres multimarca España ranking facturación 2025 Norauto Midas Feu Vert Euromaster Vulco",
+    "max_results": 6,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.infotaller.tv/reparacion/empresas-talleres-multimarca-volumen-facturacion_0_1731726838.html",
+      "title": "Estas son las diez empresas de talleres multimarca con ...",
+      "snippet": "Un ranking que componen las 250 primeras empresas propietarias de talleres multimarca que operan en España facturaron 2.036,3 millones de euros",
+      "published_date": null
+     },
+     {
+      "url": "https://d3nqciqdbtzkc.cloudfront.net/hemerotecas/hemeroteca-105.pdf",
+      "title": "TOP 200 TALLERES DE NEUMÁTICOS Y MECÁNICA RÁPIDA",
+      "snippet": "5 FEU VERT IBÉRICA FEU VERT MADRID 139.018 125.043 11,2% 4.324 3,1% 1.295 97 NO Feu Vert Ibérica registró en 2025 un notable incremento del 3,1% en el tráfico de clientes y del 2,4% en el número de vehículos atendidos, proyectando un nuevo ejercicio de consolidación y desarrollo. Además, ha cosechado un notable crecimiento en la venta de neumáticos (+5,2%), un incremento del negocio B2B, que supone la consolidación como expertos en soluciones para profesionales (+87%), la evolución [...] 2 GRUPO RODI [GRUPO] () RODI MOTOR SERVICES LLEIDA 268.908 241.069 11,5% 18.529 6,9% 1.386 169 NO 3 NOROTO (NORAUTO) NORAUTO VALENCIA 224.522 205.452 9,3% 11.881 5,3% 1.500 91 NO 4 EUROMASTER AUTOMOCIÓN Y SERVICIOS () EUROMASTER MADRID 161.630 147.086 9,9% -1.836 -1,1% 828 443 NO Euromaster, que alcanza los 443 talleres en España y 540 si se cuentan también los centros de Portugal y Andorra, alcanza ya algo más del 6% en cuota de mercado de vehículo ligero y más del 24% en vehículo industrial. [...] TOP 200 TALLERES DE NEUMÁTICOS Y MECÁNICA RÁPIDA RUTA DEL NEÚMATICO 2025 EMPRESAS PARTICIPANTES 84 Ruta del Neumático 2025 Infocap publica en estas páginas su Top 200 de la reparación especialista, que incluye la facturación y el resultado neto oficial de las 200 primeras empresas propietarias de talleres especialistas de neumáticos y mecánica rápida en España. Esta información, junto con los rankings de fabricantes (página 32) y distribuidores de neumáticos (página 62), permite extraer",
+      "published_date": null
+     },
+     {
+      "url": "https://www.lavanguardia.com/motor/actualidad/20230517/8955618/mejor-red-talleres-espana-resenas-google-tsc.html",
+      "title": "Estas son las mejores redes de talleres de España, según ...",
+      "snippet": "Le siguen por este orden, Midas (4,3), Norauto (4), Aurgi (3,9) y Feu Vert (3,8). El empleado de un taller mecánico revisa el nivel del líquido",
+      "published_date": null
+     },
+     {
+      "url": "https://www.elconfidencial.com/motor/industria/2023-05-10/taller-nota-valoracion-google-euromaster-midas-norauto_3625309",
+      "title": "Estos son los talleres mejor valorados en España, según ...",
+      "snippet": "Además, Euromaster es la red de talleres más valorada en todos los conceptos analizados. De hecho, tanto en empleados, con una nota de 4,8 sobre",
+      "published_date": null
+     },
+     {
+      "url": "https://www.posventa.info/texto-diario/mostrar/4796671/aprueban-talleres-resenas-google",
+      "title": "¿Aprueban los talleres en sus reseñas en Google?",
+      "snippet": "Euromaster es la que mejor puntuación global ha obtenido con una nota media final de 4,6, seguido de Midas con un 4,3 y Norauto con un 4.",
+      "published_date": null
+     },
+     {
+      "url": "https://www.europneus.es/grupos-y-redes/euromaster-los-conductores-aprueban-con-un-4-sobre-5-a-los-talleres-espanoles-segun-240-000-resenas-publicadas-en-google-en-los-ultimos-cuatro-anos",
+      "title": "Euromaster: “Los conductores aprueban con un 4 sobre 5 ...",
+      "snippet": "“Los conductores aprueban con un 4 sobre 5 a los talleres españoles, según 240.000 reseñas publicadas en Google en los últimos 4 años”.",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "d9e19840d9dd2b39ac444315": {
+   "op": "extract",
+   "request": {
+    "url": "https://autopos.es/talleres-de-reparacion/los-talleres-son-los-que-pierden-mas-empleo-del-todo-el-sector-del-automovil",
+    "query": "empleo talleres 2024 caída puestos de trabajo fuente del dato"
+   },
+   "response": {
+    "url": "https://autopos.es/talleres-de-reparacion/los-talleres-son-los-que-pierden-mas-empleo-del-todo-el-sector-del-automovil",
+    "text": "# Los talleres son los que pierden más empleo de todo el sector del automóvil\n\n## La falta de relevo generacional lastra la ocupación en talleres y concesionarios\n\nTalleres\n\ntalleres\n\nGaby Esono\n\nEl sector del automóvil en España registró en 2024 una caída del 6,55% en el empleo, lo que se traduce en la pérdida de 155.300 puestos de trabajo, según los últimos datos de la Encuesta de Población Activa (EPA). Con ello, el total de empleados en el sector, que abarca la fabricación, la venta y la reparación de vehículos, se situó en 2,21 millones de personas.\n\n### Relacionados\n\n### ¿Cómo ha evolucionado el empleo en los talleres en los últimos meses?\n\n### El sector del automóvil español contó con 10.000 empleos más\n\n### La venta y reparación de coches pierde 12.000 empleos [...] ### La venta y reparación de coches pierde 12.000 empleos\n\n#### Un retroceso con especial impacto en concesionarios y talleres\n\nAunque la reducción del empleo afecta a toda la cadena de valor de la automoción, los talleres multimarca y los concesionarios han sufrido especialmente las consecuencias de este descenso, al finalizar el año con 1,33 millones de puestos de trabajo, lo que supone 116.110 empleos menos en comparación con 2023, un 7,98%. A pesar de que las ventas de coches nuevos son razonablemente positivas -lo cual es una garantía para el futuro de la posventa-, las operaciones de compra-venta de vehículos usados y la incertidumbre sobre las nuevas tecnologías está ralentizando la renovación del parque, que no deja de envejecer y hoy supera de media los 14 años de antigüedad. [...] #### Perspectivas para 2025\n\nDe cara a 2025, el sector afronta un panorama complejo, aunque con algunas oportunidades. La recuperación del empleo dependerá en gran medida de la evolución del mercado de vehículos nuevos, la capacidad de adaptación de concesionarios y talleres a los nuevos modelos de negocio y la inversión en formación para cubrir la demanda de perfiles técnicos especializados, capaces de afrontar con garantías la digitalización, la electrificación y el mantenimiento de vehículos cada vez más tecnológicos.\n\nGaby Esono\n\n### Gaby Esono\n\nExperto en automoción, lleva más de 25 años dedicado al mundo del motor en muy diversas áreas, especialmente la de comunicación de este sector apasionante.\n\nNorthgate\n\n### \"Para nosotros la sostenibilidad no es opcional\"\n\nTaller Mecánico [...] Esta circunstancia, a priori, debería representar buenas noticias para el taller multimarca, que se encuentra con un gran volumen de reparaciones de vehículos que están viendo alargada su vida útil. La realidad, sin embargo, no es tan positiva. Los talleres han visto cómo el encarecimiento de los suministros y la falta de mano de obra cualificada han añadido presión sobre sus márgenes. A pesar de la alta demanda de reparaciones, muchos establecimientos han tenido que optimizar sus recursos, lo que en algunos casos ha derivado en una reducción del personal y, el que opta por contratar nuevos profesionales, no los encuentra.\n\n#### Factores que explican la caída del empleo\n\nVarios factores han contribuido a este descenso del empleo en el sector de la automoción en España: [...] Información sobre protección de datos\nResponsable: Market Version Press.\nFin del tratamiento: Controlar el spam, gestión de comentarios.\nLegitimación: Tu consentimiento.\nComunicación de los datos: No se comunicarán los datos a terceros salvo por obligación legal.\nDerechos: Acceso, rectificación, portabilidad, olvido.\nDestinatarios: Tus datos se alojarán en los servidores de Cloudways Ltd.\nContacto: prensa@autopos.es\nInformación adicional: Más información en nuestra política de privacidad.\n\nΔ\n\n### Últimos comentarios\n\n### SUSCRÍBETE\n\n### Autopos\n\nAP113\nAP113\n\n### La Comunidad del Taller\n\nPortada_LCT82\nPortada_LCT82\n\n### TRUCKIND\n\nPORTADA TK08\nPORTADA TK08\n\n### Escucha ya el Podcast de la posventa\n\nPodcastAutopos-350x350\nPodcastAutopos-350x350\n\nLa editorial 100% posventa.\n\n#### Nosotros"
+   }
+  },
+  "e4ffc9e1e5c7ab94dee144c2": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.lavanguardia.com/motor/itv/20260410/11462739/cambios-prueba-emisiones-itv-normativa-euro7-te-costara-mas-pasarla-tsc.html",
+    "query": "fecha aplicación Euro 7 turismos nuevos 29 noviembre 2026 y matriculaciones 2027; prueba emisiones ITV"
+   },
+   "response": {
+    "url": "https://www.lavanguardia.com/motor/itv/20260410/11462739/cambios-prueba-emisiones-itv-normativa-euro7-te-costara-mas-pasarla-tsc.html",
+    "text": "En el apartado de las partículas, la Euro 7 pone el foco en las que se generan por el desgaste de frenos y neumáticos, algo que también afecta a los vehículos eléctricos, que hasta ahora quedaban fuera de la ecuación. La aplicación de estos nuevos límites arrancará el 29 de noviembre de 2026 para los turismos y vehículos comerciales ligeros de nueva fabricación. A partir de entonces deberán cumplir los requisitos de la Euro 7 y, ya a finales de 2027, todas las nuevas matriculaciones quedarán sujetas a estos estándares más exigentes.\n\n### Los coches ya matriculados seguirán pasando la ITV con los mismos límites de emisiones que les correspondían en su día [...] Los autobuses y los vehículos comerciales pesados tendrán un poco más de margen, ya que la norma no se les aplicará hasta 2028 y 2029, respectivamente.\n\nPero, ¿cómo afectará la Euro 7 a los coches que ya están en circulación? ¿Tendrán más dificultades para pasar la ITV? La buena noticia para los propietarios de vehículos antiguos es que la nueva normativa no va a exigirles cumplir con estándares más estrictos de los que ya les correspondían en su momento. “Cada vehículo ha de cumplir con los estándares de matriculación, nunca unos más exigentes”, explica a Moveo Guillermo Magaz, director gerente de AECA-ITV, la asociación que agrupa a la mayoría de las estaciones en España.\n\nLos usuarios apenas van a notar cambios en las inspecciones [...] Los usuarios apenas van a notar cambios en las inspecciones Terceros\n\n## Plrimeros controles de la Euro 7\n\nLos primeros vehículos que deberán cumplir con Euro 7 pasarán su inspección a los cuatro años de su matriculación, lo que sitúa la primera revisión de turismos y furgonetas en 2031-2032, por lo que su impacto en los conductores actuales no tendrá efecto a corto plazo.\n\n### El impacto real de la Euro 7 en la ITV no se notará hasta 2031, cuando los primeros vehículos sujetos a la norma pasen revisión [...] Se trata de una norma que, más allá de los gases de escape, controla también la emisión de partículas, y exige que los vehículos cumplan los límites de emisiones durante 10 años de uso o 200.000 kilómetros, es decir, el doble de lo que marca el actual reglamento. En el caso de los eléctricos e híbridos enchufables, también se tendrán en cuenta las baterías, que deberán mantener un mínimo de capacidad durante varios años.\n\nLos neumáticos desprenden partículas contaminantes \n\nLos neumáticos desprenden partículas contaminantes Terceros [...] Martí Figueras\n\nEl mayor inconveniente con el que van a tener que lidiar quienes compren coches nuevos sujetos a la Euro 7 será económico. Los fabricantes deberán adaptar sus vehículos a los límites de partículas y a los requisitos de conservación de la batería (en el caso de los eléctricos), lo que puede traducirse en precios más altos para el consumidor.\n\nAdemás, los vehículos eléctricos e híbridos enchufables tendrán que cumplir un requisito específico: la batería deberá conservar al menos el 80 % de su capacidad tras cinco años o 100.000 kilómetros, y el 67 % tras ocho años o 160.000 kilómetros. Dado que la batería es el componente más caro de estos coches, este aspecto también puede influir directamente en el precio final para el consumidor.\n\n Bruselas\n ITV"
+   }
+  },
+  "e7323db27970201970b8b146": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.rmc.es/",
+    "query": "buscador de denominaciones sociales o consulta de sociedades: campo para introducir nombre de empresa; resultados para \"Vereda Quintanilla\""
+   },
+   "response": {
+    "url": "https://www.rmc.es/",
+    "text": "|  |  |  |\n| --- | --- | --- |\n|  | Registro Mercantil Central Denominaciones Sociales - Publicidad BORME - Estadísticas Societaria | ESP ENG |\n\n![](images/LogoRMC_FondoTransp.svg)\n\n# Registro Mercantil Central\n\nDenominaciones Sociales - Publicidad BORME - Estadísticas Societaria\n\n# REGISTRO MERCANTIL CENTRAL\n\n##### ¿Qué es el Registro Mercantil Central y cuáles son sus atribuciones?\n\n##### Sus principales funciones son:\n\nOrganismo responsable de la expedición de denominaciones para la constitución de sociedades y entidades mercantiles.\n\nEs una Institución Oficial de publicidad formal sobre el archivo de las denominaciones de sociedades y entidades jurídicas.\n\nCentralización, ordenación y publicidad meramente informativa de los datos que recibe de los Registros Mercantiles.\n\n### COMUNICADOS\n\n**CERTIFICACIONES EN FORMATO Y SOPORTE ELECTRÓNICO**\n\nCon entrada en vigor de la nueva Ley 11/2023 sobre digitalización de actuaciones notariales y registrales,\n**las certificaciones se emitirá siempre en formato y soporte electrónico**, sin perjuicio de poder requerir presencialmente en la sede de este Registro\nla impresión de dicha certificación. Las certificaciones electrónicas se garantizarán en cuanto a su origen e integridad con el certificado electrónico cualificado de firma del registrador\nestando dotadas de un código electrónico de verificación.\n\n###### TRÁMITES HABITUALES\n\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs \"Acceso al área de usuarios registrados y con convenio vigente.\")\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs \"Información, consejos y normas sobre criterios a tener en cuenta en su solicitud de denominación social.\")\n![](/DXR.axd?r=1_87-XWiOs \"Acceso al trámite de solicitud de certificación de denominación social.\")\n![](/DXR.axd?r=1_87-XWiOs \"Trámites de renovación o modificaciones sobre una certificación ya emitida.\")\n![](/DXR.axd?r=1_87-XWiOs \"Bolsa de certificaciones de denominación social pre-calificadas y reservadas para descarga inmediata.\")\n![](/DXR.axd?r=1_87-XWiOs \"Consulta de disponibilidad de una denominación social.\")\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs \"Realiza el seguimiento de su solicitud mediante la referencia de entrada.\")\n![](/DXR.axd?r=1_87-XWiOs \"Acceso a la descarga de la certificación y factura vinculada al trámite de solicitud.\")\n![](/DXR.axd?r=1_87-XWiOs \"Acceso a las últimas transacciones realizadas con tarjeta por usuarios no registrados.\")\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs)\n![](/DXR.axd?r=1_87-XWiOs \"Verificación y descarga de documentos con firma electrónica mediante CSV.\")\n![RMC](/images/LogoRMC_FondoTransp.svg)\n\n© 2023 REGISTRO MERCANTIL CENTRAL CB - NIF E87599742\n\nCalle Príncipe de Vergara 94 - 28006 Madrid\n\n(+34) 902884442 - (+34) 917454131"
+   }
+  },
+  "e7ebc2519b3a470213a5fd0d": {
+   "op": "search",
+   "request": {
+    "query": "\"Vereda Quintanilla\" empresa taller",
+    "max_results": 5,
+    "topic": "general",
+    "start_date": null,
+    "include_domains": null
+   },
+   "response": {
+    "hits": [
+     {
+      "url": "https://www.facebook.com/NegociosQuintanilla?locale=hr_HR",
+      "title": "Taller Quintanilla (@NegociosQuintanilla)",
+      "snippet": "🏍️ En Negocios Quintanilla contamos con servicio técnico confiable y repuestos de calidad. ✓ Diagnóstico preciso ✓ Reparaciones rápidas ✓ Repuestos ...Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://www.waze.com/live-map/directions/sv/san-miguel-department/nueva-guadalupe/taller-quintanilla-motocicletas?to=place.ChIJ-XDQ8rHNZI8RpDtUZUeV6tE",
+      "title": "Driving directions to Taller Quintanilla motocicletas, Nueva ...",
+      "snippet": "Nueva Guadalupe, El Salvador. Open in Waze. 7255 8326. Closed now. Monday08:00 - 18:00. Tuesday08:00 - 18:00. Wednesday08:00 - 18:00. Thursday08:00 - 18:00.Read more",
+      "published_date": null
+     },
+     {
+      "url": "https://www.mapquest.com/us/texas/llanteria-quintanilla-410013346",
+      "title": "Llanteria Quintanilla",
+      "snippet": "3604 W Mile 5 Rd, Mission, TX, 78574-2585 Llanteria Quintanilla is a quaint establishment in Mission, TX that specializes in crafting unique and artistic",
+      "published_date": null
+     },
+     {
+      "url": "https://tavily.com/knowledge/company/bDeSEFngyFfa",
+      "title": "Vereda",
+      "snippet": "# Vereda Educação\nID: bDeSEFngyFfa\nWebsite: www.escolavereda.com.br\nHeadquarters: São Paulo, SP, Brazil\nLinkedIn: www.linkedin.com/company/escola-vereda · 68,994 followers\nIndustry: Education Administration Programs\nCompany type: Educational\nFounded: 2017\nSocial profiles: www.facebook.com/pg/escolavereda, www.crunchbase.com/organization/vereda\nEmail: contato@escolavereda.com.br\nPhone: (11) 4972-7350 [...] Description: Somos uma companhia de Educação que nasceu do inconformismo e do sonho de proporcionar que mais estudantes tenham acesso a um ensino de excelência, e com foco na sua preparação para a vida. Para isso, oferecemos um ensino em Período Integral, com Metodologias Ativas, professores capacitados, além de uma infraestrutura completa e segura por um preço único e justo. Se você também se identifica com esse propósito, a Vereda Educação é o seu lugar! 💙💛 [...] ## Technology\n- Detected: 40\n- ativo · last seen 2026-08-24\n- python · last seen 2026-08-24\n- ativa · last seen 2026-08-24\n- venda · last seen 2026-08-24\n- power bi · last seen 2026-08-24\n- fico · last seen 2026-08-24\n- sed · last seen 2026-08-24\n- nis · last seen 2026-08-24\n\n## Reputation\n- Employee review score: 2.9000000953674316 from 177 reviews\n- Open roles: 4",
+      "published_date": null
+     },
+     {
+      "url": "https://www.movecars.com/companies/dot/3774526/quintanilla-landscaping-services-llc",
+      "title": "Quintanilla Landscaping Services Llc",
+      "snippet": "Quintanilla Landscaping Services Llc offers transportation services, serving Nevada Only. -2947 US Phone +1 702-994-2956 Registration & Authority USDOT Number",
+      "published_date": null
+     }
+    ]
+   }
+  },
+  "f5cb923c51e84d9061f47df0": {
+   "op": "extract",
+   "request": {
+    "url": "https://www.axesor.es/buscar?q=Talleres+Hermanos+Vereda+Quintanilla",
+    "query": "resultados de búsqueda de empresas con nombre \"Vereda Quintanilla\": razón social, CIF, domicilio, objeto social"
+   },
+   "error": "no se pudo extraer el contenido de la página"
+  }
+ }
+}
