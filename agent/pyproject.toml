@@ -23,7 +23,7 @@ dependencies = [
     "pydantic>=2.14,<3",
     "pydantic-settings>=2.11,<3",
     "pyjwt>=2.15,<3",
-    "uvicorn>=0.54,<0.55",
+    "uvicorn>=0.54,<0.56",
     # Own MCP servers, launched over stdio from this venv (docs/02 §7, SEC-52).
     "atalaya-mcp-placsp",
     "atalaya-mcp-sanciones",
