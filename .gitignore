@@ -36,6 +36,16 @@ _salidas/
 _protegidos/
 .claude/settings.local.json
 
+# --- No público (este repositorio es público; ver manifiesto.txt del monorepo) ---
+# Casetes de evaluación: páginas web reales grabadas, con correos y nombres de terceros.
+# Se quedan solo en el monorepo; `evals.run --modelo demo` funciona sin ellos.
+evals/cassettes/
+# Herramientas de trabajo con Claude: no aportan nada a quien use el repositorio.
+/CLAUDE.md
+.claude/
+scripts/ejecutar.ps1
+scripts/estado-git.ps1
+
 # --- Sistema / editores ---
 .DS_Store
 Thumbs.db
