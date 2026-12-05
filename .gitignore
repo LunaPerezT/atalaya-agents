@@ -1,0 +1,48 @@
+# Lista blanca: este repositorio solo contiene lo que entra en la imagen Docker del agente y lo
+# necesario para construirla y publicarla (ADR-015). Todo lo que no se permite aquí queda fuera.
+/*
+!/.gitignore
+!/.gitattributes
+!/.gitleaks.toml
+!/README.md
+!/.github/
+!/.dockerignore
+!/agent/
+!/mcp-placsp/
+!/mcp-sanciones/
+
+/agent/*
+!/agent/Dockerfile
+!/agent/pyproject.toml
+!/agent/uv.lock
+!/agent/.python-version
+!/agent/README.md
+!/agent/src/
+!/agent/skills/
+!/agent/certs/
+
+# Dentro de lo permitido, lo mismo que deja fuera .dockerignore (más scripts/, ver bloque 1)
+**/tests/
+**/scripts/
+**/.venv/
+**/out/
+**/datos/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.sqlite
+*.sqlite-journal
+
+# Secretos (defensa extra: nunca deberían estar aquí)
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+**/secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks

@@ -1,0 +1,26 @@
+# Dependabot (SEC-70, SEC-73). Brand-new releases are not proposed until they are a few days old.
+# Its pull requests only run the checks of imagen.yml; the private repository runs the tests before
+# moving its submodule pointer (ADR-015).
+version: 2
+updates:
+  - package-ecosystem: uv
+    directories: [/agent, /mcp-placsp, /mcp-sanciones]
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 3
+    groups:
+      python-dev:
+        dependency-type: development
+        update-types: [minor, patch]
+    labels: [dependencies]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 3
+    labels: [dependencies]

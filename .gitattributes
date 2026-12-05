@@ -1,0 +1,6 @@
+# Normaliza finales de línea (el repo se edita desde Windows y se ejecuta en Linux)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.woff2 binary

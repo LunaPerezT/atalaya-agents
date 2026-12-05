@@ -1,0 +1,50 @@
+# gitleaks configuration for Atalaya (SEC-02). Used by the pre-commit hook (lefthook) and CI.
+# Default rules + project-specific providers that the defaults miss or only catch generically.
+title = "Atalaya gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "tavily-api-key"
+description = "Tavily API key"
+regex = '''\btvly-(?:dev-|prod-)?[A-Za-z0-9]{24,}\b'''
+keywords = ["tvly-"]
+
+[[rules]]
+id = "firecrawl-api-key"
+description = "Firecrawl API key"
+regex = '''\bfc-[a-f0-9]{32}\b'''
+keywords = ["fc-"]
+
+[[rules]]
+id = "langsmith-api-key"
+description = "LangSmith API key / service key"
+regex = '''\blsv2_(?:pt|sk)_[a-f0-9]{32}_[a-f0-9]{10}\b'''
+keywords = ["lsv2_"]
+
+[[rules]]
+id = "supabase-secret-key"
+description = "Supabase secret API key (sb_secret_...)"
+regex = '''\bsb_secret_[A-Za-z0-9_-]{20,}\b'''
+keywords = ["sb_secret_"]
+
+[[rules]]
+id = "atalaya-guest-key-enc"
+description = "AES key for the guest cookie written as an assignment"
+regex = '''(?i)GUEST_KEY_ENC_KEY\s*[=:]\s*["']?[A-Za-z0-9+/]{43}=["']?'''
+keywords = ["guest_key_enc_key"]
+
+[allowlist]
+description = "Known non-secrets"
+paths = [
+  '''(^|/)pnpm-lock\.yaml$''',
+  '''(^|/)uv\.lock$''',
+  # Third-party dependencies (never committed: .gitignore). Their bundled test data and license
+  # lists trigger generic-api-key; excluding them keeps `gitleaks dir` on the project folder
+  # (SEC-08 check) meaningful. Both separators, because the folder scan runs on Windows.
+  '''(^|[\\/])(\.venv|node_modules)[\\/]''',
+  '''(^|[\\/])supabase[\\/]\.temp[\\/]''',
+]
+# Cloudflare Turnstile documented test secret (always passes, not a credential).
+regexes = ['''1x0000000000000000000000000000000AA''']
