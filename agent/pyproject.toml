@@ -34,7 +34,7 @@ atalaya-cli = "atalaya_agent.cli.main:main"
 
 [dependency-groups]
 dev = [
-    "datamodel-code-generator>=0.87,<0.88",
+    "datamodel-code-generator>=0.87,<0.108",
     "mypy>=2.4,<3",
     "pip-audit>=2.10,<3",
     "pytest>=9.2,<10",
