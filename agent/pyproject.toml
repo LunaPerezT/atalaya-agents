@@ -8,7 +8,7 @@ dependencies = [
     # Ed25519 verification of the signed MCP indices (mcp/indices.py); already in the tree.
     "cryptography>=50.0.2,<51",
     "deepagents>=0.7.32,<0.8",
-    "fastapi>=0.162,<0.163",
+    "fastapi>=0.162,<0.166",
     "httpx>=0.28,<1",
     "langchain>=1.4,<2",
     "langchain-anthropic>=1.7,<2",
