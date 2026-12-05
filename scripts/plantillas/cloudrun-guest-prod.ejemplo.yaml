@@ -1,7 +1,0 @@
-# PRODUCTION guest agent on Cloud Run (ADR-012). Copy to %USERPROFILE%\.atalaya\cloudrun-guest-prod.yaml
-# and use it with: scripts\desplegar-cloud-run.ps1 -Proyecto <prod project> -Entorno production -Modo guest
-# Nothing of the owner here (SEC-06): no AI Gateway, no compaction model, no LangSmith project; the
-# script refuses them. Its two secrets (its own internal token and the agent_runtime connection)
-# come from Secret Manager. The guest's provider keys arrive in each request.
-ATALAYA_ENVIRONMENT: "production"
-ATALAYA_MAX_CONCURRENT_RUNS: "1"

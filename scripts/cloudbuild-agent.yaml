@@ -1,6 +1,0 @@
-# Image of the agent for Cloud Run (ADR-011). Build context: services/.
-steps:
-  - name: gcr.io/cloud-builders/docker
-    env: ["DOCKER_BUILDKIT=1"]
-    args: ["build", "-f", "agent/Dockerfile", "-t", "${_IMAGE}", "."]
-images: ["${_IMAGE}"]
