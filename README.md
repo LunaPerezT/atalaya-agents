@@ -43,7 +43,9 @@ Despliega siempre por digest (`@sha256:…`), nunca por etiqueta, y verifica la 
 gh attestation verify oci://ghcr.io/lunaperezt/atalaya-agent@sha256:<digest> \
   --repo LunaPerezT/atalaya-agents \
   --signer-workflow LunaPerezT/atalaya-agents/.github/workflows/imagen.yml \
-  --source-ref refs/heads/main
+  --source-ref refs/heads/main \
+  --source-digest <sha del commit> \
+  --deny-self-hosted-runners
 ```
 
 ## Comprobaciones de la CI

@@ -175,7 +175,8 @@ jobs:
           digest="${repo_digest#*@}"
           [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "::error::Bad digest '$digest'"; exit 1; }
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
-          docker logout ghcr.io
+          # Stay logged in: actions/attest pushes the attestations to GHCR with these credentials.
+          # The last step logs out.
       - name: SBOM (CycloneDX, Trivy)
         run: |
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$RUNNER_TEMP:/out" \
@@ -207,3 +208,6 @@ jobs:
             echo
             echo "\`$IMAGE_NAME@$DIGEST\`"
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Log out of GHCR
+        if: always()
+        run: docker logout ghcr.io
